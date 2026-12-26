@@ -1,0 +1,330 @@
+{
+  "html": "1b3a6d5efcaa8031d59d04a2eada80e8539fa6f12ec8c0ef88a8b06e783e5a39",
+  "errors": [],
+  "results": [
+    {
+      "id": "bridge",
+      "host": "a",
+      "samples": 2166,
+      "negatives": [
+        "jump",
+        "caption",
+        "reveal",
+        "terminal",
+        "number",
+        "audio"
+      ],
+      "cases": [
+        {
+          "op": "skip",
+          "frame": 60,
+          "ending": {
+            "route": "east",
+            "bridge": "broken",
+            "door": "closed",
+            "reward": 0,
+            "commits": 1,
+            "camera": "host",
+            "control": true
+          },
+          "archiveTest": true
+        },
+        {
+          "op": "cancel",
+          "frame": 60,
+          "ending": {
+            "route": "north",
+            "bridge": "intact",
+            "door": "closed",
+            "reward": 0,
+            "commits": 0,
+            "camera": "host",
+            "control": true
+          },
+          "archiveTest": false
+        },
+        {
+          "op": "skip",
+          "frame": 120,
+          "ending": {
+            "route": "east",
+            "bridge": "broken",
+            "door": "closed",
+            "reward": 0,
+            "commits": 1,
+            "camera": "host",
+            "control": true
+          },
+          "archiveTest": true
+        },
+        {
+          "op": "cancel",
+          "frame": 120,
+          "ending": {
+            "route": "north",
+            "bridge": "intact",
+            "door": "closed",
+            "reward": 0,
+            "commits": 0,
+            "camera": "host",
+            "control": true
+          },
+          "archiveTest": false
+        }
+      ],
+      "rollback": true,
+      "naturalEnd": {
+        "route": "east",
+        "bridge": "broken",
+        "door": "closed",
+        "reward": 0,
+        "commits": 1,
+        "camera": "host",
+        "control": true
+      }
+    },
+    {
+      "id": "door",
+      "host": "a",
+      "samples": 2526,
+      "negatives": [
+        "jump",
+        "caption",
+        "reveal",
+        "terminal",
+        "number",
+        "audio"
+      ],
+      "cases": [
+        {
+          "op": "skip",
+          "frame": 100,
+          "ending": {
+            "route": "room",
+            "bridge": "intact",
+            "door": "locked",
+            "reward": 0,
+            "commits": 1,
+            "camera": "host",
+            "control": true
+          },
+          "archiveTest": true
+        },
+        {
+          "op": "cancel",
+          "frame": 100,
+          "ending": {
+            "route": "room",
+            "bridge": "intact",
+            "door": "closed",
+            "reward": 0,
+            "commits": 0,
+            "camera": "host",
+            "control": true
+          },
+          "archiveTest": false
+        },
+        {
+          "op": "skip",
+          "frame": 250,
+          "ending": {
+            "route": "room",
+            "bridge": "intact",
+            "door": "locked",
+            "reward": 0,
+            "commits": 1,
+            "camera": "host",
+            "control": true
+          },
+          "archiveTest": true
+        },
+        {
+          "op": "cancel",
+          "frame": 250,
+          "ending": {
+            "route": "room",
+            "bridge": "intact",
+            "door": "closed",
+            "reward": 0,
+            "commits": 0,
+            "camera": "host",
+            "control": true
+          },
+          "archiveTest": false
+        }
+      ],
+      "rollback": true,
+      "naturalEnd": {
+        "route": "room",
+        "bridge": "intact",
+        "door": "locked",
+        "reward": 0,
+        "commits": 1,
+        "camera": "host",
+        "control": true
+      }
+    },
+    {
+      "id": "bridge",
+      "host": "b",
+      "samples": 2166,
+      "negatives": [
+        "jump",
+        "caption",
+        "reveal",
+        "terminal",
+        "number",
+        "audio"
+      ],
+      "cases": [
+        {
+          "op": "skip",
+          "frame": 60,
+          "ending": {
+            "route": "east",
+            "bridge": "broken",
+            "door": "closed",
+            "reward": 0,
+            "commits": 1,
+            "camera": "host",
+            "control": true
+          },
+          "archiveTest": true
+        },
+        {
+          "op": "cancel",
+          "frame": 60,
+          "ending": {
+            "route": "north",
+            "bridge": "intact",
+            "door": "closed",
+            "reward": 0,
+            "commits": 0,
+            "camera": "host",
+            "control": true
+          },
+          "archiveTest": false
+        },
+        {
+          "op": "skip",
+          "frame": 120,
+          "ending": {
+            "route": "east",
+            "bridge": "broken",
+            "door": "closed",
+            "reward": 0,
+            "commits": 1,
+            "camera": "host",
+            "control": true
+          },
+          "archiveTest": true
+        },
+        {
+          "op": "cancel",
+          "frame": 120,
+          "ending": {
+            "route": "north",
+            "bridge": "intact",
+            "door": "closed",
+            "reward": 0,
+            "commits": 0,
+            "camera": "host",
+            "control": true
+          },
+          "archiveTest": false
+        }
+      ],
+      "rollback": true,
+      "naturalEnd": {
+        "route": "east",
+        "bridge": "broken",
+        "door": "closed",
+        "reward": 0,
+        "commits": 1,
+        "camera": "host",
+        "control": true
+      }
+    },
+    {
+      "id": "door",
+      "host": "b",
+      "samples": 2526,
+      "negatives": [
+        "jump",
+        "caption",
+        "reveal",
+        "terminal",
+        "number",
+        "audio"
+      ],
+      "cases": [
+        {
+          "op": "skip",
+          "frame": 100,
+          "ending": {
+            "route": "room",
+            "bridge": "intact",
+            "door": "locked",
+            "reward": 0,
+            "commits": 1,
+            "camera": "host",
+            "control": true
+          },
+          "archiveTest": true
+        },
+        {
+          "op": "cancel",
+          "frame": 100,
+          "ending": {
+            "route": "room",
+            "bridge": "intact",
+            "door": "closed",
+            "reward": 0,
+            "commits": 0,
+            "camera": "host",
+            "control": true
+          },
+          "archiveTest": false
+        },
+        {
+          "op": "skip",
+          "frame": 250,
+          "ending": {
+            "route": "room",
+            "bridge": "intact",
+            "door": "locked",
+            "reward": 0,
+            "commits": 1,
+            "camera": "host",
+            "control": true
+          },
+          "archiveTest": true
+        },
+        {
+          "op": "cancel",
+          "frame": 250,
+          "ending": {
+            "route": "room",
+            "bridge": "intact",
+            "door": "closed",
+            "reward": 0,
+            "commits": 0,
+            "camera": "host",
+            "control": true
+          },
+          "archiveTest": false
+        }
+      ],
+      "rollback": true,
+      "naturalEnd": {
+        "route": "room",
+        "bridge": "intact",
+        "door": "locked",
+        "reward": 0,
+        "commits": 1,
+        "camera": "host",
+        "control": true
+      }
+    }
+  ]
+}

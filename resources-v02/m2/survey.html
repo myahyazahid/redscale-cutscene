@@ -1,0 +1,33 @@
+<!doctype html><html lang="id"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Penayangan singkat</title><style>body{font:16px/1.5 system-ui;background:#10151b;color:#edf4fa;margin:6vh auto;width:min(94%,920px)}h1{font-size:26px}section,form{max-width:650px;margin:auto}button{font:inherit;color:#111a21;border:none;border-radius:8px;background:#ffb778;padding:10px 20px;cursor:pointer}video{width:100%}textarea{display:block;font:inherit;margin:7px 0 16px;padding:10px;box-sizing:border-box;width:100%;background:#192732;border:1px solid #526272;color:#fff;border-radius:8px}small{color:#a2c4da}</style>
+<section id="intro"><h1>Satu cuplikan singkat</h1><p>Ikuti hanya bila kamu belum pernah melihat materi uji ini. Pastikan suara perangkat sesuai kenyamananmu. Sebagian tayangan sengaja tanpa suara.</p><p>Video diputar satu kali. Setelahnya, ceritakan apa yang kamu pahami dengan kata-katamu sendiri. Kamu boleh berhenti kapan saja. Jangan masukkan nama atau data pribadi.</p><button id="start">Mulai</button></section>
+<video playsinline hidden></video>
+<form hidden><h1>Apa yang kamu lihat?</h1>
+<label>Apa yang terjadi?<textarea rows="2" name="event"></textarea></label>
+<label>Apa yang berubah bagi tokohnya?<textarea rows="2" name="change"></textarea></label>
+<label>Apa yang membuatmu berpikir begitu?<textarea rows="2" name="evidence"></textarea></label>
+<label>Jika kamu bisa mengendalikan tokoh itu sekarang, apa yang akan kamu lakukan?<textarea rows="2" name="next"></textarea></label>
+<label>Apa yang masih belum jelas?<textarea rows="2" name="unclear"></textarea></label>
+<small>Kosongkan bila tidak tahu. Jawaban hanya diunduh sebagai berkas JSON ke perangkat ini. Tidak ada pengiriman otomatis.</small><p><button>Simpan jawaban</button></p></form>
+<section id="done" hidden><h1>Terima kasih</h1><p>Jawaban sudah disiapkan untuk diunduh. Tutup halaman ini.</p><button id="again">Unduh lagi</button></section>
+<script>
+const $=id=>document.getElementById(id),form=document.querySelector('form'),video=document.querySelector('video')
+const cases=/*cases*/,code=cases[Math.floor(Math.random()*cases.length)]
+let answer=null,started=false,ended=false,hidden=false
+document.addEventListener('visibilitychange',()=>{if(started&&!ended&&document.hidden)hidden=true})
+$('start').onclick=async()=>{
+ if(started)return
+ started=true;video.src='clips/'+code+'.mp4';$('intro').hidden=true;video.hidden=false
+ try{await video.play()}catch{started=false;video.hidden=true;$('intro').hidden=false;alert('Gagal membuka video. Pastikan folder clips berada di sebelah halaman ini.')}
+}
+video.onended=()=>{ended=true;video.hidden=true;form.hidden=false}
+function download(){
+ const link=document.createElement('a');link.href=URL.createObjectURL(new Blob([JSON.stringify(answer,null,2)],{type:'application/json'}))
+ link.download='jawaban-'+answer.run+'.json';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),3000)
+}
+form.onsubmit=e=>{
+ e.preventDefault();if(!ended||answer)return
+ answer={run:crypto.randomUUID(),code,hidden,duration:video.duration,answers:Object.fromEntries(new FormData(form))}
+ form.hidden=true;$('done').hidden=false;download()
+}
+$('again').onclick=download
+</script></html>

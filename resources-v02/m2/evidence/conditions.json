@@ -1,0 +1,74 @@
+{
+  "77941d78ecf3ad": {
+    "scene": "bridge",
+    "version": "candidate",
+    "condition": "full",
+    "sha256": "77941d78ecf3ad591779755440c827a63b829bcb4709b9e297fcddd73715007b"
+  },
+  "f22db77ab4fb3b": {
+    "scene": "bridge",
+    "version": "candidate",
+    "condition": "mute",
+    "sha256": "f22db77ab4fb3b88c49ce70b23ff0457c25bb1875f54407d1baff56222db398f"
+  },
+  "3d5193d88ffaf5": {
+    "scene": "bridge",
+    "version": "candidate",
+    "condition": "long",
+    "sha256": "3d5193d88ffaf50f5f88339f58edcf49964d8731d7e359159bcfca60c53e91e9"
+  },
+  "2b61a489e406d1": {
+    "scene": "bridge",
+    "version": "wide",
+    "condition": "full",
+    "sha256": "2b61a489e406d10a1634aeb6f7bb3717ef018e1112ce46282697de470af22843"
+  },
+  "ab8d168d44ebc1": {
+    "scene": "bridge",
+    "version": "wide",
+    "condition": "mute",
+    "sha256": "ab8d168d44ebc11c857b082573c4cc36cf3d5c1c2ec7f8d220b09339397cf502"
+  },
+  "9d967afb3fc9a7": {
+    "scene": "bridge",
+    "version": "wide",
+    "condition": "long",
+    "sha256": "9d967afb3fc9a75db33407f447878ed6f367ed2b91cae11b2f857eedea617887"
+  },
+  "e71f4dfb1018eb": {
+    "scene": "door",
+    "version": "candidate",
+    "condition": "full",
+    "sha256": "e71f4dfb1018eb78fe7ca24f8f19fe758d7fbd7382268dd1c4e699796ad4f5ec"
+  },
+  "c9ef209cdd1e73": {
+    "scene": "door",
+    "version": "candidate",
+    "condition": "mute",
+    "sha256": "c9ef209cdd1e739ef677d14cb2e80d21657207447cb10091db93a6da4949abe8"
+  },
+  "f739eeb0643f54": {
+    "scene": "door",
+    "version": "candidate",
+    "condition": "long",
+    "sha256": "f739eeb0643f54853a23610208c9e1d0e817de21b1fe7cd99b5bdfe04bc374cb"
+  },
+  "7cfd8b1930c64d": {
+    "scene": "door",
+    "version": "wide",
+    "condition": "full",
+    "sha256": "7cfd8b1930c64d5db57bd490656d3d8587279fdd1507987d36518fa0ec196276"
+  },
+  "70eec1d6ac57cc": {
+    "scene": "door",
+    "version": "wide",
+    "condition": "mute",
+    "sha256": "70eec1d6ac57cc375339044014b35321ec5843fe55ad144942dabd9e021f0010"
+  },
+  "ef0ca5268d8c0e": {
+    "scene": "door",
+    "version": "wide",
+    "condition": "long",
+    "sha256": "ef0ca5268d8c0ebd5de627115d08beb80ab58ebfdc2f9b199a2b635c9cf09ebd"
+  }
+}

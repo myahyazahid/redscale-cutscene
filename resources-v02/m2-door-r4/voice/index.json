@@ -1,0 +1,10 @@
+{
+  "guardA": {
+    "sha256": "537a775e91e8927f5353970b6e21429cdb743a35677c4a46d456d5e10edfea78",
+    "seconds": 3.86
+  },
+  "guardControl": {
+    "sha256": "9bed9d62404ba3bbf4c63e9177471652c9080a438a7359010085c0a82f4d5a82",
+    "seconds": 1.25
+  }
+}

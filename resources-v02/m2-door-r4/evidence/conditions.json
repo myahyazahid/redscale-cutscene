@@ -1,0 +1,14 @@
+{
+  "f59b5053b61397": {
+    "file": "media/door-control.mp4",
+    "sha256": "f59b5053b61397631f3f2c973f3e77a9222b116bff4f309a263927fefa88b726",
+    "audio": "aa0ba8f56ba3a7cdf80920bf4373617d6ba98bcf506aadf6504a096ab7fd725c",
+    "pilot": true
+  },
+  "7e61f0d284dbc8": {
+    "file": "media/door-candidate.mp4",
+    "sha256": "7e61f0d284dbc8537a5340672c5aedd05282e214051d47d4aed1d25b8a76d78e",
+    "audio": "2d7c6a820ca8fc0ad331362f167daec9a384789ec2228e2b51c86dc0e7b67361",
+    "pilot": true
+  }
+}

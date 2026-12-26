@@ -1,0 +1,20 @@
+{
+  "e71f4dfb1018eb": {
+    "file": "../m2/media/door-candidate.mp4",
+    "sha256": "e71f4dfb1018eb78fe7ca24f8f19fe758d7fbd7382268dd1c4e699796ad4f5ec",
+    "audio": "c7888a80f9e98b91da0ba23067c8921d261daa961e9ca744d0e3152d2bb6ad42",
+    "pilot": true
+  },
+  "5d75094e0cde45": {
+    "file": "media/door-candidate.mp4",
+    "sha256": "5d75094e0cde4594cd5d43705988f359ca529d97f59a6ddc0446b6495e16fc96",
+    "audio": "c7888a80f9e98b91da0ba23067c8921d261daa961e9ca744d0e3152d2bb6ad42",
+    "pilot": true
+  },
+  "1de14bb32a46f0": {
+    "file": "media/door-acting.mp4",
+    "sha256": "1de14bb32a46f0dc3ee8b7d7c1455cca0c2d117de38ad1f3517941c313e20d47",
+    "audio": "c7888a80f9e98b91da0ba23067c8921d261daa961e9ca744d0e3152d2bb6ad42",
+    "pilot": false
+  }
+}

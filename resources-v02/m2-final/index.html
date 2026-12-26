@@ -1,0 +1,22 @@
+<!doctype html><html lang="id"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Redscale · M2</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#10171e;color:#f5f0e8;font:16px/1.55 system-ui}main{width:min(1120px,92%);margin:6vh auto}header,footer,nav{display:flex;align-items:center;gap:16px;flex-wrap:wrap}header,footer{justify-content:space-between;border-bottom:1px solid #46515a;padding:12px 0}header strong{color:#ffae6a;letter-spacing:.18em}small,footer,header span{font:13px monospace;color:#b6c7cc}h1{font-size:clamp(32px,4vw,52px);letter-spacing:-.04em;margin:.7em 0 .4em}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(370px,100%),1fr));gap:20px}article{background:#1b252e;border:1px solid #35424b;border-radius:15px;overflow:hidden}article div{padding:20px}video{display:block;width:100%;aspect-ratio:16/9;background:black}h2{font-size:23px;margin:.25em 0 .7em}a{color:#f8c593;text-underline-offset:4px}nav a:first-child{background:#ffb36f;padding:10px 14px;color:#181717;font-weight:650;border-radius:7px;text-decoration:none}nav{font-size:14px}p{color:#c8d4db}footer{margin-top:28px;border-top:1px solid #46515a;border-bottom:0}button{border:0;color:#dce9ea;background:#303e4a;border-radius:6px;padding:8px 10px;cursor:pointer}button[aria-pressed=true]{color:#19242d;background:#a5dcd6}aside{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}
+</style><main><header><strong>REDSCALE</strong><span>M2 / T08 · EDISI OFFLINE</span></header>
+<h1>Dua adegan MVP</h1>
+<aside aria-label="Kondisi video"><button aria-pressed="true" data-mode="full">Audio + teks</button><button aria-pressed="false" data-mode="mute">Bisu + teks</button><button aria-pressed="false" data-mode="long">Teks panjang</button></aside>
+<section>
+<article><video controls playsinline preload="none" poster="../m2-r2/evidence/bridge-candidate-354.jpg" src="../m2-r2/media/bridge-candidate.mp4" data-id="bridge" data-base="../m2-r2"></video><div><small>01 / R2 · 20 DETIK</small><h2>Jalur Putus</h2><nav><a href="../m2-r2/index.html">Buka pemutar 3D</a><a href="../m2/media/bridge-candidate.mp4">Acuan 12 detik</a><a href="../m2-r2/evaluasi-T07.md">Evaluasi</a></nav></div></article>
+<article><video controls playsinline preload="none" poster="../m2-door-r4/evidence/door-candidate-269.jpg" src="../m2-door-r4/media/door-candidate.mp4" data-id="door" data-base="../m2-door-r4"></video><div><small>02 / R4 · 14 DETIK</small><h2>Suara di Balik Pintu</h2><nav><a href="../m2-door-r4/index.html">Buka pemutar 3D</a><a href="../m2-door-r4/media/door-control.mp4">Dialog pembanding</a><a href="../m2-door-r4/evaluasi-T07.md">Evaluasi</a></nav></div></article>
+</section><p>Tombol di atas mengubah kedua video. Di pemutar 3D, pilih profil A atau B untuk menguji adegan, lewati, batalkan, atau putar arsip. Setelah kontrol kembali, gunakan W dan S.</p>
+<footer><span>VIDEO · 960 × 540 · 30 FPS</span><a href="README.md">Laporan verifikasi</a></footer></main>
+<script>
+const videos=[...document.querySelectorAll('video')]
+for(const v of videos)v.onplay=()=>videos.filter(w=>w!==v).forEach(w=>w.pause())
+for(const b of document.querySelectorAll('button'))b.onclick=()=>{
+ for(const x of document.querySelectorAll('button'))x.setAttribute('aria-pressed',String(x===b))
+ for(const v of videos){
+ const m=b.dataset.mode,{id,base}=v.dataset
+ v.pause();v.src=(m==='full'||(m==='long'&&id==='bridge')?base+'/':'')+'media/'+id+'-'+(m==='full'?'candidate':m)+'.mp4'
+ }
+}
+</script></html>

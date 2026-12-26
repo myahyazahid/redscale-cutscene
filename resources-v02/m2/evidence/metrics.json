@@ -1,0 +1,666 @@
+[
+  {
+    "host": "a",
+    "id": "bridge",
+    "version": "original",
+    "hash": "770ad7355a0616ad7b430667469c92ad3af3725765c5f7b93bd27534649d81f5",
+    "drift": 0.2530421138397466,
+    "float": 0.2746260663207328,
+    "peakSwing": 0.3769224080734733,
+    "stanceSamples": 545,
+    "maxJump": 0.06386227959946038,
+    "cuts": [
+      [
+        0,
+        "approach"
+      ],
+      [
+        90,
+        "break"
+      ],
+      [
+        150,
+        "reaction"
+      ],
+      [
+        240,
+        "east"
+      ]
+    ]
+  },
+  {
+    "host": "a",
+    "id": "bridge",
+    "version": "movement",
+    "hash": "5dfb7d8abdd58d96060d5b0735e3b6f182cb93f92cc73d169d4eed22d82cd0e2",
+    "drift": 1.7910547349592614e-15,
+    "float": 4.3021142204224816e-16,
+    "peakSwing": 0.1465892341787578,
+    "stanceSamples": 545,
+    "maxJump": 0.07303608902745527,
+    "cuts": [
+      [
+        0,
+        "approach"
+      ],
+      [
+        90,
+        "break"
+      ],
+      [
+        150,
+        "reaction"
+      ],
+      [
+        240,
+        "east"
+      ]
+    ]
+  },
+  {
+    "host": "a",
+    "id": "bridge",
+    "version": "camera",
+    "hash": "85902e8271423dd035645cc0af4021c85380edf65b6c222dd6df2594b200bd8a",
+    "drift": 0.2530421138397466,
+    "float": 0.2746260663207328,
+    "peakSwing": 0.3769224080734733,
+    "stanceSamples": 545,
+    "maxJump": 0.06386227959946038,
+    "cuts": [
+      [
+        0,
+        "approach"
+      ],
+      [
+        90,
+        "break"
+      ],
+      [
+        138,
+        "reaction"
+      ],
+      [
+        224,
+        "east"
+      ]
+    ]
+  },
+  {
+    "host": "a",
+    "id": "bridge",
+    "version": "sound",
+    "hash": "23514f80c6f85caea36480f175e5658ac749a20ac33720790b2fa132bc9e6a41",
+    "drift": 0.2530421138397466,
+    "float": 0.2746260663207328,
+    "peakSwing": 0.3769224080734733,
+    "stanceSamples": 545,
+    "maxJump": 0.06386227959946038,
+    "cuts": [
+      [
+        0,
+        "approach"
+      ],
+      [
+        90,
+        "break"
+      ],
+      [
+        150,
+        "reaction"
+      ],
+      [
+        240,
+        "east"
+      ]
+    ]
+  },
+  {
+    "host": "a",
+    "id": "bridge",
+    "version": "wide",
+    "hash": "6a6e37b75cf3731d0ed7882e926068d5cad342cc354e0321a0d49be7a56b1484",
+    "drift": 1.7910547349592614e-15,
+    "float": 4.3021142204224816e-16,
+    "peakSwing": 0.1465892341787578,
+    "stanceSamples": 545,
+    "maxJump": 0.07303608902745527,
+    "cuts": [
+      [
+        0,
+        "wide"
+      ]
+    ]
+  },
+  {
+    "host": "a",
+    "id": "bridge",
+    "version": "candidate",
+    "hash": "f1a26c4372a6f12da84f0496ee212d0abd55399083073cf5bed64cd0ae7660fb",
+    "drift": 1.7910547349592614e-15,
+    "float": 4.3021142204224816e-16,
+    "peakSwing": 0.1465892341787578,
+    "stanceSamples": 545,
+    "maxJump": 0.07303608902745527,
+    "cuts": [
+      [
+        0,
+        "approach"
+      ],
+      [
+        90,
+        "break"
+      ],
+      [
+        138,
+        "reaction"
+      ],
+      [
+        224,
+        "east"
+      ]
+    ]
+  },
+  {
+    "host": "a",
+    "id": "door",
+    "version": "original",
+    "hash": "5d2fd4c6131141793c6d38f8b7668ff96f7b295cba709a605e86028cb7c8f5aa",
+    "drift": 0.0182329571582574,
+    "float": 0.025000000000000126,
+    "peakSwing": 0.025000000000000126,
+    "stanceSamples": 735,
+    "maxJump": 0.0182329571582574,
+    "cuts": [
+      [
+        0,
+        "room"
+      ],
+      [
+        90,
+        "listen"
+      ],
+      [
+        210,
+        "slit"
+      ],
+      [
+        300,
+        "reply"
+      ]
+    ]
+  },
+  {
+    "host": "a",
+    "id": "door",
+    "version": "movement",
+    "hash": "6325b3914cf05f26c70f3262fca7bf8430bc023faf59c55b9c468d8eb0ce62e7",
+    "drift": 4.19157439605604e-16,
+    "float": 3.0010716134398763e-16,
+    "peakSwing": 0.10499129708481551,
+    "stanceSamples": 735,
+    "maxJump": 0.01897810710984311,
+    "cuts": [
+      [
+        0,
+        "room"
+      ],
+      [
+        90,
+        "listen"
+      ],
+      [
+        210,
+        "slit"
+      ],
+      [
+        300,
+        "reply"
+      ]
+    ]
+  },
+  {
+    "host": "a",
+    "id": "door",
+    "version": "camera",
+    "hash": "39411c618209df22d6abab75bc9236955e547410a19b71ad814459bb6e3b5990",
+    "drift": 0.0182329571582574,
+    "float": 0.025000000000000126,
+    "peakSwing": 0.025000000000000126,
+    "stanceSamples": 735,
+    "maxJump": 0.0182329571582574,
+    "cuts": [
+      [
+        0,
+        "room"
+      ],
+      [
+        90,
+        "listen"
+      ],
+      [
+        210,
+        "slit"
+      ],
+      [
+        240,
+        "retreat"
+      ],
+      [
+        315,
+        "reply"
+      ]
+    ]
+  },
+  {
+    "host": "a",
+    "id": "door",
+    "version": "sound",
+    "hash": "5d2fd4c6131141793c6d38f8b7668ff96f7b295cba709a605e86028cb7c8f5aa",
+    "drift": 0.0182329571582574,
+    "float": 0.025000000000000126,
+    "peakSwing": 0.025000000000000126,
+    "stanceSamples": 735,
+    "maxJump": 0.0182329571582574,
+    "cuts": [
+      [
+        0,
+        "room"
+      ],
+      [
+        90,
+        "listen"
+      ],
+      [
+        210,
+        "slit"
+      ],
+      [
+        300,
+        "reply"
+      ]
+    ]
+  },
+  {
+    "host": "a",
+    "id": "door",
+    "version": "wide",
+    "hash": "25e44eb5a760b8380c00c69931227590c7bac11317023d7d6a431ad30f90dee8",
+    "drift": 4.19157439605604e-16,
+    "float": 3.0010716134398763e-16,
+    "peakSwing": 0.10499129708481551,
+    "stanceSamples": 735,
+    "maxJump": 0.01897810710984311,
+    "cuts": [
+      [
+        0,
+        "wide"
+      ]
+    ]
+  },
+  {
+    "host": "a",
+    "id": "door",
+    "version": "candidate",
+    "hash": "a59353dc2fea4889e54240bc361497a690f779e9cead9cd630aefd050e7ddf5c",
+    "drift": 4.19157439605604e-16,
+    "float": 3.0010716134398763e-16,
+    "peakSwing": 0.10499129708481551,
+    "stanceSamples": 735,
+    "maxJump": 0.01897810710984311,
+    "cuts": [
+      [
+        0,
+        "room"
+      ],
+      [
+        90,
+        "listen"
+      ],
+      [
+        210,
+        "slit"
+      ],
+      [
+        240,
+        "retreat"
+      ],
+      [
+        315,
+        "reply"
+      ]
+    ]
+  },
+  {
+    "host": "b",
+    "id": "bridge",
+    "version": "original",
+    "hash": "f55786ed1cd372130b444183478aebd345fa83225f3e6a7f8b228dee3baec656",
+    "drift": 0.2358201680016274,
+    "float": 0.2540153942032423,
+    "peakSwing": 0.34857697367610607,
+    "stanceSamples": 545,
+    "maxJump": 0.06386227959946038,
+    "cuts": [
+      [
+        0,
+        "approach"
+      ],
+      [
+        90,
+        "break"
+      ],
+      [
+        150,
+        "reaction"
+      ],
+      [
+        240,
+        "east"
+      ]
+    ]
+  },
+  {
+    "host": "b",
+    "id": "bridge",
+    "version": "movement",
+    "hash": "4b464ec54f97ddf2397d4bf9f8b22cfb624df537f332f3ad5eb22686d3c27954",
+    "drift": 9.485749680535094e-16,
+    "float": 2.2898349882893854e-16,
+    "peakSwing": 0.14658923417875797,
+    "stanceSamples": 545,
+    "maxJump": 0.08413008213765755,
+    "cuts": [
+      [
+        0,
+        "approach"
+      ],
+      [
+        90,
+        "break"
+      ],
+      [
+        150,
+        "reaction"
+      ],
+      [
+        240,
+        "east"
+      ]
+    ]
+  },
+  {
+    "host": "b",
+    "id": "bridge",
+    "version": "camera",
+    "hash": "0aa65bf1b477a300f7a3fbefb0e2a521b6a95815d3bd8c526ffce6c17013dd22",
+    "drift": 0.2358201680016274,
+    "float": 0.2540153942032423,
+    "peakSwing": 0.34857697367610607,
+    "stanceSamples": 545,
+    "maxJump": 0.06386227959946038,
+    "cuts": [
+      [
+        0,
+        "approach"
+      ],
+      [
+        90,
+        "break"
+      ],
+      [
+        138,
+        "reaction"
+      ],
+      [
+        224,
+        "east"
+      ]
+    ]
+  },
+  {
+    "host": "b",
+    "id": "bridge",
+    "version": "sound",
+    "hash": "2d9b329f48a24184a13e52f4bab40bb2144ef96437cbf006eebcc7cb36bca894",
+    "drift": 0.2358201680016274,
+    "float": 0.2540153942032423,
+    "peakSwing": 0.34857697367610607,
+    "stanceSamples": 545,
+    "maxJump": 0.06386227959946038,
+    "cuts": [
+      [
+        0,
+        "approach"
+      ],
+      [
+        90,
+        "break"
+      ],
+      [
+        150,
+        "reaction"
+      ],
+      [
+        240,
+        "east"
+      ]
+    ]
+  },
+  {
+    "host": "b",
+    "id": "bridge",
+    "version": "wide",
+    "hash": "c062d265fe054294adf1db26df9bb8ee35d499866e15b730bb5bdb5760cfb467",
+    "drift": 9.485749680535094e-16,
+    "float": 2.2898349882893854e-16,
+    "peakSwing": 0.14658923417875797,
+    "stanceSamples": 545,
+    "maxJump": 0.08413008213765755,
+    "cuts": [
+      [
+        0,
+        "wide"
+      ]
+    ]
+  },
+  {
+    "host": "b",
+    "id": "bridge",
+    "version": "candidate",
+    "hash": "2cfb50293aec65dee714cffc51466087cc9fce2c7d73ed671e4c6f050d5b5053",
+    "drift": 9.485749680535094e-16,
+    "float": 2.2898349882893854e-16,
+    "peakSwing": 0.14658923417875797,
+    "stanceSamples": 545,
+    "maxJump": 0.08413008213765755,
+    "cuts": [
+      [
+        0,
+        "approach"
+      ],
+      [
+        90,
+        "break"
+      ],
+      [
+        138,
+        "reaction"
+      ],
+      [
+        224,
+        "east"
+      ]
+    ]
+  },
+  {
+    "host": "b",
+    "id": "door",
+    "version": "original",
+    "hash": "940911da3e5de7bab092a34b7830e6cc7e4055ccb238de5bf86f27c847b9e473",
+    "drift": 0.0182329571582574,
+    "float": 0.025000000000000105,
+    "peakSwing": 0.025000000000000105,
+    "stanceSamples": 735,
+    "maxJump": 0.0182329571582574,
+    "cuts": [
+      [
+        0,
+        "room"
+      ],
+      [
+        90,
+        "listen"
+      ],
+      [
+        210,
+        "slit"
+      ],
+      [
+        300,
+        "reply"
+      ]
+    ]
+  },
+  {
+    "host": "b",
+    "id": "door",
+    "version": "movement",
+    "hash": "f79e3381a46de73178bd31ec7860a5d0946a6fbb3d980c2b60d3c2fb4adc4eca",
+    "drift": 4.1191555942998253e-16,
+    "float": 2.6194324487249787e-16,
+    "peakSwing": 0.10499129708481562,
+    "stanceSamples": 735,
+    "maxJump": 0.018973404006022956,
+    "cuts": [
+      [
+        0,
+        "room"
+      ],
+      [
+        90,
+        "listen"
+      ],
+      [
+        210,
+        "slit"
+      ],
+      [
+        300,
+        "reply"
+      ]
+    ]
+  },
+  {
+    "host": "b",
+    "id": "door",
+    "version": "camera",
+    "hash": "c618124e94fe59cd2a8984868b45478316b52ebd88255c967d9a237fbe2af457",
+    "drift": 0.0182329571582574,
+    "float": 0.025000000000000105,
+    "peakSwing": 0.025000000000000105,
+    "stanceSamples": 735,
+    "maxJump": 0.0182329571582574,
+    "cuts": [
+      [
+        0,
+        "room"
+      ],
+      [
+        90,
+        "listen"
+      ],
+      [
+        210,
+        "slit"
+      ],
+      [
+        240,
+        "retreat"
+      ],
+      [
+        315,
+        "reply"
+      ]
+    ]
+  },
+  {
+    "host": "b",
+    "id": "door",
+    "version": "sound",
+    "hash": "940911da3e5de7bab092a34b7830e6cc7e4055ccb238de5bf86f27c847b9e473",
+    "drift": 0.0182329571582574,
+    "float": 0.025000000000000105,
+    "peakSwing": 0.025000000000000105,
+    "stanceSamples": 735,
+    "maxJump": 0.0182329571582574,
+    "cuts": [
+      [
+        0,
+        "room"
+      ],
+      [
+        90,
+        "listen"
+      ],
+      [
+        210,
+        "slit"
+      ],
+      [
+        300,
+        "reply"
+      ]
+    ]
+  },
+  {
+    "host": "b",
+    "id": "door",
+    "version": "wide",
+    "hash": "d22d6a6db02d008a53eac85323c0acaff87db124696c28b370566aab11c0fef9",
+    "drift": 4.1191555942998253e-16,
+    "float": 2.6194324487249787e-16,
+    "peakSwing": 0.10499129708481562,
+    "stanceSamples": 735,
+    "maxJump": 0.018973404006022956,
+    "cuts": [
+      [
+        0,
+        "wide"
+      ]
+    ]
+  },
+  {
+    "host": "b",
+    "id": "door",
+    "version": "candidate",
+    "hash": "903fef1a5da04bfc5ffe451bea020ec1970aca1ef00e0e978b67975b2a7a9e47",
+    "drift": 4.1191555942998253e-16,
+    "float": 2.6194324487249787e-16,
+    "peakSwing": 0.10499129708481562,
+    "stanceSamples": 735,
+    "maxJump": 0.018973404006022956,
+    "cuts": [
+      [
+        0,
+        "room"
+      ],
+      [
+        90,
+        "listen"
+      ],
+      [
+        210,
+        "slit"
+      ],
+      [
+        240,
+        "retreat"
+      ],
+      [
+        315,
+        "reply"
+      ]
+    ]
+  }
+]

@@ -1,0 +1,48 @@
+<!doctype html><html lang="id"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Redscale • Penilaian T07</title>
+<style>body{font:15px/1.6 system-ui;background:#10151b;color:#ecf4f9;max-width:1100px;margin:30px auto;padding:12px}b,h2{color:#ffbc86}button,select,input{padding:8px;background:#203241;color:#eff5f7;border:1px solid #426074;border-radius:6px}table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:8px;border-bottom:1px solid #344553}article{padding:18px;margin:18px 0;background:#151e27}label{display:inline-block;margin:6px}small{color:#9fc7d5}</style>
+<h2>Penilaian pemahaman · T07</h2><p>Pilih JSON jawaban. Semua data diproses di perangkat ini. Kode peserta ganda hanya dihitung sekali. Nilai fakta dari kata-kata peserta tanpa menebak maksudnya. Gunakan salinan terpisah untuk tiap penilai.</p>
+<input id="files" type="file" multiple accept=".json"> <input id="who" placeholder="Kode penilai"> <button id="save">Unduh laporan</button>
+<p id="status"></p><table><thead><tr><th>Adegan</th><th>Kamera</th><th>Kondisi</th><th>Jawaban</th><th>Lengkap dan sesuai</th><th>Risiko spoiler</th><th>Belum dinilai</th></tr></thead><tbody></tbody></table>
+<small>Lengkap dan sesuai mengharuskan kedua fakta benar, tanpa laporan bocoran dan tanpa kehilangan fokus tab. Jawaban kosong tetap tercatat. Rekap ini tidak memberi persetujuan otomatis.</small><div id="cards"></div>
+<script>
+const keys={"77941d78ecf3ad": {"scene": "bridge", "version": "candidate", "condition": "full", "sha256": "77941d78ecf3ad591779755440c827a63b829bcb4709b9e297fcddd73715007b"}, "f22db77ab4fb3b": {"scene": "bridge", "version": "candidate", "condition": "mute", "sha256": "f22db77ab4fb3b88c49ce70b23ff0457c25bb1875f54407d1baff56222db398f"}, "3d5193d88ffaf5": {"scene": "bridge", "version": "candidate", "condition": "long", "sha256": "3d5193d88ffaf50f5f88339f58edcf49964d8731d7e359159bcfca60c53e91e9"}, "2b61a489e406d1": {"scene": "bridge", "version": "wide", "condition": "full", "sha256": "2b61a489e406d10a1634aeb6f7bb3717ef018e1112ce46282697de470af22843"}, "ab8d168d44ebc1": {"scene": "bridge", "version": "wide", "condition": "mute", "sha256": "ab8d168d44ebc11c857b082573c4cc36cf3d5c1c2ec7f8d220b09339397cf502"}, "9d967afb3fc9a7": {"scene": "bridge", "version": "wide", "condition": "long", "sha256": "9d967afb3fc9a75db33407f447878ed6f367ed2b91cae11b2f857eedea617887"}, "e71f4dfb1018eb": {"scene": "door", "version": "candidate", "condition": "full", "sha256": "e71f4dfb1018eb78fe7ca24f8f19fe758d7fbd7382268dd1c4e699796ad4f5ec"}, "c9ef209cdd1e73": {"scene": "door", "version": "candidate", "condition": "mute", "sha256": "c9ef209cdd1e739ef677d14cb2e80d21657207447cb10091db93a6da4949abe8"}, "f739eeb0643f54": {"scene": "door", "version": "candidate", "condition": "long", "sha256": "f739eeb0643f54853a23610208c9e1d0e817de21b1fe7cd99b5bdfe04bc374cb"}, "7cfd8b1930c64d": {"scene": "door", "version": "wide", "condition": "full", "sha256": "7cfd8b1930c64d5db57bd490656d3d8587279fdd1507987d36518fa0ec196276"}, "70eec1d6ac57cc": {"scene": "door", "version": "wide", "condition": "mute", "sha256": "70eec1d6ac57cc375339044014b35321ec5843fe55ad144942dabd9e021f0010"}, "ef0ca5268d8c0e": {"scene": "door", "version": "wide", "condition": "long", "sha256": "ef0ca5268d8c0ebd5de627115d08beb80ab58ebfdc2f9b199a2b635c9cf09ebd"}},records=new Map(),$=s=>document.querySelector(s)
+const facts={bridge:['Jembatan putus, rute lama terhalang','Memilih jalan menuju menara'],door:['Penjaga ragu sesudah mendengar pengakuan atau melihat bayangan','Penjaga menahan tamu dan pintu tetap tertutup']}
+function element(p,t,text){const o=document.createElement(t);if(text!==undefined)o.textContent=text;p.append(o);return o}
+function summary(){
+ const body=$('tbody');body.replaceChildren()
+ const rows=[]
+ for(const [code,k] of Object.entries(keys)){
+ const vals=[...records.values()].filter(r=>r.code===code)
+ const row=[k.scene,k.version,k.condition,vals.length,vals.filter(v=>v.ratings.join()==='benar,benar,tidak'&&!v.hidden).length,vals.filter(v=>v.ratings[2]==='ya').length,vals.filter(v=>v.ratings.includes('belum')).length]
+ const tr=element(body,'tr');row.forEach(x=>element(tr,'td',x));rows.push(row)
+ }
+ return rows
+}
+function show(r){
+ const card=element($('#cards'),'article'),k=keys[r.code]
+ element(card,'b',r.run+(r.hidden?' · tab pernah tidak aktif':''))
+ for(const key of ['event','change','evidence','next','unclear'])element(card,'p',key+' — '+(r.answers[key]||'(kosong)'))
+ ;[...facts[k.scene],'Informasi rahasia bocor?'].forEach((q,i)=>{
+ const l=element(card,'label',q+' '),s=element(l,'select')
+ for(const label of i===2?['belum','ya','tidak','ragu']:['belum','benar','bertentangan','tidak disebut'])s.add(new Option(label,label))
+ s.onchange=()=>{r.ratings[i]=s.value;summary()}
+ })
+}
+$('#files').onchange=async e=>{
+ let rejected=0
+ for(const f of e.target.files){
+ try{
+ const r=JSON.parse(await f.text())
+ if(!Object.hasOwn(keys,r.code)||typeof r.run!=='string'||records.has(r.run)||!r.answers||!['event','change','evidence','next','unclear'].every(k=>typeof r.answers[k]==='string'))throw Error()
+ r.ratings=['belum','belum','belum'];records.set(r.run,r);show(r)
+ }catch{rejected++}
+ }
+ $('#status').textContent=records.size+' respons · '+rejected+' berkas tidak valid atau duplikat'
+ summary()
+}
+$('#save').onclick=()=>{
+ const a=document.createElement('a')
+ a.download='laporan-T07.json';a.href=URL.createObjectURL(new Blob([JSON.stringify({reviewer:$('#who').value,summary:summary(),records:[...records.values()]},null,2)],{type:'application/json'}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)
+}
+summary()
+</script></html>

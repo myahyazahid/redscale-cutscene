@@ -1,0 +1,48 @@
+<!doctype html><html lang="id"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Redscale • Penilaian T07</title>
+<style>body{font:15px/1.6 system-ui;background:#10151b;color:#ecf4f9;max-width:1100px;margin:30px auto;padding:12px}b,h2{color:#ffbc86}button,select,input{padding:8px;background:#203241;color:#eff5f7;border:1px solid #426074;border-radius:6px}table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:8px;border-bottom:1px solid #344553}article{padding:18px;margin:18px 0;background:#151e27}label{display:inline-block;margin:6px}small{color:#9fc7d5}</style>
+<h2>Penilaian pemahaman · T07</h2><p>Pilih JSON jawaban. Semua data diproses di perangkat ini. Kode peserta ganda hanya dihitung sekali. Nilai fakta dari kata-kata peserta tanpa menebak maksudnya. Gunakan salinan terpisah untuk tiap penilai.</p>
+<input id="files" type="file" multiple accept=".json"> <input id="who" placeholder="Kode penilai"> <button id="save">Unduh laporan</button>
+<p id="status"></p><table><thead><tr><th>Adegan</th><th>Kamera</th><th>Kondisi</th><th>Jawaban</th><th>Lengkap dan sesuai</th><th>Risiko spoiler</th><th>Belum dinilai</th></tr></thead><tbody></tbody></table>
+<small>Lengkap dan sesuai mengharuskan kedua fakta benar, tanpa laporan bocoran dan tanpa kehilangan fokus tab. Jawaban kosong tetap tercatat. Rekap ini tidak memberi persetujuan otomatis.</small><div id="cards"></div>
+<script>
+const keys=/*keys*/,records=new Map(),$=s=>document.querySelector(s)
+const facts={bridge:['Jembatan putus, rute lama terhalang','Memilih jalan menuju menara'],door:['Penjaga ragu sesudah mendengar pengakuan atau melihat bayangan','Penjaga menahan tamu dan pintu tetap tertutup']}
+function element(p,t,text){const o=document.createElement(t);if(text!==undefined)o.textContent=text;p.append(o);return o}
+function summary(){
+ const body=$('tbody');body.replaceChildren()
+ const rows=[]
+ for(const [code,k] of Object.entries(keys)){
+ const vals=[...records.values()].filter(r=>r.code===code)
+ const row=[k.scene,k.version,k.condition,vals.length,vals.filter(v=>v.ratings.join()==='benar,benar,tidak'&&!v.hidden).length,vals.filter(v=>v.ratings[2]==='ya').length,vals.filter(v=>v.ratings.includes('belum')).length]
+ const tr=element(body,'tr');row.forEach(x=>element(tr,'td',x));rows.push(row)
+ }
+ return rows
+}
+function show(r){
+ const card=element($('#cards'),'article'),k=keys[r.code]
+ element(card,'b',r.run+(r.hidden?' · tab pernah tidak aktif':''))
+ for(const key of ['event','change','evidence','next','unclear'])element(card,'p',key+' — '+(r.answers[key]||'(kosong)'))
+ ;[...facts[k.scene],'Informasi rahasia bocor?'].forEach((q,i)=>{
+ const l=element(card,'label',q+' '),s=element(l,'select')
+ for(const label of i===2?['belum','ya','tidak','ragu']:['belum','benar','bertentangan','tidak disebut'])s.add(new Option(label,label))
+ s.onchange=()=>{r.ratings[i]=s.value;summary()}
+ })
+}
+$('#files').onchange=async e=>{
+ let rejected=0
+ for(const f of e.target.files){
+ try{
+ const r=JSON.parse(await f.text())
+ if(!Object.hasOwn(keys,r.code)||typeof r.run!=='string'||records.has(r.run)||!r.answers||!['event','change','evidence','next','unclear'].every(k=>typeof r.answers[k]==='string'))throw Error()
+ r.ratings=['belum','belum','belum'];records.set(r.run,r);show(r)
+ }catch{rejected++}
+ }
+ $('#status').textContent=records.size+' respons · '+rejected+' berkas tidak valid atau duplikat'
+ summary()
+}
+$('#save').onclick=()=>{
+ const a=document.createElement('a')
+ a.download='laporan-T07.json';a.href=URL.createObjectURL(new Blob([JSON.stringify({reviewer:$('#who').value,summary:summary(),records:[...records.values()]},null,2)],{type:'application/json'}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)
+}
+summary()
+</script></html>

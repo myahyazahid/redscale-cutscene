@@ -1,0 +1,14 @@
+{
+  "1de14bb32a46f0": {
+    "file": "../m2-door-r2/media/door-acting.mp4",
+    "sha256": "1de14bb32a46f0dc3ee8b7d7c1455cca0c2d117de38ad1f3517941c313e20d47",
+    "audio": "c7888a80f9e98b91da0ba23067c8921d261daa961e9ca744d0e3152d2bb6ad42",
+    "pilot": true
+  },
+  "d9d573ba932fb0": {
+    "file": "media/door-candidate.mp4",
+    "sha256": "d9d573ba932fb0ecfed78a395c24115ab29477cda3486c6069404eaadf2891b6",
+    "audio": "c7888a80f9e98b91da0ba23067c8921d261daa961e9ca744d0e3152d2bb6ad42",
+    "pilot": true
+  }
+}

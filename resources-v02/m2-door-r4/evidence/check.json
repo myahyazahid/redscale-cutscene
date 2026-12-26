@@ -1,0 +1,62 @@
+[
+  {
+    "host": "a",
+    "mode": "control",
+    "changes": 49,
+    "frames": 421,
+    "skip": [
+      45,
+      275,
+      353
+    ],
+    "cancel": true,
+    "archive": true,
+    "firstInput": true,
+    "rollback": true
+  },
+  {
+    "host": "a",
+    "mode": "candidate",
+    "changes": 114,
+    "frames": 421,
+    "skip": [
+      45,
+      275,
+      353
+    ],
+    "cancel": true,
+    "archive": true,
+    "firstInput": true,
+    "rollback": true
+  },
+  {
+    "host": "b",
+    "mode": "control",
+    "changes": 49,
+    "frames": 421,
+    "skip": [
+      45,
+      275,
+      353
+    ],
+    "cancel": true,
+    "archive": true,
+    "firstInput": true,
+    "rollback": true
+  },
+  {
+    "host": "b",
+    "mode": "candidate",
+    "changes": 114,
+    "frames": 421,
+    "skip": [
+      45,
+      275,
+      353
+    ],
+    "cancel": true,
+    "archive": true,
+    "firstInput": true,
+    "rollback": true
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "host": "a",
+    "mode": "candidate",
+    "changes": 0,
+    "frames": 421,
+    "skip": [
+      45,
+      275
+    ],
+    "cancel": true,
+    "archive": true,
+    "firstInput": true,
+    "rollback": true
+  },
+  {
+    "host": "a",
+    "mode": "acting",
+    "changes": 861,
+    "frames": 421,
+    "skip": [
+      45,
+      275
+    ],
+    "cancel": true,
+    "archive": true,
+    "firstInput": true,
+    "rollback": true
+  },
+  {
+    "host": "b",
+    "mode": "candidate",
+    "changes": 0,
+    "frames": 421,
+    "skip": [
+      45,
+      275
+    ],
+    "cancel": true,
+    "archive": true,
+    "firstInput": true,
+    "rollback": true
+  },
+  {
+    "host": "b",
+    "mode": "acting",
+    "changes": 861,
+    "frames": 421,
+    "skip": [
+      45,
+      275
+    ],
+    "cancel": true,
+    "archive": true,
+    "firstInput": true,
+    "rollback": true
+  }
+]

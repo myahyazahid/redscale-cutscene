@@ -1,0 +1,557 @@
+{
+  "errors": [],
+  "runs": [
+    {
+      "id": "bridge",
+      "host": "a",
+      "frames": 601,
+      "shots": [
+        [
+          0,
+          "approach"
+        ],
+        [
+          90,
+          "break"
+        ],
+        [
+          138,
+          "reaction"
+        ],
+        [
+          234,
+          "search"
+        ],
+        [
+          330,
+          "detour"
+        ],
+        [
+          426,
+          "walk"
+        ]
+      ],
+      "negatives": [
+        "jump",
+        "caption",
+        "reveal",
+        "terminal",
+        "number",
+        "audio"
+      ],
+      "conditions": [
+        {
+          "condition": "full",
+          "hash": "96345f26910a52ae79951be11ff5e9c20aa0916469f7b51741f75ff153d5c9e3",
+          "captions": [
+            [
+              0,
+              "[Langkah berlari]"
+            ],
+            [
+              90,
+              "[Jembatan runtuh]"
+            ],
+            [
+              138,
+              "[Jembatan runtuh]"
+            ],
+            [
+              444,
+              "[Langkah kaki]"
+            ]
+          ],
+          "final": {
+            "route": "east",
+            "bridge": "broken",
+            "door": "closed",
+            "reward": 0,
+            "commits": 1,
+            "camera": "host",
+            "control": true
+          }
+        },
+        {
+          "condition": "mute",
+          "hash": "96345f26910a52ae79951be11ff5e9c20aa0916469f7b51741f75ff153d5c9e3",
+          "captions": [
+            [
+              0,
+              "[Langkah berlari]"
+            ],
+            [
+              90,
+              "[Jembatan runtuh]"
+            ],
+            [
+              138,
+              "[Jembatan runtuh]"
+            ],
+            [
+              444,
+              "[Langkah kaki]"
+            ]
+          ],
+          "final": {
+            "route": "east",
+            "bridge": "broken",
+            "door": "closed",
+            "reward": 0,
+            "commits": 1,
+            "camera": "host",
+            "control": true
+          }
+        },
+        {
+          "condition": "long",
+          "hash": "96345f26910a52ae79951be11ff5e9c20aa0916469f7b51741f75ff153d5c9e3",
+          "captions": [
+            [
+              0,
+              "[Terdengar langkah kaki berlari di atas papan kayu]"
+            ],
+            [
+              90,
+              "[Papan kayu patah dan jembatan runtuh di depan pelari]"
+            ],
+            [
+              138,
+              "[Papan kayu patah dan jembatan runtuh di depan pelari]"
+            ],
+            [
+              444,
+              "[Terdengar langkah kaki dengan tempo teratur]"
+            ]
+          ],
+          "final": {
+            "route": "east",
+            "bridge": "broken",
+            "door": "closed",
+            "reward": 0,
+            "commits": 1,
+            "camera": "host",
+            "control": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "bridge",
+      "host": "b",
+      "frames": 601,
+      "shots": [
+        [
+          0,
+          "approach"
+        ],
+        [
+          90,
+          "break"
+        ],
+        [
+          138,
+          "reaction"
+        ],
+        [
+          234,
+          "search"
+        ],
+        [
+          330,
+          "detour"
+        ],
+        [
+          426,
+          "walk"
+        ]
+      ],
+      "negatives": [
+        "jump",
+        "caption",
+        "reveal",
+        "terminal",
+        "number",
+        "audio"
+      ],
+      "conditions": [
+        {
+          "condition": "full",
+          "hash": "9c8fd5ed422ace57d9c76e130ea8eaa95619d1210bddba96b029b38386b29386",
+          "captions": [
+            [
+              0,
+              "[Running footsteps]"
+            ],
+            [
+              90,
+              "[Bridge collapses]"
+            ],
+            [
+              138,
+              "[Bridge collapses]"
+            ],
+            [
+              444,
+              "[Footsteps]"
+            ]
+          ],
+          "final": {
+            "route": "east",
+            "bridge": "broken",
+            "door": "closed",
+            "reward": 0,
+            "commits": 1,
+            "camera": "host",
+            "control": true
+          }
+        },
+        {
+          "condition": "mute",
+          "hash": "9c8fd5ed422ace57d9c76e130ea8eaa95619d1210bddba96b029b38386b29386",
+          "captions": [
+            [
+              0,
+              "[Running footsteps]"
+            ],
+            [
+              90,
+              "[Bridge collapses]"
+            ],
+            [
+              138,
+              "[Bridge collapses]"
+            ],
+            [
+              444,
+              "[Footsteps]"
+            ]
+          ],
+          "final": {
+            "route": "east",
+            "bridge": "broken",
+            "door": "closed",
+            "reward": 0,
+            "commits": 1,
+            "camera": "host",
+            "control": true
+          }
+        },
+        {
+          "condition": "long",
+          "hash": "9c8fd5ed422ace57d9c76e130ea8eaa95619d1210bddba96b029b38386b29386",
+          "captions": [
+            [
+              0,
+              "[Terdengar langkah kaki berlari di atas papan kayu]"
+            ],
+            [
+              90,
+              "[Papan kayu patah dan jembatan runtuh di depan pelari]"
+            ],
+            [
+              138,
+              "[Papan kayu patah dan jembatan runtuh di depan pelari]"
+            ],
+            [
+              444,
+              "[Terdengar langkah kaki dengan tempo teratur]"
+            ]
+          ],
+          "final": {
+            "route": "east",
+            "bridge": "broken",
+            "door": "closed",
+            "reward": 0,
+            "commits": 1,
+            "camera": "host",
+            "control": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "door",
+      "host": "a",
+      "frames": 421,
+      "shots": [
+        [
+          0,
+          "room"
+        ],
+        [
+          90,
+          "listen"
+        ],
+        [
+          210,
+          "slit"
+        ],
+        [
+          240,
+          "retreat"
+        ],
+        [
+          315,
+          "reply"
+        ]
+      ],
+      "negatives": [
+        "jump",
+        "caption",
+        "reveal",
+        "terminal",
+        "number",
+        "audio"
+      ],
+      "conditions": [
+        {
+          "condition": "full",
+          "hash": "ad2c55f592b2e2f75c3dfb46134f0c621d7a7b60726ac2b731647e4d4f0caded",
+          "captions": [
+            [
+              30,
+              "[Ketukan dari balik pintu]"
+            ],
+            [
+              90,
+              "Suara di luar   /   Aku sendirian."
+            ],
+            [
+              288,
+              "Penjaga   /   Tetap di luar."
+            ],
+            [
+              315,
+              "Penjaga   /   Tetap di luar."
+            ],
+            [
+              329,
+              "Penjaga   /   Aku mau memastikan dulu."
+            ]
+          ],
+          "final": {
+            "route": "room",
+            "bridge": "intact",
+            "door": "locked",
+            "reward": 0,
+            "commits": 1,
+            "camera": "host",
+            "control": true
+          }
+        },
+        {
+          "condition": "mute",
+          "hash": "ad2c55f592b2e2f75c3dfb46134f0c621d7a7b60726ac2b731647e4d4f0caded",
+          "captions": [
+            [
+              30,
+              "[Ketukan dari balik pintu]"
+            ],
+            [
+              90,
+              "Suara di luar   /   Aku sendirian."
+            ],
+            [
+              288,
+              "Penjaga   /   Tetap di luar."
+            ],
+            [
+              315,
+              "Penjaga   /   Tetap di luar."
+            ],
+            [
+              329,
+              "Penjaga   /   Aku mau memastikan dulu."
+            ]
+          ],
+          "final": {
+            "route": "room",
+            "bridge": "intact",
+            "door": "locked",
+            "reward": 0,
+            "commits": 1,
+            "camera": "host",
+            "control": true
+          }
+        },
+        {
+          "condition": "long",
+          "hash": "ad2c55f592b2e2f75c3dfb46134f0c621d7a7b60726ac2b731647e4d4f0caded",
+          "captions": [
+            [
+              30,
+              "[Terdengar dua ketukan dari balik pintu yang tertutup]"
+            ],
+            [
+              90,
+              "Suara dari luar pintu  /  Aku datang sendirian."
+            ],
+            [
+              288,
+              "Penjaga di dalam ruangan  /  Tetap di luar."
+            ],
+            [
+              315,
+              "Penjaga di dalam ruangan  /  Tetap di luar."
+            ],
+            [
+              329,
+              "Penjaga di dalam ruangan  /  Aku mau memastikan dulu."
+            ]
+          ],
+          "final": {
+            "route": "room",
+            "bridge": "intact",
+            "door": "locked",
+            "reward": 0,
+            "commits": 1,
+            "camera": "host",
+            "control": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "door",
+      "host": "b",
+      "frames": 421,
+      "shots": [
+        [
+          0,
+          "room"
+        ],
+        [
+          90,
+          "listen"
+        ],
+        [
+          210,
+          "slit"
+        ],
+        [
+          240,
+          "retreat"
+        ],
+        [
+          315,
+          "reply"
+        ]
+      ],
+      "negatives": [
+        "jump",
+        "caption",
+        "reveal",
+        "terminal",
+        "number",
+        "audio"
+      ],
+      "conditions": [
+        {
+          "condition": "full",
+          "hash": "380d1df75731850a65fc792eb0293ff6fc467a00127ebdb0e30d02913ffc7d43",
+          "captions": [
+            [
+              30,
+              "[Knocking outside]"
+            ],
+            [
+              90,
+              "Outside   /   I’m alone."
+            ],
+            [
+              288,
+              "Guard   /   Stay outside."
+            ],
+            [
+              315,
+              "Guard   /   Stay outside."
+            ],
+            [
+              329,
+              "Guard   /   I need to make sure first."
+            ]
+          ],
+          "final": {
+            "route": "room",
+            "bridge": "intact",
+            "door": "locked",
+            "reward": 0,
+            "commits": 1,
+            "camera": "host",
+            "control": true
+          }
+        },
+        {
+          "condition": "mute",
+          "hash": "380d1df75731850a65fc792eb0293ff6fc467a00127ebdb0e30d02913ffc7d43",
+          "captions": [
+            [
+              30,
+              "[Knocking outside]"
+            ],
+            [
+              90,
+              "Outside   /   I’m alone."
+            ],
+            [
+              288,
+              "Guard   /   Stay outside."
+            ],
+            [
+              315,
+              "Guard   /   Stay outside."
+            ],
+            [
+              329,
+              "Guard   /   I need to make sure first."
+            ]
+          ],
+          "final": {
+            "route": "room",
+            "bridge": "intact",
+            "door": "locked",
+            "reward": 0,
+            "commits": 1,
+            "camera": "host",
+            "control": true
+          }
+        },
+        {
+          "condition": "long",
+          "hash": "380d1df75731850a65fc792eb0293ff6fc467a00127ebdb0e30d02913ffc7d43",
+          "captions": [
+            [
+              30,
+              "[Terdengar dua ketukan dari balik pintu yang tertutup]"
+            ],
+            [
+              90,
+              "Suara dari luar pintu  /  Aku datang sendirian."
+            ],
+            [
+              288,
+              "Penjaga di dalam ruangan  /  Tetap di luar."
+            ],
+            [
+              315,
+              "Penjaga di dalam ruangan  /  Tetap di luar."
+            ],
+            [
+              329,
+              "Penjaga di dalam ruangan  /  Aku mau memastikan dulu."
+            ]
+          ],
+          "final": {
+            "route": "room",
+            "bridge": "intact",
+            "door": "locked",
+            "reward": 0,
+            "commits": 1,
+            "camera": "host",
+            "control": true
+          }
+        }
+      ]
+    }
+  ]
+}

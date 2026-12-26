@@ -38,7 +38,7 @@ Urutan berikut berbasis bukti. Estimasi kalender menunggu data T01–T03 mengena
 |---|---|---|---|
 | M0 · Baseline | T01–T02 | Dua animatic dengan tujuan berbeda | Input, shot, cue dan keadaan akhir bisa direproduksi |
 | M1 · Inspeksi | T03–T05 | Tinjau gerak, perhatian dan pemahaman | Pisahkan kesalahan teknis dari tafsir penonton |
-| M2 · MVP | T06–T08 | Orientasi rute dan keraguan pendengar | Bukti penonton, revisi A/B, bake dan kendali pulih |
+| M2 · MVP · PASS pilot offline | T06–T08 | Orientasi rute dan keraguan pendengar | Bukti penonton, revisi A/B, bake dan kendali pulih |
 | M3 · Pilot lintas proyek | T09–T11 | Prop dua tangan, dialog, kamera dan pemulihan gameplay | Action continuity dan waktu frame memenuhi profil yang diuji |
 | M4 · Kandidat rilis | T12–T14 | Video, skill teruji, laporan benchmark dan paket Three.js | Bukti rilis lengkap dan keterbatasan diungkapkan |
 
@@ -56,7 +56,7 @@ A dan B harus berbeda repositori atau fixture host yang benar-benar terisolasi. 
 
 ## T01 · Bekukan acuan dan tulis tes sebelum skill
 
-**M0 lulus untuk dua fixture mandiri.** [Laporan dan reproduksi](resources-v02/m0/README.md) · [Host A M0](resources-v02/m0/a/index.html) · [Host B M0](resources-v02/m0/b/index.html) · [Baseline agent](resources-v02/m0/evidence/review.md). Run view-eecbb522 menguji empat MP4 dengan tiga reviewer tanpa skill. Riset penonton manusia masih terbuka.
+**M0 lulus untuk dua fixture mandiri.** [Laporan dan reproduksi](resources-v02/m0/README.md) · [Host A M0](resources-v02/m0/a/index.html) · [Host B M0](resources-v02/m0/b/index.html) · [Baseline agent](resources-v02/m0/evidence/review.md). Run view-eecbb522 menguji empat MP4 dengan tiga reviewer tanpa skill. Hasil pilot manusia dan keputusan dicatat di T07.
 
 **Bahan awal T01.** [Resources v02](resources-v02/README.md) · [A](resources-v02/hosts/a/index.html) · [B](resources-v02/hosts/b/index.html) · [Uji browser](resources-v02/evidence/browser.json) · [Prompt dan prosedur](resources-v02/storytelling/T01.md). Kedua fixture menggunakan program bersama. B belum mewakili game produksi independen.
 
@@ -70,7 +70,7 @@ Bukti tambahan tersedia dalam [manifest A](resources-v02/m0/a/manifest.json), [m
 
 - [x] Cek status Git, aturan repo dan perubahan sesi lain. Sepakati versi Node, Three.js, dependency lock, browser sasaran, satuan meter, sumbu dan koordinat dunia. Catat perangkat, GPU, refresh rate, DPR serta metode ukur.
 - [x] Buat animatic Jalur putus dan Suara di balik pintu. Catat keadaan masuk dan keluar, rahasia, respons, opsi tanpa interupsi dan kontrol bersih. Buat satu cacat per variasi. Susun [rancangan kelompok](resources-v02/m0/audience.md) untuk tiap versi.
-- [ ] Rekrut penonton baru dan jalankan pilot pemahaman manusia pada T07.
+- [x] Jalankan pilot pemahaman manusia pada T07. Status peserta baru tidak terverifikasi.
 - [x] Siapkan manifest, profil rig dan pemetaan lokasi, kamera dan prop opsional A/B. Rekam hash, ukuran dan versi pemutaran.
 - [ ] Pilot opsional Zafu ditunda. Siapkan manifest read-only untuk Wildkeeper, klip combat dan pedang ketika pilot dimulai. Jangan menyalin model ke rilis umum.
 - [x] Definisikan prompt uji dengan konteks yang sama. Jalankan agent tanpa instruksi khusus dan rekam apa yang luput. Pisahkan kunci dari materi yang diberikan ke pelaksana. Kunci berada di luar repo pada mesin yang sama.
@@ -129,22 +129,43 @@ Bukti tambahan tersedia dalam [manifest A](resources-v02/m0/a/manifest.json), [m
 
 ## T06 · Revisi blocking, kamera dan performa karakter
 
-- [ ] Setelah T05, animator memperbaiki langkah, tumpuan, putaran dan fokus pendengar. Sutradara mencoba perubahan durasi shot atau penempatan kamera secara terpisah.
-- [ ] Simpan versi induk dan perubahan tiap kandidat. Pertahankan gerak disengaja dan uji pemulihan versi awal.
+**Kandidat M2 tersedia.** [Pemutar](resources-v02/m2/index.html) · [Laporan](resources-v02/m2/README.md) · [Metrik](resources-v02/m2/evidence/metrics.json) · [Kontak sepatu](resources-v02/m2/evidence/feet.json). Uji teknis dua profil selesai. Keputusan uji penonton untuk revisi terpilih dicatat di T07.
+
+- [x] Setelah T05, animator memperbaiki langkah, tumpuan, putaran dan fokus pendengar. Sutradara mencoba perubahan durasi shot atau penempatan kamera secara terpisah.
+- [x] Simpan versi induk dan perubahan tiap kandidat. Pertahankan gerak disengaja dan uji pemulihan versi awal.
 
 **Lulus bila** perubahan dapat dibatalkan, penyebab terbaca dan pemeriksaan tubuh, arah layar serta waktu reveal tidak menemukan regresi.
 
+**Jalur Putus R2** memperpanjang adegan dari 12 ke 20 detik. [Pemutar dan acuan](resources-v02/m2-r2/index.html) · [Catatan revisi](resources-v02/m2-r2/README.md) · [Uji teknis](resources-v02/m2-r2/evidence/check.json) · [Pilot acak teks panjang](T07-jalur-putus-R2.zip). [Evaluasi R2](resources-v02/m2-r2/evaluasi-T07.md) mencatat satu respons yang mengenali perubahan rute dan memilih jalur kanan.
+
+**Suara di Balik Pintu R2** tersedia dalam [pemutar tiga versi](resources-v02/m2-door-r2/index.html). [Uji teknis](resources-v02/m2-door-r2/evidence/check.json) selesai untuk dua profil. [Pilot B1](T07-pintu-R2.zip) membandingkan acuan M2 dengan revisi bayangan. Versi gestur diuji terpisah. [Panduan](resources-v02/m2-door-r2/README.md). [Evaluasi tiga versi B1](resources-v02/m2-door-r2/evaluasi-T07.md) mencatat satu respons per versi. Pada versi gestur, peserta mengenali tamu di luar dan menafsirkan reaksi sebagai takut. Temuan ini menjadi dasar uji interior R3 dan atribusi suara.
+
+**Suara di Balik Pintu R3** membandingkan interior tertutup dengan R2 bayangan + akting. [Pemutar](resources-v02/m2-door-r3/index.html) · [Perbandingan](resources-v02/m2-door-r3/evidence/compare.jpg) · [Uji teknis dua profil](resources-v02/m2-door-r3/evidence/check.json) · [Panduan C1](resources-v02/m2-door-r3/README.md) · [Paket penonton](T07-pintu-R3.zip). [Evaluasi empat versi](resources-v02/m2-door-r3/evaluasi-T07.md) mencatat satu respons C1 untuk R3. Posisi kedua pihak dan permintaan menunggu terbaca. Keraguan penjaga belum terkonfirmasi. Pembanding R2 akting dengan C1 masih diperlukan.
+
+**Suara di Balik Pintu R4** menguji perintah dan alasan penjaga dengan alternatif A. [Pemutar](resources-v02/m2-door-r4/index.html) · [Catatan dialog](resources-v02/m2-door-r4/README.md) · [Uji teknis](resources-v02/m2-door-r4/evidence/check.json) · [Pilot D1](T07-pintu-R4.zip). Kedua klip memakai suara penjaga baru yang sama. [Evaluasi lima versi](resources-v02/m2-door-r4/evaluasi-T07.md) mencatat satu respons D1 yang mengaitkan dua bayangan dengan pengakuan tamu dan keputusan menunda akses. R4 dipilih untuk T08. Pembanding D1 belum memiliki respons.
+
 ## T07 · Uji penonton dan transisi
 
-- [ ] Setelah T06, QA menjalankan [uji pertama](riset-v02/uji.md) dengan penonton baru. Bandingkan teks panjang, audio penuh dan bisu dengan caption.
-- [ ] Integrator menguji skip sebelum dan sesudah perubahan dunia, replay arsip, cancel dan input pertama. Periksa status kamera, misi, audio dan kendali.
+**PASS · Uji penonton T07 diterima oleh pemilik proyek.** Versi terpilih untuk T08 adalah [Jalur Putus R2](resources-v02/m2-r2/evaluasi-T07.md) dan [Suara di Balik Pintu R4 alternatif A](resources-v02/m2-door-r4/evaluasi-T07.md). Keputusan berlaku untuk pilot yang sudah ditinjau. Cakupan kondisi lain dicatat terpisah dalam verifikasi FR00 di T08.
+
+**Riwayat pilot.** Dua respons eksploratif Jalur Putus sudah ditinjau, satu per versi dengan teks panjang. [Pilot awal Suara di Balik Pintu](resources-v02/m2/evaluasi-T07-pintu.md) mendapat satu respons B1 dengan audio penuh. Pada M2 awal hanya reaksi kaget yang terbaca. Pada R4, keraguan dan keputusan menahan tamu terbaca dalam satu respons eksploratif. Belum ada pembanding dari penonton baru. [Paket anonim](M2-penonton.zip) · [Panduan](resources-v02/m2/audience.md) · [Rekap privat](resources-v02/m2/review.html). Dua adegan × dua kamera × tiga kondisi. Jawaban sintetis tidak dihitung. Simulasi status misi belum mewakili game produksi.
+
+- [x] Pemilik proyek menerima hasil [uji penonton](riset-v02/uji.md) untuk R2 dengan teks panjang dan R4 dengan audio penuh. Perbandingan semua kondisi belum lengkap.
+- [x] Integrator menguji skip sebelum dan sesudah perubahan dunia, replay arsip, cancel dan input pertama. Periksa status kamera, misi, audio dan kendali.
 
 **Lulus bila** fakta wajib didukung jawaban penonton, rahasia terjaga, kondisi akhir tepat dan revisi yang merusak hasil bisa ditolak.
 
 ## T08 · MVP dua adegan
 
-- [ ] Setelah T07, muat ulang hasil bake Jalur putus dan Suara di balik pintu di browser. Bandingkan cue, pose, cut dan state dengan pratinjau. Catat frame pacing perangkat.
-- [ ] Simpan cuplikan sebelum dan sesudah, laporan pemahaman per kondisi, kontrol negatif, hasil skip dan batas dukungan.
+**T08 PASS · M2 ditutup untuk pilot offline** sesuai penerimaan T07. [Buka MVP](resources-v02/m2-final/index.html) · [Arsip final](redscale-M2-final.zip) · [Laporan per kondisi](resources-v02/m2-final/README.md) · [Hasil reload dan kontrol negatif](resources-v02/m2-final/evidence/verify.json) · [Pacing](resources-v02/m2-final/evidence/pace.json) · [Pengulangan](resources-v02/m2-final/evidence/repeat.json).
+
+Jalur Putus R2 dan Suara di Balik Pintu R4 lulus verifikasi fungsi di kedua profil. Dua dari enam kondisi akhir memiliki respons manusia. Empat kondisi lainnya hanya memiliki bukti teknis. Cakupan FR00 lintas kondisi dan kinerja produksi belum dinyatakan lulus. Satu jeda 177,4 ms pada profil B melewatkan lima frame dan tidak terulang dalam dua pengukuran berikutnya.
+
+**Riwayat awal M2.** [Uji reload](resources-v02/m2/evidence/test.json) · [Pengukuran 720p](resources-v02/m2/evidence/pace.json). p95 interval perubahan frame 42,0–42,5 ms pada layar 144 Hz. Perlu pengukuran terpisah untuk profil 60 Hz.
+
+- [x] Sebagai verifikasi awal, muat ulang hasil bake Jalur putus dan Suara di balik pintu di browser. Bandingkan cue, pose, cut dan state dengan pratinjau. Catat frame pacing perangkat.
+- [x] Simpan cuplikan sebelum dan sesudah, kontrol negatif, hasil skip dan batas dukungan.
+- [x] Catat bukti dan batas pemahaman per kondisi. Verifikasi ulang kedua kandidat setelah T07 pada dua profil dan tiga kondisi pemutaran.
 
 **Lulus bila** kedua adegan memenuhi FR00 dan uji teknis T02–T07 pada hasil akhir. Detail genggaman diperiksa saat relevan di T09.
 
@@ -232,6 +253,8 @@ Bukti tambahan tersedia dalam [manifest A](resources-v02/m0/a/manifest.json), [m
 **Lulus bila** penonton dapat menyebut apa yang berubah, siapa yang bereaksi dan objek mana yang penting. Tidak ada perpindahan prop atau orientasi ruang yang tidak dimaksudkan. Catat perbedaan pendapat reviewer.
 
 ## T11 · Integrasi dan performa lintas proyek
+
+- [ ] Tindak lanjuti [pengukuran T08](resources-v02/m2-final/README.md). Ulangi pada layar 60 Hz, ukur presentasi frame dan telusuri jeda Pintu B sekitar detik 4,3.
 
 **Penanggung jawab:** integrator Three.js dan QA perangkat. **Prasyarat:** T08. Ulangi setelah T10.
 

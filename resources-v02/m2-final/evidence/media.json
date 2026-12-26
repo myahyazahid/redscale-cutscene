@@ -1,0 +1,56 @@
+[
+  {
+    "scene": "bridge",
+    "mode": "full",
+    "path": "../m2-r2/media/bridge-candidate.mp4",
+    "seconds": 20,
+    "frames": 600,
+    "sha256": "ddf8b36df96d1f3188c28facea8bbeb456b220b5600e47c5503e575bacc69d1e",
+    "audio": true
+  },
+  {
+    "scene": "bridge",
+    "mode": "mute",
+    "path": "media/bridge-mute.mp4",
+    "seconds": 20,
+    "frames": 600,
+    "sha256": "1ff71638fe80631f373bdba7b845441973165c2a7b102039b9609b9880e90c86",
+    "audio": false
+  },
+  {
+    "scene": "bridge",
+    "mode": "long",
+    "path": "../m2-r2/media/bridge-long.mp4",
+    "seconds": 20,
+    "frames": 600,
+    "sha256": "602048d6b2244edc6c4eeb20b18b8b07421cf48a4d2efc57d19396d1233cdf1a",
+    "audio": true
+  },
+  {
+    "scene": "door",
+    "mode": "full",
+    "path": "../m2-door-r4/media/door-candidate.mp4",
+    "seconds": 14,
+    "frames": 420,
+    "sha256": "7e61f0d284dbc8537a5340672c5aedd05282e214051d47d4aed1d25b8a76d78e",
+    "audio": true
+  },
+  {
+    "scene": "door",
+    "mode": "mute",
+    "path": "media/door-mute.mp4",
+    "seconds": 14,
+    "frames": 420,
+    "sha256": "05d226c48d7673eab5f1da2a3ad024d12449da5aa4160c6bdb6f3268358bd88e",
+    "audio": false
+  },
+  {
+    "scene": "door",
+    "mode": "long",
+    "path": "media/door-long.mp4",
+    "seconds": 14,
+    "frames": 420,
+    "sha256": "12a6796aaa44cd00d3c112f98fa17e1e71e1565bf300e54a992209c578c3d18c",
+    "audio": true
+  }
+]
