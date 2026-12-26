@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "scope": "Descriptive reference only. No measured prop contacts. II = index, V = little finger. Null examples require new fixtures.",
+  "profiles": [
+    {
+      "id": "power",
+      "task": "Alat bergagang",
+      "zones": "telapak dan ruas tengah jari II–V",
+      "opposition": "ibu jari mengunci dari sisi lawan",
+      "check": "cari gap dekat pangkal jari dan tembus gagang",
+      "example": "KinemIQ / Idle_with_a_sword"
+    },
+    {
+      "id": "cylinder",
+      "task": "Botol atau cangkir tanpa gagang",
+      "zones": "bantalan jari mengitari badan silinder",
+      "opposition": "ibu jari berlawanan dengan jari lain",
+      "check": "periksa diameter terhadap aperture dan selip rotasi",
+      "example": "Rocketbox / drink"
+    },
+    {
+      "id": "pinch",
+      "task": "Kartu tipis",
+      "zones": "ujung ibu jari dan telunjuk pada sisi berbeda",
+      "opposition": "ujung melawan ujung",
+      "check": "ukur dua sisi secara terpisah agar jari tidak melewati kartu",
+      "example": null
+    },
+    {
+      "id": "tripod",
+      "task": "Pena",
+      "zones": "ibu jari, telunjuk dan sisi jari tengah",
+      "opposition": "dua pengarah dan satu penopang",
+      "check": "cek ujung pena saat bergerak, jari lain boleh rileks",
+      "example": null
+    },
+    {
+      "id": "hook",
+      "task": "Pegangan tas",
+      "zones": "sisi dalam ruas II–V di bawah pegangan",
+      "opposition": "ibu jari opsional",
+      "check": "beban menggantung pada lekuk jari, bukan punggung tangan",
+      "example": null
+    },
+    {
+      "id": "sphere",
+      "task": "Bola",
+      "zones": "telapak cekung dan jari menyebar",
+      "opposition": "ibu jari melawan kelompok jari",
+      "check": "uji jarak radial dan perubahan arah telapak",
+      "example": null
+    },
+    {
+      "id": "support",
+      "task": "Nampan",
+      "zones": "permukaan atas telapak dan jari",
+      "opposition": "gaya dukung dari bawah",
+      "check": "cek orientasi penopang serta kemiringan benda",
+      "example": null
+    },
+    {
+      "id": "flat-palm",
+      "task": "Bertumpu di meja",
+      "zones": "tumit telapak dan area sesuai pose",
+      "opposition": "tidak mengunci benda",
+      "check": "uji bidang berbatas dan jari melewati tepi",
+      "example": "Rocketbox / work_table"
+    },
+    {
+      "id": "two-hand",
+      "task": "Kotak atau alat panjang",
+      "zones": "dua anchor lokal terpisah",
+      "opposition": "dua tangan menahan beban bersama",
+      "check": "satu pemilik transformasi dan tangan pendukung menjaga jarak",
+      "example": "ACCAD / LiftBox"
+    },
+    {
+      "id": "handshake",
+      "task": "Berjabat tangan",
+      "zones": "sisi telapak yang saling berhadapan",
+      "opposition": "kedua ibu jari berada di sisi yang wajar",
+      "check": "uji dua rig, pertahankan kontak selama fase yang disepakati",
+      "example": null
+    }
+  ]
+}

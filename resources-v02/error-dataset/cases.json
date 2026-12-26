@@ -1,0 +1,57 @@
+{
+  "clean": [
+    "Acuan",
+    "both",
+    "Tanpa injeksi"
+  ],
+  "slide": [
+    "Gerak",
+    "bridge",
+    "Panggul bergeser saat kaki diam 4–6 s"
+  ],
+  "freeze": [
+    "Akting",
+    "both",
+    "Kepala tidak berorientasi ke sumber"
+  ],
+  "occlude": [
+    "Kamera",
+    "both",
+    "Target kamera meleset 3–5 s"
+  ],
+  "late": [
+    "Audio",
+    "both",
+    "Cue utama terlambat 1 s"
+  ],
+  "spoiler": [
+    "Teks",
+    "door",
+    "Nama sumber bocor saat dialog pertama"
+  ],
+  "early": [
+    "Narasi",
+    "door",
+    "Bayangan kedua muncul sebelum pengakuan"
+  ],
+  "intact": [
+    "Ruang",
+    "bridge",
+    "Papan tetap utuh meski suara runtuh"
+  ],
+  "dark": [
+    "Cahaya",
+    "both",
+    "Eksposur jatuh saat reveal"
+  ],
+  "cut": [
+    "Edit",
+    "both",
+    "Shot kedua hilang"
+  ],
+  "lock": [
+    "Kontrol",
+    "both",
+    "Kontrol tidak kembali setelah selesai"
+  ]
+}

@@ -1,0 +1,2 @@
+const fs=require('node:fs')
+fs.writeFileSync('models.js','window.models='+JSON.stringify(['studio-accad','rocketbox-female-adult-02','contact-lab'].map(n=>fs.readFileSync('models/'+n+'.glb','base64'))))

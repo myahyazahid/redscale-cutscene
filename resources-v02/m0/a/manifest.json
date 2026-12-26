@@ -1,0 +1,307 @@
+{
+  "host": "A",
+  "core": "3d7b92ca9615cc8a5f7dc9bef80778cf13233b2fb934e63b656e4279a3092949",
+  "hash": "86806c23a995827f9fe57e36d3b05e409868d4ac2545f3cc1aa8ce68de1287a7",
+  "scenes": {
+    "bridge": {
+      "version": 1,
+      "id": "bridge",
+      "host": "A",
+      "units": "m",
+      "up": "+Y",
+      "seed": 42,
+      "hz": 30,
+      "duration": 12,
+      "actor": {
+        "id": "guard",
+        "scale": 1,
+        "root": "guard",
+        "type": "rigid hierarchy",
+        "joints": [
+          "spine",
+          "head",
+          "arm-1",
+          "arm1",
+          "hip-1",
+          "hip1"
+        ],
+        "supports": {
+          "skin": false,
+          "morph": false,
+          "fingers": false
+        }
+      },
+      "location": "bridge",
+      "axes": {
+        "north": "-Z",
+        "east": "+X"
+      },
+      "camera": "perspective",
+      "entry": "north",
+      "exit": "east",
+      "props": [
+        "tower",
+        "plank3"
+      ],
+      "shots": [
+        {
+          "id": "approach",
+          "from": 0,
+          "to": 3
+        },
+        {
+          "id": "break",
+          "from": 3,
+          "to": 5
+        },
+        {
+          "id": "reaction",
+          "from": 5,
+          "to": 8
+        },
+        {
+          "id": "east",
+          "from": 8,
+          "to": 12
+        }
+      ],
+      "audio": [
+        {
+          "id": "sound0",
+          "asset": "wind",
+          "at": 0,
+          "gain": 0.55,
+          "length": 12
+        },
+        {
+          "id": "sound1",
+          "asset": "step",
+          "at": 0,
+          "gain": 0.55,
+          "length": 2
+        },
+        {
+          "id": "sound2",
+          "asset": "step",
+          "at": 1.63,
+          "gain": 0.5,
+          "length": 2
+        },
+        {
+          "id": "sound3",
+          "asset": "crash",
+          "at": 3,
+          "gain": 0.8,
+          "length": 3
+        }
+      ],
+      "captions": [
+        {
+          "id": "cc0",
+          "from": 0,
+          "to": 2.9,
+          "text": "[Langkah berlari]"
+        },
+        {
+          "id": "cc1",
+          "from": 3,
+          "to": 5.5,
+          "text": "[Jembatan runtuh]"
+        }
+      ]
+    },
+    "door": {
+      "version": 1,
+      "id": "door",
+      "host": "A",
+      "units": "m",
+      "up": "+Y",
+      "seed": 42,
+      "hz": 30,
+      "duration": 14,
+      "actor": {
+        "id": "guard",
+        "scale": 1,
+        "root": "guard",
+        "type": "rigid hierarchy",
+        "joints": [
+          "spine",
+          "head",
+          "arm-1",
+          "arm1",
+          "hip-1",
+          "hip1"
+        ],
+        "supports": {
+          "skin": false,
+          "morph": false,
+          "fingers": false
+        }
+      },
+      "location": "door",
+      "axes": {
+        "north": "-Z",
+        "east": "+X"
+      },
+      "camera": "perspective",
+      "entry": "closed",
+      "exit": "locked",
+      "props": [
+        "door",
+        "shadow1"
+      ],
+      "shots": [
+        {
+          "id": "room",
+          "from": 0,
+          "to": 3
+        },
+        {
+          "id": "listen",
+          "from": 3,
+          "to": 7
+        },
+        {
+          "id": "slit",
+          "from": 7,
+          "to": 10
+        },
+        {
+          "id": "reply",
+          "from": 10,
+          "to": 14
+        }
+      ],
+      "audio": [
+        {
+          "id": "sound0",
+          "asset": "music",
+          "at": 0,
+          "gain": 0.35,
+          "length": 14
+        },
+        {
+          "id": "sound1",
+          "asset": "knock",
+          "at": 1,
+          "gain": 0.8,
+          "length": 2
+        },
+        {
+          "id": "sound2",
+          "asset": "outside",
+          "at": 3,
+          "gain": 0.95,
+          "length": 3
+        },
+        {
+          "id": "sound3",
+          "asset": "guard",
+          "at": 9.3,
+          "gain": 0.98,
+          "length": 3
+        }
+      ],
+      "captions": [
+        {
+          "id": "cc0",
+          "from": 1,
+          "to": 2.9,
+          "text": "[Ketukan dari balik pintu]"
+        },
+        {
+          "id": "cc1",
+          "from": 3,
+          "to": 6,
+          "text": "Suara di luar   /   Aku sendirian."
+        },
+        {
+          "id": "cc2",
+          "from": 10,
+          "to": 13,
+          "text": "Penjaga   /   Tunggu di situ."
+        }
+      ]
+    }
+  },
+  "durations": {
+    "outside": 3,
+    "guard": 3,
+    "knock": 2,
+    "wind": 12,
+    "crash": 3,
+    "step": 2,
+    "music": 14
+  },
+  "inputs": {
+    "view.html": "e14061d3b18674fcc44fba32c2f38dabd24dfd3ee8773353c987fe545a5e7fb4",
+    "build.mjs": "85195a29ab5c1c7312e4fc9929f52819000676ec186315ebb4799364bbf59b70",
+    "contract.js": "6d648edf1a77e3d9c1dce367dd408599a4c0c9d9619b5c5087024e9c6cd6a79d",
+    "player.js": "fccc6a820ba576c68ddb9530c3d098be769f0dc8dadc16c78b82dc1391f52493",
+    "../animations/pose.js": "35e19817eb36e84f069552677b25882304bbf24ae78a2681df25c1fbb3b2a74e",
+    "../cinematography/camera.js": "628b41549c437267cff85ca9a58d7c82539531d19eec647b8fce50181b4a183d",
+    "../props/kit.js": "bfb325e29f50040f0ae43650894e4260a8dceabb5b89c4371c5a7419dc63b0fe",
+    "../environments/sets.js": "6cf21b4984fb32d097cd37b3428362bab64611991afe0ea180749f6c3938bde0",
+    "../lighting/presets.js": "045f2d4c20b78a63337c86ae850a8bddd1b99849b9f9282e12d3f26d40bbf9b6",
+    "../vfx/dust.js": "ae59767c4e5cc0f31c0bf098bde5133b5af269401b5814cce38dee3bd2fbb0a6",
+    "../characters/actor.js": "0f6c6540dbffd22468616ebdf074ee45da8165e21e19d2f394b73414f1306b28",
+    "../test-scenes/scenes.json": "ec7c25f8b8dfe2cb96889def39adf383b7049dab31af0a60d90483b2fb6526d6",
+    "../error-dataset/cases.json": "e0c1d6a62f7526d32867456950c9ee7ffe88563f10ba596c83b0186adcac3128",
+    "../package-lock.json": "69503e0cab1b83c16bbf51ed3cadd0fc25c29df6ed6e32277313b7fad3765dc6",
+    "../audio/index.json": "0ca8d6e7208de2ad60ad19e8aca2d436be851c5a3a1a5033090c7c23674c8018",
+    "a/main.js": "5a8d6818d7c48352529cb5af03da831ba80bddead76c1d1724ee30a1834d9d67"
+  },
+  "htmlHash": "7c7ea95db9bd5dc313aabecc5dadabf3637989f3f435528e302c3377eee74185",
+  "bytes": 10518926,
+  "audio": {
+    "outside": {
+      "file": "audio/outside.wav",
+      "rate": 48000,
+      "channels": 2,
+      "seconds": 3,
+      "sha256": "ed47bc08970a1e067b32ccdbf203ab5e692291f6bf9f85f2dcd9ca73e48c8a4f"
+    },
+    "guard": {
+      "file": "audio/guard.wav",
+      "rate": 48000,
+      "channels": 2,
+      "seconds": 3,
+      "sha256": "5d56a866bc9eb1b3f4b520ae7d39623db27e1ee5e6e096e39f864c543bd9f4b6"
+    },
+    "knock": {
+      "file": "audio/knock.wav",
+      "rate": 48000,
+      "channels": 2,
+      "seconds": 2,
+      "sha256": "a55adf523e1ab1a8399df6a8415f1468ceee4ac9817ebab9b410dfeeda317ba8"
+    },
+    "wind": {
+      "file": "audio/wind.wav",
+      "rate": 48000,
+      "channels": 2,
+      "seconds": 12,
+      "sha256": "3b3f61175419b2ec87419bd462e84eb7a12658828c58fc8c4275319d0b13b71d"
+    },
+    "crash": {
+      "file": "audio/crash.wav",
+      "rate": 48000,
+      "channels": 2,
+      "seconds": 3,
+      "sha256": "5b78e407b008b470b2605d1860e41af248dc42b3ff6d2f0de739a6d734cb0a1a"
+    },
+    "step": {
+      "file": "audio/step.wav",
+      "rate": 48000,
+      "channels": 2,
+      "seconds": 2,
+      "sha256": "7ee06296fe65bbe6f0e9e5bd0ffe69adbc73dc66f97ec3358072538faba739fa"
+    },
+    "music": {
+      "file": "audio/music.wav",
+      "rate": 48000,
+      "channels": 2,
+      "seconds": 14,
+      "sha256": "5e7bd00f00a2c0799713ff1c30753fc8ff5ed95e67b9a61a7053bd5fdff98fac"
+    }
+  }
+}

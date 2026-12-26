@@ -1,0 +1,30 @@
+{
+  "bridge-clean.mp4": {
+    "frames": "144",
+    "seconds": 12,
+    "audio": "7d84890e75e23fdd5a0e03aebe6846fb762f49b78a2366c012797725d37249a4"
+  },
+  "bridge-intact.mp4": {
+    "frames": "144",
+    "seconds": 12,
+    "audio": "7d84890e75e23fdd5a0e03aebe6846fb762f49b78a2366c012797725d37249a4"
+  },
+  "bridge": {
+    "differentDecodedPixelsAt": 4,
+    "identicalAudio": true
+  },
+  "door-clean.mp4": {
+    "frames": "168",
+    "seconds": 14,
+    "audio": "c7888a80f9e98b91da0ba23067c8921d261daa961e9ca744d0e3152d2bb6ad42"
+  },
+  "door-early.mp4": {
+    "frames": "168",
+    "seconds": 14,
+    "audio": "c7888a80f9e98b91da0ba23067c8921d261daa961e9ca744d0e3152d2bb6ad42"
+  },
+  "door": {
+    "differentDecodedPixelsAt": 2.5,
+    "identicalAudio": true
+  }
+}

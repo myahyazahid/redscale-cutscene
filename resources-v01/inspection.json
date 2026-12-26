@@ -1,0 +1,657 @@
+{
+  "three": "180",
+  "report": {
+    "contact-lab.glb": {
+      "bones": [],
+      "weightedFingers": [],
+      "morphs": [],
+      "clips": {}
+    },
+    "rocketbox-female-adult-02.glb": {
+      "bones": [
+        "Bip01_Pelvis",
+        "Bip01_Spine",
+        "Bip01_L_Thigh",
+        "Bip01_L_Calf",
+        "Bip01_L_Foot",
+        "Bip01_L_Toe0",
+        "Bip01_R_Thigh",
+        "Bip01_R_Calf",
+        "Bip01_R_Foot",
+        "Bip01_R_Toe0",
+        "Bip01_Spine1",
+        "Bip01_Spine2",
+        "Bip01_Neck",
+        "Bip01_Head",
+        "Bip01_LCaninus",
+        "Bip01_LCheek",
+        "Bip01_LEye",
+        "Bip01_LEyeBlinkBottom",
+        "Bip01_LEyeBlinkTop",
+        "Bip01_LInnerEyebrow",
+        "Bip01_LMasseter",
+        "Bip01_LMouthCorner",
+        "Bip01_LOuterEyebrow",
+        "Bip01_LUpperlip",
+        "Bip01_MJaw",
+        "Bip01_LMouthBottom",
+        "Bip01_MBottomLip",
+        "Bip01_MTongue",
+        "Bip01_RMouthBottom",
+        "Bip01_MMiddleEyebrow",
+        "Bip01_MNose",
+        "Bip01_MUpperLip",
+        "Bip01_RCaninus",
+        "Bip01_RCheek",
+        "Bip01_REye",
+        "Bip01_REyeBlinkBottom",
+        "Bip01_REyeBlinkTop",
+        "Bip01_RInnerEyebrow",
+        "Bip01_RMasseter",
+        "Bip01_RMouthCorner",
+        "Bip01_ROuterEyebrow",
+        "Bip01_RUpperlip",
+        "Bip01_L_Clavicle",
+        "Bip01_L_UpperArm",
+        "Bip01_L_Forearm",
+        "Bip01_L_Hand",
+        "Bip01_L_Finger0",
+        "Bip01_L_Finger01",
+        "Bip01_L_Finger02",
+        "Bip01_L_Finger1",
+        "Bip01_L_Finger11",
+        "Bip01_L_Finger12",
+        "Bip01_L_Finger2",
+        "Bip01_L_Finger21",
+        "Bip01_L_Finger22",
+        "Bip01_L_Finger3",
+        "Bip01_L_Finger31",
+        "Bip01_L_Finger32",
+        "Bip01_L_Finger4",
+        "Bip01_L_Finger41",
+        "Bip01_L_Finger42",
+        "Bip01_R_Clavicle",
+        "Bip01_R_UpperArm",
+        "Bip01_R_Forearm",
+        "Bip01_R_Hand",
+        "Bip01_R_Finger0",
+        "Bip01_R_Finger01",
+        "Bip01_R_Finger02",
+        "Bip01_R_Finger1",
+        "Bip01_R_Finger11",
+        "Bip01_R_Finger12",
+        "Bip01_R_Finger2",
+        "Bip01_R_Finger21",
+        "Bip01_R_Finger22",
+        "Bip01_R_Finger3",
+        "Bip01_R_Finger31",
+        "Bip01_R_Finger32",
+        "Bip01_R_Finger4",
+        "Bip01_R_Finger41",
+        "Bip01_R_Finger42"
+      ],
+      "weightedFingers": [
+        "Bip01_L_Finger0",
+        "Bip01_R_Finger0",
+        "Bip01_L_Finger2",
+        "Bip01_L_Finger1",
+        "Bip01_L_Finger11",
+        "Bip01_L_Finger12",
+        "Bip01_L_Finger01",
+        "Bip01_L_Finger02",
+        "Bip01_L_Finger4",
+        "Bip01_L_Finger41",
+        "Bip01_L_Finger3",
+        "Bip01_L_Finger31",
+        "Bip01_L_Finger32",
+        "Bip01_L_Finger21",
+        "Bip01_L_Finger22",
+        "Bip01_L_Finger42",
+        "Bip01_R_Finger2",
+        "Bip01_R_Finger1",
+        "Bip01_R_Finger11",
+        "Bip01_R_Finger12",
+        "Bip01_R_Finger01",
+        "Bip01_R_Finger02",
+        "Bip01_R_Finger3",
+        "Bip01_R_Finger21",
+        "Bip01_R_Finger22",
+        "Bip01_R_Finger31",
+        "Bip01_R_Finger32",
+        "Bip01_R_Finger4",
+        "Bip01_R_Finger41",
+        "Bip01_R_Finger42"
+      ],
+      "morphs": [
+        "AA_VI_00_Sil",
+        "AA_VI_01_PP",
+        "AA_VI_02_FF",
+        "AA_VI_03_TH",
+        "AA_VI_04_DD",
+        "AA_VI_05_KK",
+        "AA_VI_06_CH",
+        "AA_VI_07_SS",
+        "AA_VI_08_nn",
+        "AA_VI_09_RR",
+        "AA_VI_10_aa",
+        "AA_VI_11_E",
+        "AA_VI_12_I",
+        "AA_VI_13_O",
+        "AA_VI_14_U",
+        "AK_01_BrowDownLeft",
+        "AK_02_BrowDownRight",
+        "AK_03_BrowInnerUp",
+        "AK_04_BrowOuterUpLeft",
+        "AK_05_BrowOuterUpRight",
+        "AK_06_CheekPuff",
+        "AK_07_CheekSquintLeft",
+        "AK_08_CheekSquintRight",
+        "AK_09_EyeBlinkLeft",
+        "AK_10_EyeBlinkRight",
+        "AK_11_EyeLookDownLeft",
+        "AK_12_EyeLookDownRight",
+        "AK_13_EyeLookInLeft",
+        "AK_14_EyeLookInRight",
+        "AK_15_EyeLookOutLeft",
+        "AK_16_EyeLookOutRight",
+        "AK_17_EyeLookUpLeft",
+        "AK_18_EyeLookUpRight",
+        "AK_19_EyeSquintLeft",
+        "AK_20_EyeSquintRight",
+        "AK_21_EyeWideLeft",
+        "AK_22_EyeWideRight",
+        "AK_23_JawForward",
+        "AK_24_JawLeft",
+        "AK_25_JawOpen",
+        "AK_26_JawRight",
+        "AK_27_MouthClose",
+        "AK_28_MouthDimpleLeft",
+        "AK_29_MouthDimpleRight",
+        "AK_30_MouthFrownLeft",
+        "AK_31_MouthFrownRight",
+        "AK_32_MouthFunnel",
+        "AK_33_MouthLeft",
+        "AK_34_MouthLowerDownLeft",
+        "AK_35_MouthLowerDownRight",
+        "AK_36_MouthPressLeft",
+        "AK_37_MouthPressRight",
+        "AK_38_MouthPucker",
+        "AK_39_MouthRight",
+        "AK_40_MouthRollLower",
+        "AK_41_MouthRollUpper",
+        "AK_42_MouthShrugLower",
+        "AK_43_MouthShrugUpper",
+        "AK_44_MouthSmileLeft",
+        "AK_45_MouthSmileRight",
+        "AK_46_MouthStretchLeft",
+        "AK_47_MouthStretchRight",
+        "AK_48_MouthUpperUpLeft",
+        "AK_49_MouthUpperUpRight",
+        "AK_50_NoseSneerLeft",
+        "AK_51_NoseSneerRight",
+        "AK_52_TongueOut"
+      ],
+      "clips": {}
+    },
+    "studio-accad.glb": {
+      "bones": [
+        "Hips",
+        "ToSpine",
+        "Spine",
+        "Spine1",
+        "Neck",
+        "Head",
+        "LeftShoulder",
+        "LeftArm",
+        "LeftForeArm",
+        "LeftHand",
+        "RightShoulder",
+        "RightArm",
+        "RightForeArm",
+        "RightHand",
+        "LeftUpLeg",
+        "LeftLeg",
+        "LeftFoot",
+        "LeftToeBase",
+        "RightUpLeg",
+        "RightLeg",
+        "RightFoot",
+        "RightToeBase"
+      ],
+      "weightedFingers": [],
+      "morphs": [],
+      "clips": {
+        "Stand": {
+          "duration": 2.9999969005584717,
+          "minY": [
+            "0.040",
+            "0.040",
+            "0.040",
+            "0.040",
+            "0.040"
+          ]
+        },
+        "Look": {
+          "duration": 21.266645431518555,
+          "minY": [
+            "0.038",
+            "0.035",
+            "0.035",
+            "0.035",
+            "0.035"
+          ]
+        },
+        "PickUpBox": {
+          "duration": 6.266660213470459,
+          "minY": [
+            "0.035",
+            "0.035",
+            "0.039",
+            "0.040",
+            "0.039"
+          ]
+        },
+        "LiftBox": {
+          "duration": 8.366658210754395,
+          "minY": [
+            "0.039",
+            "0.039",
+            "0.041",
+            "0.042",
+            "0.040"
+          ]
+        },
+        "Crouch": {
+          "duration": 5.066661834716797,
+          "minY": [
+            "0.037",
+            "0.036",
+            "0.040",
+            "0.040",
+            "0.037"
+          ]
+        },
+        "StandToWalk": {
+          "duration": 6.2333269119262695,
+          "minY": [
+            "0.038",
+            "0.031",
+            "0.020",
+            "0.026",
+            "0.001"
+          ]
+        },
+        "WalkToStand": {
+          "duration": 5.499994277954102,
+          "minY": [
+            "0.034",
+            "0.040",
+            "0.044",
+            "0.034",
+            "0.035"
+          ]
+        },
+        "Walk1": {
+          "duration": 7.633325576782227,
+          "minY": [
+            "-0.003",
+            "0.018",
+            "0.041",
+            "0.070",
+            "0.062"
+          ]
+        },
+        "WalkTurnLeft90": {
+          "duration": 7.099992752075195,
+          "minY": [
+            "0.048",
+            "0.052",
+            "0.028",
+            "0.054",
+            "0.065"
+          ]
+        },
+        "Run": {
+          "duration": 1.1666655540466309,
+          "minY": [
+            "0.015",
+            "0.040",
+            "0.063",
+            "0.178",
+            "0.103"
+          ]
+        }
+      }
+    }
+  },
+  "raw": [
+    {
+      "file": "eric1.bvh",
+      "seconds": 59.98926544189453
+    },
+    {
+      "file": "Female1_A01_Stand.bvh",
+      "seconds": 2.9999969005584717
+    },
+    {
+      "file": "Female1_A02_Sway.bvh",
+      "seconds": 12.033321380615234
+    },
+    {
+      "file": "Female1_A02_SwayT2.bvh",
+      "seconds": 15.933317184448242
+    },
+    {
+      "file": "Female1_A03_Swing.bvh",
+      "seconds": 14.499985694885254
+    },
+    {
+      "file": "Female1_A03_SwingT2.bvh",
+      "seconds": 8.133325576782227
+    },
+    {
+      "file": "Female1_A04_Look.bvh",
+      "seconds": 21.266645431518555
+    },
+    {
+      "file": "Female1_A05_PickUpBox.bvh",
+      "seconds": 6.266660213470459
+    },
+    {
+      "file": "Female1_A06_LiftBox.bvh",
+      "seconds": 8.366658210754395
+    },
+    {
+      "file": "Female1_A06_LiftBoxT2.bvh",
+      "seconds": 7.066659450531006
+    },
+    {
+      "file": "Female1_A07_Crouch.bvh",
+      "seconds": 5.066661834716797
+    },
+    {
+      "file": "Female1_A08_CrouchToLie.bvh",
+      "seconds": 6.433326721191406
+    },
+    {
+      "file": "Female1_A09_LieT2.bvh",
+      "seconds": 7.866658687591553
+    },
+    {
+      "file": "Female1_A10_LieToCrouch.bvh",
+      "seconds": 4.366662502288818
+    },
+    {
+      "file": "Female1_A11_CrawlForward.bvh",
+      "seconds": 19.999980926513672
+    },
+    {
+      "file": "Female1_A12_CrawlBackwards.bvh",
+      "seconds": 22.0666446685791
+    },
+    {
+      "file": "Female1_A13_Skipping.bvh",
+      "seconds": 4.499995708465576
+    },
+    {
+      "file": "Female1_A14_StandToSkip.bvh",
+      "seconds": 4.499995708465576
+    },
+    {
+      "file": "Female1_A15_SkipToStand.bvh",
+      "seconds": 4.26666259765625
+    },
+    {
+      "file": "Female1_B01_StandToWalk.bvh",
+      "seconds": 6.2333269119262695
+    },
+    {
+      "file": "Female1_B02_WalkToStand.bvh",
+      "seconds": 5.499994277954102
+    },
+    {
+      "file": "Female1_B02_WalkToStandT2.bvh",
+      "seconds": 4.89999532699585
+    },
+    {
+      "file": "Female1_B03_Walk1.bvh",
+      "seconds": 7.633325576782227
+    },
+    {
+      "file": "Female1_B04_StandToWalkBack.bvh",
+      "seconds": 7.3333258628845215
+    },
+    {
+      "file": "Female1_B05_WalkBackwards.bvh",
+      "seconds": 11.533321380615234
+    },
+    {
+      "file": "Female1_B06_WalkBackwardsToStand.bvh",
+      "seconds": 8.166658401489258
+    },
+    {
+      "file": "Female1_B07_WalkBackwardsTurnForwards.bvh",
+      "seconds": 8.666658401489258
+    },
+    {
+      "file": "Female1_B08_WalkBackwardsStopForwards.bvh",
+      "seconds": 10.666655540466309
+    },
+    {
+      "file": "Female1_B09_WalkTurnLeft90.bvh",
+      "seconds": 7.099992752075195
+    },
+    {
+      "file": "Female1_B10_WalkTurnLeft45.bvh",
+      "seconds": 7.666658878326416
+    },
+    {
+      "file": "Female1_B11_WalkTurnLeft135.bvh",
+      "seconds": 8.166658401489258
+    },
+    {
+      "file": "Female1_B12_WalkTurnRight90.bvh",
+      "seconds": 7.766658782958984
+    },
+    {
+      "file": "Female1_B13_WalkTurnRight45.bvh",
+      "seconds": 8.299991607666016
+    },
+    {
+      "file": "Female1_B14_WalkTurnRight135.bvh",
+      "seconds": 8.966657638549805
+    },
+    {
+      "file": "Female1_B15_WalkTurnAround180.bvh",
+      "seconds": 10.59998893737793
+    },
+    {
+      "file": "Female1_B16_WalkTurnChangeDirection.bvh",
+      "seconds": 10.833322525024414
+    },
+    {
+      "file": "Female1_B17_WalkToHopToWalk1.bvh",
+      "seconds": 6.266660213470459
+    },
+    {
+      "file": "Female1_B18_WalkToLeapToWalk.bvh",
+      "seconds": 5.699994087219238
+    },
+    {
+      "file": "Female1_B19_WalkToPickUpBox.bvh",
+      "seconds": 6.899992942810059
+    },
+    {
+      "file": "Female1_B20_WalkWithBox.bvh",
+      "seconds": 4.26666259765625
+    },
+    {
+      "file": "Female1_B21_PutDownBoxToWalk.bvh",
+      "seconds": 9.433323860168457
+    },
+    {
+      "file": "Female1_B21_S2_PutDownBoxToWalk.bvh",
+      "seconds": 8.799991607666016
+    },
+    {
+      "file": "Female1_B21_S3_PutDownBoxToWalk.bvh",
+      "seconds": 10.733322143554688
+    },
+    {
+      "file": "Female1_B22_SideStepLeft.bvh",
+      "seconds": 8.833324432373047
+    },
+    {
+      "file": "Female1_B23_SideStepRight.bvh",
+      "seconds": 8.333325386047363
+    },
+    {
+      "file": "Female1_B24_WalkToCrouch.bvh",
+      "seconds": 7.066659450531006
+    },
+    {
+      "file": "Female1_B25_CrouchToWalk.bvh",
+      "seconds": 5.899993896484375
+    },
+    {
+      "file": "Female1_B26_WalkToSkip.bvh",
+      "seconds": 5.499994277954102
+    },
+    {
+      "file": "Female1_B27_SkipToWalk1.bvh",
+      "seconds": 6.733326435089111
+    },
+    {
+      "file": "Female1_C02_RunToStand.bvh",
+      "seconds": 4.9666619300842285
+    },
+    {
+      "file": "Female1_C03_Run.bvh",
+      "seconds": 1.1666655540466309
+    },
+    {
+      "file": "Female1_C04_RunToWalk1.bvh",
+      "seconds": 3.2666633129119873
+    },
+    {
+      "file": "Female1_C05_WalkToRun.bvh",
+      "seconds": 5.166661262512207
+    },
+    {
+      "file": "Female1_C06_StandToRunBackwards.bvh",
+      "seconds": 7.466659069061279
+    },
+    {
+      "file": "Female1_C07_RunBackwards.bvh",
+      "seconds": 3.09999680519104
+    },
+    {
+      "file": "Female1_C08_RunBackwardsToStand.bvh",
+      "seconds": 3.8666627407073975
+    },
+    {
+      "file": "Female1_C09_RunBackwardsTurnRunForward.bvh",
+      "seconds": 1.9666646718978882
+    },
+    {
+      "file": "Female1_C10_RunBackwardsStopRunForward.bvh",
+      "seconds": 5.066661834716797
+    },
+    {
+      "file": "Female1_C11_RunTurnLeft90.bvh",
+      "seconds": 2.0999979972839355
+    },
+    {
+      "file": "Female1_C12_RunTurnLeft45.bvh",
+      "seconds": 2.499997615814209
+    },
+    {
+      "file": "Female1_C13_RunTurnLeft135.bvh",
+      "seconds": 2.733330488204956
+    },
+    {
+      "file": "Female1_C14_RunTurnRight90.bvh",
+      "seconds": 4.26666259765625
+    },
+    {
+      "file": "Female1_C15_RunTurnRight45.bvh",
+      "seconds": 2.0999979972839355
+    },
+    {
+      "file": "Female1_C16_RunTurnRight135.bvh",
+      "seconds": 2.3333311080932617
+    },
+    {
+      "file": "Female1_C17_RunTurnAround.bvh",
+      "seconds": 4.666662216186523
+    },
+    {
+      "file": "Female1_C18_RunChangeDirection.bvh",
+      "seconds": 4.166662693023682
+    },
+    {
+      "file": "Female1_C19_RunToHopToWalk.bvh",
+      "seconds": 4.033329486846924
+    },
+    {
+      "file": "Female1_C20_RunToJumpToWalk.bvh",
+      "seconds": 3.9999959468841553
+    },
+    {
+      "file": "Female1_C21_RunToPickUpBox.bvh",
+      "seconds": 4.799995422363281
+    },
+    {
+      "file": "Female1_C21_S2_RunToPickUpBox.bvh",
+      "seconds": 2.0999979972839355
+    },
+    {
+      "file": "Female1_C22_RunWithBox.bvh",
+      "seconds": 1.6999982595443726
+    },
+    {
+      "file": "Female1_C23_PutDownBoxToRun.bvh",
+      "seconds": 2.866663694381714
+    },
+    {
+      "file": "Female1_C24_SideStepLeft.bvh",
+      "seconds": 3.966662645339966
+    },
+    {
+      "file": "Female1_C25_SideStepRight.bvh",
+      "seconds": 4.2999958992004395
+    },
+    {
+      "file": "Female1_C26_RunToCrouch.bvh",
+      "seconds": 2.8333303928375244
+    },
+    {
+      "file": "Female1_C27_CrouchToRun1.bvh",
+      "seconds": 2.8999969959259033
+    },
+    {
+      "file": "Female1_D1_Urban.bvh",
+      "seconds": 15.36665153503418
+    },
+    {
+      "file": "Female1_D2_Wait.bvh",
+      "seconds": 38.533294677734375
+    },
+    {
+      "file": "Female1_D3_ConversationGestures.bvh",
+      "seconds": 50.699951171875
+    },
+    {
+      "file": "Female1_D4_RandomStuff.bvh",
+      "seconds": 20.066646575927734
+    },
+    {
+      "file": "Female1_D5_RandomStuff2.bvh",
+      "seconds": 16.633316040039062
+    },
+    {
+      "file": "Female1_D6_CartWheel.bvh",
+      "seconds": 4.766662120819092
+    }
+  ]
+}

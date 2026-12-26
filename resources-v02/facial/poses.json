@@ -1,0 +1,39 @@
+{
+  "blink": {
+    "AK_09_EyeBlinkLeft": 1,
+    "AK_10_EyeBlinkRight": 1
+  },
+  "lookDown": {
+    "AK_11_EyeLookDownLeft": 0.6,
+    "AK_12_EyeLookDownRight": 0.6
+  },
+  "doubt": {
+    "AK_01_BrowDownLeft": 0.5,
+    "AK_05_BrowOuterUpRight": 0.45,
+    "AK_20_EyeSquintRight": 0.3
+  },
+  "surprise": {
+    "AK_03_BrowInnerUp": 0.7,
+    "AK_21_EyeWideLeft": 0.6,
+    "AK_22_EyeWideRight": 0.6,
+    "AK_25_JawOpen": 0.35
+  },
+  "relief": {
+    "AK_44_MouthSmileLeft": 0.35,
+    "AK_45_MouthSmileRight": 0.35
+  },
+  "grief": {
+    "AK_30_MouthFrownLeft": 0.45,
+    "AK_31_MouthFrownRight": 0.4,
+    "AK_03_BrowInnerUp": 0.6
+  },
+  "closed": {
+    "AA_VI_01_PP": 0.9
+  },
+  "open": {
+    "AA_VI_10_aa": 0.7
+  },
+  "round": {
+    "AA_VI_14_U": 0.75
+  }
+}

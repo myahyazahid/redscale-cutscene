@@ -1,0 +1,51 @@
+{
+  "outside": {
+    "file": "audio/outside.wav",
+    "rate": 48000,
+    "channels": 2,
+    "seconds": 3.0,
+    "sha256": "ed47bc08970a1e067b32ccdbf203ab5e692291f6bf9f85f2dcd9ca73e48c8a4f"
+  },
+  "guard": {
+    "file": "audio/guard.wav",
+    "rate": 48000,
+    "channels": 2,
+    "seconds": 3.0,
+    "sha256": "5d56a866bc9eb1b3f4b520ae7d39623db27e1ee5e6e096e39f864c543bd9f4b6"
+  },
+  "knock": {
+    "file": "audio/knock.wav",
+    "rate": 48000,
+    "channels": 2,
+    "seconds": 2.0,
+    "sha256": "a55adf523e1ab1a8399df6a8415f1468ceee4ac9817ebab9b410dfeeda317ba8"
+  },
+  "wind": {
+    "file": "audio/wind.wav",
+    "rate": 48000,
+    "channels": 2,
+    "seconds": 12.0,
+    "sha256": "3b3f61175419b2ec87419bd462e84eb7a12658828c58fc8c4275319d0b13b71d"
+  },
+  "crash": {
+    "file": "audio/crash.wav",
+    "rate": 48000,
+    "channels": 2,
+    "seconds": 3.0,
+    "sha256": "5b78e407b008b470b2605d1860e41af248dc42b3ff6d2f0de739a6d734cb0a1a"
+  },
+  "step": {
+    "file": "audio/step.wav",
+    "rate": 48000,
+    "channels": 2,
+    "seconds": 2.0,
+    "sha256": "7ee06296fe65bbe6f0e9e5bd0ffe69adbc73dc66f97ec3358072538faba739fa"
+  },
+  "music": {
+    "file": "audio/music.wav",
+    "rate": 48000,
+    "channels": 2,
+    "seconds": 14.0,
+    "sha256": "5e7bd00f00a2c0799713ff1c30753fc8ff5ed95e67b9a61a7053bd5fdff98fac"
+  }
+}

@@ -1,0 +1,492 @@
+[
+  {
+    "path": "../foundation-v01/rocketbox/rocketbox-anims-female.glb",
+    "clip": "idle",
+    "rig": "rocketbox",
+    "seconds": 15.533,
+    "sha256": "325d452b39c233d428043fa6ba1b9a17338217e5a92532fdf411c66e390c2a76"
+  },
+  {
+    "path": "../foundation-v01/rocketbox/rocketbox-anims-female.glb",
+    "clip": "idle_breathe",
+    "rig": "rocketbox",
+    "seconds": 2.667,
+    "sha256": "325d452b39c233d428043fa6ba1b9a17338217e5a92532fdf411c66e390c2a76"
+  },
+  {
+    "path": "../foundation-v01/rocketbox/rocketbox-anims-female.glb",
+    "clip": "idle_look_around",
+    "rig": "rocketbox",
+    "seconds": 4.467,
+    "sha256": "325d452b39c233d428043fa6ba1b9a17338217e5a92532fdf411c66e390c2a76"
+  },
+  {
+    "path": "../foundation-v01/rocketbox/rocketbox-anims-female.glb",
+    "clip": "yawn",
+    "rig": "rocketbox",
+    "seconds": 6.467,
+    "sha256": "325d452b39c233d428043fa6ba1b9a17338217e5a92532fdf411c66e390c2a76"
+  },
+  {
+    "path": "../foundation-v01/rocketbox/rocketbox-anims-female.glb",
+    "clip": "walk",
+    "rig": "rocketbox",
+    "seconds": 1.2,
+    "sha256": "325d452b39c233d428043fa6ba1b9a17338217e5a92532fdf411c66e390c2a76"
+  },
+  {
+    "path": "../foundation-v01/rocketbox/rocketbox-anims-female.glb",
+    "clip": "stroll",
+    "rig": "rocketbox",
+    "seconds": 1.4,
+    "sha256": "325d452b39c233d428043fa6ba1b9a17338217e5a92532fdf411c66e390c2a76"
+  },
+  {
+    "path": "../foundation-v01/rocketbox/rocketbox-anims-female.glb",
+    "clip": "walk_start",
+    "rig": "rocketbox",
+    "seconds": 0.933,
+    "sha256": "325d452b39c233d428043fa6ba1b9a17338217e5a92532fdf411c66e390c2a76"
+  },
+  {
+    "path": "../foundation-v01/rocketbox/rocketbox-anims-female.glb",
+    "clip": "walk_stop",
+    "rig": "rocketbox",
+    "seconds": 1.767,
+    "sha256": "325d452b39c233d428043fa6ba1b9a17338217e5a92532fdf411c66e390c2a76"
+  },
+  {
+    "path": "../foundation-v01/rocketbox/rocketbox-anims-female.glb",
+    "clip": "turn_left_90",
+    "rig": "rocketbox",
+    "seconds": 2.333,
+    "sha256": "325d452b39c233d428043fa6ba1b9a17338217e5a92532fdf411c66e390c2a76"
+  },
+  {
+    "path": "../foundation-v01/rocketbox/rocketbox-anims-female.glb",
+    "clip": "turn_right_90",
+    "rig": "rocketbox",
+    "seconds": 2.333,
+    "sha256": "325d452b39c233d428043fa6ba1b9a17338217e5a92532fdf411c66e390c2a76"
+  },
+  {
+    "path": "../foundation-v01/rocketbox/rocketbox-anims-female.glb",
+    "clip": "sit_down_chair",
+    "rig": "rocketbox",
+    "seconds": 4.9,
+    "sha256": "325d452b39c233d428043fa6ba1b9a17338217e5a92532fdf411c66e390c2a76"
+  },
+  {
+    "path": "../foundation-v01/rocketbox/rocketbox-anims-female.glb",
+    "clip": "sit_chair_idle",
+    "rig": "rocketbox",
+    "seconds": 33.233,
+    "sha256": "325d452b39c233d428043fa6ba1b9a17338217e5a92532fdf411c66e390c2a76"
+  },
+  {
+    "path": "../foundation-v01/rocketbox/rocketbox-anims-female.glb",
+    "clip": "stand_up_chair",
+    "rig": "rocketbox",
+    "seconds": 3.333,
+    "sha256": "325d452b39c233d428043fa6ba1b9a17338217e5a92532fdf411c66e390c2a76"
+  },
+  {
+    "path": "../foundation-v01/rocketbox/rocketbox-anims-female.glb",
+    "clip": "sit_down_table",
+    "rig": "rocketbox",
+    "seconds": 4.967,
+    "sha256": "325d452b39c233d428043fa6ba1b9a17338217e5a92532fdf411c66e390c2a76"
+  },
+  {
+    "path": "../foundation-v01/rocketbox/rocketbox-anims-female.glb",
+    "clip": "sit_table_idle",
+    "rig": "rocketbox",
+    "seconds": 26.233,
+    "sha256": "325d452b39c233d428043fa6ba1b9a17338217e5a92532fdf411c66e390c2a76"
+  },
+  {
+    "path": "../foundation-v01/rocketbox/rocketbox-anims-female.glb",
+    "clip": "stand_up_table",
+    "rig": "rocketbox",
+    "seconds": 5.067,
+    "sha256": "325d452b39c233d428043fa6ba1b9a17338217e5a92532fdf411c66e390c2a76"
+  },
+  {
+    "path": "../foundation-v01/rocketbox/rocketbox-anims-female.glb",
+    "clip": "talk",
+    "rig": "rocketbox",
+    "seconds": 27.333,
+    "sha256": "325d452b39c233d428043fa6ba1b9a17338217e5a92532fdf411c66e390c2a76"
+  },
+  {
+    "path": "../foundation-v01/rocketbox/rocketbox-anims-female.glb",
+    "clip": "listen",
+    "rig": "rocketbox",
+    "seconds": 21.433,
+    "sha256": "325d452b39c233d428043fa6ba1b9a17338217e5a92532fdf411c66e390c2a76"
+  },
+  {
+    "path": "../foundation-v01/rocketbox/rocketbox-anims-female.glb",
+    "clip": "wave",
+    "rig": "rocketbox",
+    "seconds": 5.533,
+    "sha256": "325d452b39c233d428043fa6ba1b9a17338217e5a92532fdf411c66e390c2a76"
+  },
+  {
+    "path": "../foundation-v01/rocketbox/rocketbox-anims-female.glb",
+    "clip": "phone_talk",
+    "rig": "rocketbox",
+    "seconds": 41.167,
+    "sha256": "325d452b39c233d428043fa6ba1b9a17338217e5a92532fdf411c66e390c2a76"
+  },
+  {
+    "path": "../foundation-v01/rocketbox/rocketbox-anims-female.glb",
+    "clip": "phone_text",
+    "rig": "rocketbox",
+    "seconds": 20.533,
+    "sha256": "325d452b39c233d428043fa6ba1b9a17338217e5a92532fdf411c66e390c2a76"
+  },
+  {
+    "path": "../foundation-v01/rocketbox/rocketbox-anims-female.glb",
+    "clip": "drink",
+    "rig": "rocketbox",
+    "seconds": 11.9,
+    "sha256": "325d452b39c233d428043fa6ba1b9a17338217e5a92532fdf411c66e390c2a76"
+  },
+  {
+    "path": "../foundation-v01/rocketbox/rocketbox-anims-female.glb",
+    "clip": "newspaper",
+    "rig": "rocketbox",
+    "seconds": 34.567,
+    "sha256": "325d452b39c233d428043fa6ba1b9a17338217e5a92532fdf411c66e390c2a76"
+  },
+  {
+    "path": "../foundation-v01/rocketbox/rocketbox-anims-female.glb",
+    "clip": "knock_door",
+    "rig": "rocketbox",
+    "seconds": 3.167,
+    "sha256": "325d452b39c233d428043fa6ba1b9a17338217e5a92532fdf411c66e390c2a76"
+  },
+  {
+    "path": "../foundation-v01/rocketbox/rocketbox-anims-female.glb",
+    "clip": "work_table",
+    "rig": "rocketbox",
+    "seconds": 28.3,
+    "sha256": "325d452b39c233d428043fa6ba1b9a17338217e5a92532fdf411c66e390c2a76"
+  },
+  {
+    "path": "../foundation-v01/kinemiq/GLB/Action_dance.glb",
+    "clip": "Action_dance",
+    "rig": "kinemiq",
+    "seconds": 1,
+    "sha256": "0df403ae1568c87117b054786b0dd5d6fa42c89a21719bf669db94aff9979a1c"
+  },
+  {
+    "path": "../foundation-v01/kinemiq/GLB/Action_interact.glb",
+    "clip": "Action_interact",
+    "rig": "kinemiq",
+    "seconds": 2,
+    "sha256": "6a96164d72a8108b6243fbdb8e587556ef7f3284f8412c697af919aed5a9d676"
+  },
+  {
+    "path": "../foundation-v01/kinemiq/GLB/Action_pick_up_from_a_table.glb",
+    "clip": "Action_pick_up_from_a_table",
+    "rig": "kinemiq",
+    "seconds": 0.8,
+    "sha256": "5fdd3c2a8476c74119b4a5f1e56c74f5b3410338d8103144052a0fa7de41e2c4"
+  },
+  {
+    "path": "../foundation-v01/kinemiq/GLB/Action_sit_down.glb",
+    "clip": "Action_sit_down",
+    "rig": "kinemiq",
+    "seconds": 1.3,
+    "sha256": "1f671d94f97e6ce3aae431d23e4607c8247d54bc6b0014d349aab578a737340b"
+  },
+  {
+    "path": "../foundation-v01/kinemiq/GLB/Action_stand_up_from_sitting.glb",
+    "clip": "Action_stand_up_from_sitting",
+    "rig": "kinemiq",
+    "seconds": 1.033,
+    "sha256": "886b2e809a9a0887f033d4088b46d64d7261b58707b0dcc438f8ea3c98a9e94a"
+  },
+  {
+    "path": "../foundation-v01/kinemiq/GLB/Block_with_the_sword.glb",
+    "clip": "Block_with_the_sword",
+    "rig": "kinemiq",
+    "seconds": 1.2,
+    "sha256": "6305a41890168c6e026acf69c6ea1e260f855e435e8c9d34261e5de08c70db6a"
+  },
+  {
+    "path": "../foundation-v01/kinemiq/GLB/Death_fall_backwards.glb",
+    "clip": "Death_fall_backwards",
+    "rig": "kinemiq",
+    "seconds": 2.367,
+    "sha256": "92e1a5e1d7d66351b4dc746d5fc6d3e8ad67a70112aabcbedcad2d7744cc5399"
+  },
+  {
+    "path": "../foundation-v01/kinemiq/GLB/Dodge_roll.glb",
+    "clip": "Dodge_roll",
+    "rig": "kinemiq",
+    "seconds": 1.433,
+    "sha256": "050adfb075510242762cba02b4305df8fe052b0b425997e238fb1b8c47095b76"
+  },
+  {
+    "path": "../foundation-v01/kinemiq/GLB/Hit_knockback.glb",
+    "clip": "Hit_knockback",
+    "rig": "kinemiq",
+    "seconds": 0.833,
+    "sha256": "6a2c1cf84bb454e96cd70e57664d1bbe6a703b92713025368ef1166366ef7632"
+  },
+  {
+    "path": "../foundation-v01/kinemiq/GLB/Hit_to_the_chest.glb",
+    "clip": "Hit_to_the_chest",
+    "rig": "kinemiq",
+    "seconds": 0.333,
+    "sha256": "a66c2e4415b2b6c002b3f4627d4ea5438f650a7d8e5c2a2a58cfe96e48bd386d"
+  },
+  {
+    "path": "../foundation-v01/kinemiq/GLB/Hit_to_the_head.glb",
+    "clip": "Hit_to_the_head",
+    "rig": "kinemiq",
+    "seconds": 0.433,
+    "sha256": "7c3b23e96d624392daedbe9bc5a624d98a04e481bbb71eea59f251a0f197ba81"
+  },
+  {
+    "path": "../foundation-v01/kinemiq/GLB/Idle_arms_folded_waiting.glb",
+    "clip": "Idle_arms_folded_waiting",
+    "rig": "kinemiq",
+    "seconds": 2.5,
+    "sha256": "f2c55175d1b22e337305d0de5098033fdd87a5b100a02ecb98a286f2b859dee4"
+  },
+  {
+    "path": "../foundation-v01/kinemiq/GLB/Idle_crouching.glb",
+    "clip": "Idle_crouching",
+    "rig": "kinemiq",
+    "seconds": 2.933,
+    "sha256": "a975bd615c924b49541972de76aecbcd94ae516490a5138fccbe240e31adf701"
+  },
+  {
+    "path": "../foundation-v01/kinemiq/GLB/Idle_relaxed.glb",
+    "clip": "Idle_relaxed",
+    "rig": "kinemiq",
+    "seconds": 2.5,
+    "sha256": "b17c79cd81730ac55c99d8adb53ad37d32bc270a9b7e4dd248f0d02d81add7cb"
+  },
+  {
+    "path": "../foundation-v01/kinemiq/GLB/Idle_sitting.glb",
+    "clip": "Idle_sitting",
+    "rig": "kinemiq",
+    "seconds": 1.667,
+    "sha256": "9c8891e04f66c409dd6b985b77d6018977a03dbbc8dd14f57385eab25507aa8a"
+  },
+  {
+    "path": "../foundation-v01/kinemiq/GLB/Idle_talking.glb",
+    "clip": "Idle_talking",
+    "rig": "kinemiq",
+    "seconds": 2.933,
+    "sha256": "f8f0835fd7d26498dc144ec7b33f83a1a7b0bf204cab9040c419e1ef1cf873c0"
+  },
+  {
+    "path": "../foundation-v01/kinemiq/GLB/Idle_with_a_sword.glb",
+    "clip": "Idle_with_a_sword",
+    "rig": "kinemiq",
+    "seconds": 1.667,
+    "sha256": "10dab66f75b564b2b6a07b8eb33bc7e1c35976e0fdbf98a5bbcc8df09e3e58bb"
+  },
+  {
+    "path": "../foundation-v01/kinemiq/GLB/Idle_zombie.glb",
+    "clip": "Idle_zombie",
+    "rig": "kinemiq",
+    "seconds": 1.333,
+    "sha256": "29414754e5c7b61ffe0d451ce886fb5b5bf9ef45431b7f87a83bdf0a879e065e"
+  },
+  {
+    "path": "../foundation-v01/kinemiq/GLB/Jump_in_the_air.glb",
+    "clip": "Jump_in_the_air",
+    "rig": "kinemiq",
+    "seconds": 2.5,
+    "sha256": "9d06a413a8f196a51b96bde20d41344f8a51c03b6a014582aab862f266e91de2"
+  },
+  {
+    "path": "../foundation-v01/kinemiq/GLB/Jump_landing.glb",
+    "clip": "Jump_landing",
+    "rig": "kinemiq",
+    "seconds": 1.233,
+    "sha256": "17bc8dc499983f1de5bd4117bcab42810e63a51dd27ac526911a73d54dfa1621"
+  },
+  {
+    "path": "../foundation-v01/kinemiq/GLB/Jump_take_off.glb",
+    "clip": "Jump_take_off",
+    "rig": "kinemiq",
+    "seconds": 1.233,
+    "sha256": "a210e6bff6e9de6571d08b96c4c6797992a5d3cb7f77fb9191a0a6775452e642"
+  },
+  {
+    "path": "../foundation-v01/kinemiq/GLB/Move_climb_up_1_m.glb",
+    "clip": "Move_climb_up_1_m",
+    "rig": "kinemiq",
+    "seconds": 0.633,
+    "sha256": "80ac0c8d4f513e4ba2ec0b3713232f2357bdd5bb23b92c69a82bdb961b404d9c"
+  },
+  {
+    "path": "../foundation-v01/kinemiq/GLB/Move_get_up_from_the_ground.glb",
+    "clip": "Move_get_up_from_the_ground",
+    "rig": "kinemiq",
+    "seconds": 1.5,
+    "sha256": "c73f732d845d57bff54ac07bf034310582b37c7ee3ecaaeb63bc6ae4780ec714"
+  },
+  {
+    "path": "../foundation-v01/kinemiq/GLB/Punch_cross_right_2.glb",
+    "clip": "Punch_cross_right_2",
+    "rig": "kinemiq",
+    "seconds": 0.933,
+    "sha256": "e7547ecf36f778480349a69c3808283d2938662606184db834c14290d12dc4e4"
+  },
+  {
+    "path": "../foundation-v01/kinemiq/GLB/Punch_hook_right_2.glb",
+    "clip": "Punch_hook_right_2",
+    "rig": "kinemiq",
+    "seconds": 0.433,
+    "sha256": "b8e9ff26e901e6845eb21f3a79e108fea237540fc7953c71b71df9783baf47c1"
+  },
+  {
+    "path": "../foundation-v01/kinemiq/GLB/Punch_jab_left_2.glb",
+    "clip": "Punch_jab_left_2",
+    "rig": "kinemiq",
+    "seconds": 0.8,
+    "sha256": "34be2dba2e78cf4094c69f2038f731fa4fad1a108041510cdbf33f36b774b851"
+  },
+  {
+    "path": "../foundation-v01/kinemiq/GLB/Run_jog_forwards.glb",
+    "clip": "Run_jog_forwards",
+    "rig": "kinemiq",
+    "seconds": 0.867,
+    "sha256": "f0c256c391a014cac5f88e0eef32d846a238697b66910621824af53c74161d90"
+  },
+  {
+    "path": "../foundation-v01/kinemiq/GLB/Run_sprint.glb",
+    "clip": "Run_sprint",
+    "rig": "kinemiq",
+    "seconds": 0.633,
+    "sha256": "26a64e3b949e49565f8d89dee7af78e92e301ee54d526d2a8dc27d0c3501805e"
+  },
+  {
+    "path": "../foundation-v01/kinemiq/GLB/Strike_zombie_scratch.glb",
+    "clip": "Strike_zombie_scratch",
+    "rig": "kinemiq",
+    "seconds": 1.8,
+    "sha256": "f55ce0b622042b827333a4e99eed7a67eb4f2befaf1346f06f2a3b4fa69f81e0"
+  },
+  {
+    "path": "../foundation-v01/kinemiq/GLB/Sword_slash.glb",
+    "clip": "Sword_slash",
+    "rig": "kinemiq",
+    "seconds": 1.533,
+    "sha256": "390ad08b2b4c3334bfe7066e41946738b718509c8c846c5e1797d96e324e2c43"
+  },
+  {
+    "path": "../foundation-v01/kinemiq/GLB/Walk_carrying.glb",
+    "clip": "Walk_carrying",
+    "rig": "kinemiq",
+    "seconds": 2,
+    "sha256": "6c545eb477e8a2cb890084629c9978db2a9f15984068ac0aba571ec424e46ce6"
+  },
+  {
+    "path": "../foundation-v01/kinemiq/GLB/Walk_crouched_forwards.glb",
+    "clip": "Walk_crouched_forwards",
+    "rig": "kinemiq",
+    "seconds": 2,
+    "sha256": "68b13d714dfe6108d5cc1cd598c8cb2e12e9f7ffdb66837f6fc95376c83bbe43"
+  },
+  {
+    "path": "../foundation-v01/kinemiq/GLB/Walk_formal.glb",
+    "clip": "Walk_formal",
+    "rig": "kinemiq",
+    "seconds": 1.3,
+    "sha256": "d568331a2dc0b08256345121b43973846938633513392de9f881c61f74f979da"
+  },
+  {
+    "path": "../foundation-v01/kinemiq/GLB/Walk_forwards.glb",
+    "clip": "Walk_forwards",
+    "rig": "kinemiq",
+    "seconds": 1.3,
+    "sha256": "24413d093c5affdfd60706282bcfcace7a4aa6446f8d2ccc4513d1e7e2bacc45"
+  },
+  {
+    "path": "../foundation-v01/kinemiq/GLB/Walk_zombie_forwards.glb",
+    "clip": "Walk_zombie_forwards",
+    "rig": "kinemiq",
+    "seconds": 1.267,
+    "sha256": "84fb7e8e355a090853cf8ed87776bfbd36d8f8c00ea6306d09c6e45e31051bfd"
+  },
+  {
+    "path": "../resources-v01/models/studio-accad.glb",
+    "clip": "Stand",
+    "rig": "accad",
+    "seconds": 3,
+    "sha256": "d8ef5c1760e05f2158b9f8ae20e59b25ead66e48ae478d756695fb06e10291ce"
+  },
+  {
+    "path": "../resources-v01/models/studio-accad.glb",
+    "clip": "Look",
+    "rig": "accad",
+    "seconds": 21.267,
+    "sha256": "d8ef5c1760e05f2158b9f8ae20e59b25ead66e48ae478d756695fb06e10291ce"
+  },
+  {
+    "path": "../resources-v01/models/studio-accad.glb",
+    "clip": "PickUpBox",
+    "rig": "accad",
+    "seconds": 6.267,
+    "sha256": "d8ef5c1760e05f2158b9f8ae20e59b25ead66e48ae478d756695fb06e10291ce"
+  },
+  {
+    "path": "../resources-v01/models/studio-accad.glb",
+    "clip": "LiftBox",
+    "rig": "accad",
+    "seconds": 8.367,
+    "sha256": "d8ef5c1760e05f2158b9f8ae20e59b25ead66e48ae478d756695fb06e10291ce"
+  },
+  {
+    "path": "../resources-v01/models/studio-accad.glb",
+    "clip": "Crouch",
+    "rig": "accad",
+    "seconds": 5.067,
+    "sha256": "d8ef5c1760e05f2158b9f8ae20e59b25ead66e48ae478d756695fb06e10291ce"
+  },
+  {
+    "path": "../resources-v01/models/studio-accad.glb",
+    "clip": "StandToWalk",
+    "rig": "accad",
+    "seconds": 6.233,
+    "sha256": "d8ef5c1760e05f2158b9f8ae20e59b25ead66e48ae478d756695fb06e10291ce"
+  },
+  {
+    "path": "../resources-v01/models/studio-accad.glb",
+    "clip": "WalkToStand",
+    "rig": "accad",
+    "seconds": 5.5,
+    "sha256": "d8ef5c1760e05f2158b9f8ae20e59b25ead66e48ae478d756695fb06e10291ce"
+  },
+  {
+    "path": "../resources-v01/models/studio-accad.glb",
+    "clip": "Walk1",
+    "rig": "accad",
+    "seconds": 7.633,
+    "sha256": "d8ef5c1760e05f2158b9f8ae20e59b25ead66e48ae478d756695fb06e10291ce"
+  },
+  {
+    "path": "../resources-v01/models/studio-accad.glb",
+    "clip": "WalkTurnLeft90",
+    "rig": "accad",
+    "seconds": 7.1,
+    "sha256": "d8ef5c1760e05f2158b9f8ae20e59b25ead66e48ae478d756695fb06e10291ce"
+  },
+  {
+    "path": "../resources-v01/models/studio-accad.glb",
+    "clip": "Run",
+    "rig": "accad",
+    "seconds": 1.167,
+    "sha256": "d8ef5c1760e05f2158b9f8ae20e59b25ead66e48ae478d756695fb06e10291ce"
+  }
+]

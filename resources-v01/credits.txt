@@ -1,0 +1,31 @@
+REDSCALE / MOTION LAB     |     Third-party notices     |     26 Dec 2026
+
+1. Open Motion Project by ACCAD/The Ohio State University
+https://accad.osu.edu/research/motion-lab/mocap-system-and-data
+Creative Commons Attribution 3.0 Unported
+https://creativecommons.org/licenses/by/3.0/
+https://creativecommons.org/licenses/by/3.0/legalcode
+Sources (unmodified raw BVH under mocap/)
+https://accad.osu.edu/sites/accad.osu.edu/files/Female1_bvh.zip
+https://accad.osu.edu/sites/accad.osu.edu/files/quickwalk_BVH.ZIP
+
+Adaptation: studio-accad.glb contains selected Female1 motion recordings from
+Open Motion Project by ACCAD/The Ohio State University, converted from BVH to
+glTF 2.0, rescaled, root offsets adjusted, and applied to a new segmented
+mannequin. Licensed under CC BY 3.0, https://creativecommons.org/licenses/by/3.0/
+The embedded preview uses the same adapted animation. No endorsement implied.
+Keep this attribution and indicate further adaptations when distributing.
+
+2. Female_Adult_02.mid.glb, renamed rocketbox-female-adult-02.glb (unchanged data)
+Microsoft Rocketbox, Copyright (c) 2020 Microsoft. MIT. See licenses/rocketbox.txt
+https://github.com/microsoft/Microsoft-Rocketbox
+GLB conversion by ch-bas, https://github.com/ch-bas/rocketbox-threejs
+https://ch-bas.github.io/rocketbox-threejs/?avatar=Female_Adult_02
+https://github.com/ch-bas/rocketbox-threejs/blob/main/LICENSE-ROCKETBOX.md
+
+3. Preview software
+Three.js r180 (MIT, licenses/three.txt), https://github.com/mrdoob/three.js
+meshoptimizer decoder (MIT, licenses/meshoptimizer.txt), https://github.com/zeux/meshoptimizer
+Keep the applicable notices in software packages including this preview.
+The standalone prop scene contact-lab.glb was created procedurally for this kit.
+No KinemIQ, Mixamo, Zafu, Bandai Namco, or 100STYLE files are included.

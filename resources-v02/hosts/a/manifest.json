@@ -1,0 +1,18 @@
+{
+  "id": "a",
+  "renderer": "three r180",
+  "units": "m",
+  "up": "+Y",
+  "north": "-Z",
+  "east": "+X",
+  "origin": "bridge approach",
+  "actor": "guard",
+  "scale": 1,
+  "locale": "id",
+  "speech": "id",
+  "start": "bridge",
+  "camera": "perspective",
+  "clock": "AudioContext",
+  "timeline": "test-scenes/scenes.json",
+  "sha256": "b8ed19cfc65080bc2e2e3b2c41d675a13bfb09243f61afec46e05a0a4549bdd8"
+}

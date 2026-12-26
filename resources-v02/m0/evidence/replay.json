@@ -1,0 +1,869 @@
+{
+  "matrix": [
+    {
+      "host": "a",
+      "scene": "bridge",
+      "variant": "clean",
+      "rate": "30",
+      "digests": [
+        "1752163cb2d86dc100e34d48be97db1cf5b2465f12efa60ea1be10d2b0dfa6bb",
+        "1752163cb2d86dc100e34d48be97db1cf5b2465f12efa60ea1be10d2b0dfa6bb",
+        "1752163cb2d86dc100e34d48be97db1cf5b2465f12efa60ea1be10d2b0dfa6bb"
+      ],
+      "events": [
+        "sound0",
+        "sound1",
+        "sound2",
+        "sound3",
+        "finish"
+      ]
+    },
+    {
+      "host": "a",
+      "scene": "bridge",
+      "variant": "clean",
+      "rate": "60",
+      "digests": [
+        "7d78abae35f573356cb5049ed511a87234e745299e7201f2a924fde3b2be1cf1",
+        "7d78abae35f573356cb5049ed511a87234e745299e7201f2a924fde3b2be1cf1",
+        "7d78abae35f573356cb5049ed511a87234e745299e7201f2a924fde3b2be1cf1"
+      ],
+      "events": [
+        "sound0",
+        "sound1",
+        "sound2",
+        "sound3",
+        "finish"
+      ]
+    },
+    {
+      "host": "a",
+      "scene": "bridge",
+      "variant": "clean",
+      "rate": "variable",
+      "digests": [
+        "4897f59af20b98e0e1014e95653c937383151e00cda43f2141537c9d50f03e8f",
+        "4897f59af20b98e0e1014e95653c937383151e00cda43f2141537c9d50f03e8f",
+        "4897f59af20b98e0e1014e95653c937383151e00cda43f2141537c9d50f03e8f"
+      ],
+      "events": [
+        "sound0",
+        "sound1",
+        "sound2",
+        "sound3",
+        "finish"
+      ]
+    },
+    {
+      "host": "a",
+      "scene": "bridge",
+      "variant": "intact",
+      "rate": "30",
+      "digests": [
+        "8b5030fc9e190348a9838eff377eae2f484856314735941f8eb3367627d4bd43",
+        "8b5030fc9e190348a9838eff377eae2f484856314735941f8eb3367627d4bd43",
+        "8b5030fc9e190348a9838eff377eae2f484856314735941f8eb3367627d4bd43"
+      ],
+      "events": [
+        "sound0",
+        "sound1",
+        "sound2",
+        "sound3",
+        "finish"
+      ]
+    },
+    {
+      "host": "a",
+      "scene": "bridge",
+      "variant": "intact",
+      "rate": "60",
+      "digests": [
+        "9696014bd15f6d661b306d3f8128a308db08793a29010a35c7d3b5aa50176441",
+        "9696014bd15f6d661b306d3f8128a308db08793a29010a35c7d3b5aa50176441",
+        "9696014bd15f6d661b306d3f8128a308db08793a29010a35c7d3b5aa50176441"
+      ],
+      "events": [
+        "sound0",
+        "sound1",
+        "sound2",
+        "sound3",
+        "finish"
+      ]
+    },
+    {
+      "host": "a",
+      "scene": "bridge",
+      "variant": "intact",
+      "rate": "variable",
+      "digests": [
+        "bad090085c43b6773c2de0bbbfe5740d9a51fa977b234d8b66748a43a43cc442",
+        "bad090085c43b6773c2de0bbbfe5740d9a51fa977b234d8b66748a43a43cc442",
+        "bad090085c43b6773c2de0bbbfe5740d9a51fa977b234d8b66748a43a43cc442"
+      ],
+      "events": [
+        "sound0",
+        "sound1",
+        "sound2",
+        "sound3",
+        "finish"
+      ]
+    },
+    {
+      "host": "a",
+      "scene": "bridge",
+      "variant": "late",
+      "rate": "30",
+      "digests": [
+        "c38735e091b799c0a19e486ea8fb967a3f87af71c8f0986eb74894f4e2e0c3f3",
+        "c38735e091b799c0a19e486ea8fb967a3f87af71c8f0986eb74894f4e2e0c3f3",
+        "c38735e091b799c0a19e486ea8fb967a3f87af71c8f0986eb74894f4e2e0c3f3"
+      ],
+      "events": [
+        "sound0",
+        "sound1",
+        "sound2",
+        "sound3",
+        "finish"
+      ]
+    },
+    {
+      "host": "a",
+      "scene": "bridge",
+      "variant": "late",
+      "rate": "60",
+      "digests": [
+        "7da9716be8ffa35133268dd3ccd55e0ddde6f7cfe5e11665213ff9aa8eedeac6",
+        "7da9716be8ffa35133268dd3ccd55e0ddde6f7cfe5e11665213ff9aa8eedeac6",
+        "7da9716be8ffa35133268dd3ccd55e0ddde6f7cfe5e11665213ff9aa8eedeac6"
+      ],
+      "events": [
+        "sound0",
+        "sound1",
+        "sound2",
+        "sound3",
+        "finish"
+      ]
+    },
+    {
+      "host": "a",
+      "scene": "bridge",
+      "variant": "late",
+      "rate": "variable",
+      "digests": [
+        "c01a247f852ba6d08cfb0d50168eadc0d855f5a6ecd5dc82a145d40e69d28d74",
+        "c01a247f852ba6d08cfb0d50168eadc0d855f5a6ecd5dc82a145d40e69d28d74",
+        "c01a247f852ba6d08cfb0d50168eadc0d855f5a6ecd5dc82a145d40e69d28d74"
+      ],
+      "events": [
+        "sound0",
+        "sound1",
+        "sound2",
+        "sound3",
+        "finish"
+      ]
+    },
+    {
+      "host": "a",
+      "scene": "bridge",
+      "variant": "cut",
+      "rate": "30",
+      "digests": [
+        "bd49b8cf12e2a87a0b998f5eebf59a1be3b0681432c6c252fb05d4499d0d9ef2",
+        "bd49b8cf12e2a87a0b998f5eebf59a1be3b0681432c6c252fb05d4499d0d9ef2",
+        "bd49b8cf12e2a87a0b998f5eebf59a1be3b0681432c6c252fb05d4499d0d9ef2"
+      ],
+      "events": [
+        "sound0",
+        "sound1",
+        "sound2",
+        "sound3",
+        "finish"
+      ]
+    },
+    {
+      "host": "a",
+      "scene": "bridge",
+      "variant": "cut",
+      "rate": "60",
+      "digests": [
+        "bd223a594867348783be2626a567b394d2987d78e6b6a1a45e0c5ddf7b6b01e1",
+        "bd223a594867348783be2626a567b394d2987d78e6b6a1a45e0c5ddf7b6b01e1",
+        "bd223a594867348783be2626a567b394d2987d78e6b6a1a45e0c5ddf7b6b01e1"
+      ],
+      "events": [
+        "sound0",
+        "sound1",
+        "sound2",
+        "sound3",
+        "finish"
+      ]
+    },
+    {
+      "host": "a",
+      "scene": "bridge",
+      "variant": "cut",
+      "rate": "variable",
+      "digests": [
+        "11aa6dba59255cb462d14f8709de9ec2583a9c05c8d4c73485741642077442c7",
+        "11aa6dba59255cb462d14f8709de9ec2583a9c05c8d4c73485741642077442c7",
+        "11aa6dba59255cb462d14f8709de9ec2583a9c05c8d4c73485741642077442c7"
+      ],
+      "events": [
+        "sound0",
+        "sound1",
+        "sound2",
+        "sound3",
+        "finish"
+      ]
+    },
+    {
+      "host": "a",
+      "scene": "door",
+      "variant": "clean",
+      "rate": "30",
+      "digests": [
+        "7c207eafc9e3054fbea32d6d52a550cbcf7b1e6e0c36fdf63139082cd55b91fd",
+        "7c207eafc9e3054fbea32d6d52a550cbcf7b1e6e0c36fdf63139082cd55b91fd",
+        "7c207eafc9e3054fbea32d6d52a550cbcf7b1e6e0c36fdf63139082cd55b91fd"
+      ],
+      "events": [
+        "sound0",
+        "sound1",
+        "sound2",
+        "sound3",
+        "finish"
+      ]
+    },
+    {
+      "host": "a",
+      "scene": "door",
+      "variant": "clean",
+      "rate": "60",
+      "digests": [
+        "d5a5ec7ab02531a8ac44abc94810759f393efc879906ff9d73910b5f55835572",
+        "d5a5ec7ab02531a8ac44abc94810759f393efc879906ff9d73910b5f55835572",
+        "d5a5ec7ab02531a8ac44abc94810759f393efc879906ff9d73910b5f55835572"
+      ],
+      "events": [
+        "sound0",
+        "sound1",
+        "sound2",
+        "sound3",
+        "finish"
+      ]
+    },
+    {
+      "host": "a",
+      "scene": "door",
+      "variant": "clean",
+      "rate": "variable",
+      "digests": [
+        "d06447d134a6d7155cb1866038ff59230cfdefef8b2027ca915bb08f64eba7d5",
+        "d06447d134a6d7155cb1866038ff59230cfdefef8b2027ca915bb08f64eba7d5",
+        "d06447d134a6d7155cb1866038ff59230cfdefef8b2027ca915bb08f64eba7d5"
+      ],
+      "events": [
+        "sound0",
+        "sound1",
+        "sound2",
+        "sound3",
+        "finish"
+      ]
+    },
+    {
+      "host": "a",
+      "scene": "door",
+      "variant": "early",
+      "rate": "30",
+      "digests": [
+        "3464ad2c0d37120cba5676617897999d26b64cafaa9535406138546dc052db01",
+        "3464ad2c0d37120cba5676617897999d26b64cafaa9535406138546dc052db01",
+        "3464ad2c0d37120cba5676617897999d26b64cafaa9535406138546dc052db01"
+      ],
+      "events": [
+        "sound0",
+        "sound1",
+        "sound2",
+        "sound3",
+        "finish"
+      ]
+    },
+    {
+      "host": "a",
+      "scene": "door",
+      "variant": "early",
+      "rate": "60",
+      "digests": [
+        "4431f7ccf6717bf53176381c8100ab1a548d4fe841b6095a32eb113ebb19b961",
+        "4431f7ccf6717bf53176381c8100ab1a548d4fe841b6095a32eb113ebb19b961",
+        "4431f7ccf6717bf53176381c8100ab1a548d4fe841b6095a32eb113ebb19b961"
+      ],
+      "events": [
+        "sound0",
+        "sound1",
+        "sound2",
+        "sound3",
+        "finish"
+      ]
+    },
+    {
+      "host": "a",
+      "scene": "door",
+      "variant": "early",
+      "rate": "variable",
+      "digests": [
+        "77599668c7208071d93c7ad9c6b99c8afd5d95004d30646d1eced3d08849ed61",
+        "77599668c7208071d93c7ad9c6b99c8afd5d95004d30646d1eced3d08849ed61",
+        "77599668c7208071d93c7ad9c6b99c8afd5d95004d30646d1eced3d08849ed61"
+      ],
+      "events": [
+        "sound0",
+        "sound1",
+        "sound2",
+        "sound3",
+        "finish"
+      ]
+    },
+    {
+      "host": "a",
+      "scene": "door",
+      "variant": "late",
+      "rate": "30",
+      "digests": [
+        "be5916842f603aa6b4cddb64523d083788ab7218e960b176a6067f45eaffef14",
+        "be5916842f603aa6b4cddb64523d083788ab7218e960b176a6067f45eaffef14",
+        "be5916842f603aa6b4cddb64523d083788ab7218e960b176a6067f45eaffef14"
+      ],
+      "events": [
+        "sound0",
+        "sound1",
+        "sound2",
+        "sound3",
+        "finish"
+      ]
+    },
+    {
+      "host": "a",
+      "scene": "door",
+      "variant": "late",
+      "rate": "60",
+      "digests": [
+        "85ace1abccc56f22b78e108e44b1a503dfb97120b67863d94d04420599b1f2bf",
+        "85ace1abccc56f22b78e108e44b1a503dfb97120b67863d94d04420599b1f2bf",
+        "85ace1abccc56f22b78e108e44b1a503dfb97120b67863d94d04420599b1f2bf"
+      ],
+      "events": [
+        "sound0",
+        "sound1",
+        "sound2",
+        "sound3",
+        "finish"
+      ]
+    },
+    {
+      "host": "a",
+      "scene": "door",
+      "variant": "late",
+      "rate": "variable",
+      "digests": [
+        "3a071290cbd6dab9d12b3fd763bb7add44c131c288565df90ca749337d4eb79b",
+        "3a071290cbd6dab9d12b3fd763bb7add44c131c288565df90ca749337d4eb79b",
+        "3a071290cbd6dab9d12b3fd763bb7add44c131c288565df90ca749337d4eb79b"
+      ],
+      "events": [
+        "sound0",
+        "sound1",
+        "sound2",
+        "sound3",
+        "finish"
+      ]
+    },
+    {
+      "host": "a",
+      "scene": "door",
+      "variant": "cut",
+      "rate": "30",
+      "digests": [
+        "007c672014f2bf7ef4b44656655528bc31cdf639aeb894034ff956babb53bf8b",
+        "007c672014f2bf7ef4b44656655528bc31cdf639aeb894034ff956babb53bf8b",
+        "007c672014f2bf7ef4b44656655528bc31cdf639aeb894034ff956babb53bf8b"
+      ],
+      "events": [
+        "sound0",
+        "sound1",
+        "sound2",
+        "sound3",
+        "finish"
+      ]
+    },
+    {
+      "host": "a",
+      "scene": "door",
+      "variant": "cut",
+      "rate": "60",
+      "digests": [
+        "4d88eafb8675c727e2afb36950a634695d348275da3885d2b9f62d98b8bfd561",
+        "4d88eafb8675c727e2afb36950a634695d348275da3885d2b9f62d98b8bfd561",
+        "4d88eafb8675c727e2afb36950a634695d348275da3885d2b9f62d98b8bfd561"
+      ],
+      "events": [
+        "sound0",
+        "sound1",
+        "sound2",
+        "sound3",
+        "finish"
+      ]
+    },
+    {
+      "host": "a",
+      "scene": "door",
+      "variant": "cut",
+      "rate": "variable",
+      "digests": [
+        "bd1d2fd283efbe6faeadd4a65f3eeb6663e5fd273ce756ed83b016077c319a03",
+        "bd1d2fd283efbe6faeadd4a65f3eeb6663e5fd273ce756ed83b016077c319a03",
+        "bd1d2fd283efbe6faeadd4a65f3eeb6663e5fd273ce756ed83b016077c319a03"
+      ],
+      "events": [
+        "sound0",
+        "sound1",
+        "sound2",
+        "sound3",
+        "finish"
+      ]
+    },
+    {
+      "host": "b",
+      "scene": "bridge",
+      "variant": "clean",
+      "rate": "30",
+      "digests": [
+        "3c18fe39d64ef4e56ca2a53efe73bfb7e732f2b477253b6484d66b560256259e",
+        "3c18fe39d64ef4e56ca2a53efe73bfb7e732f2b477253b6484d66b560256259e",
+        "3c18fe39d64ef4e56ca2a53efe73bfb7e732f2b477253b6484d66b560256259e"
+      ],
+      "events": [
+        "sound0",
+        "sound1",
+        "sound2",
+        "sound3",
+        "finish"
+      ]
+    },
+    {
+      "host": "b",
+      "scene": "bridge",
+      "variant": "clean",
+      "rate": "60",
+      "digests": [
+        "591419eb018fc0b75d72851045b3cbb9cd28a53efddac6fc32c5d6277e2ab9f9",
+        "591419eb018fc0b75d72851045b3cbb9cd28a53efddac6fc32c5d6277e2ab9f9",
+        "591419eb018fc0b75d72851045b3cbb9cd28a53efddac6fc32c5d6277e2ab9f9"
+      ],
+      "events": [
+        "sound0",
+        "sound1",
+        "sound2",
+        "sound3",
+        "finish"
+      ]
+    },
+    {
+      "host": "b",
+      "scene": "bridge",
+      "variant": "clean",
+      "rate": "variable",
+      "digests": [
+        "211561e81fe610cb8242cab622b29efeb3ccf7be956426eb4faeacc0e1edb7c8",
+        "211561e81fe610cb8242cab622b29efeb3ccf7be956426eb4faeacc0e1edb7c8",
+        "211561e81fe610cb8242cab622b29efeb3ccf7be956426eb4faeacc0e1edb7c8"
+      ],
+      "events": [
+        "sound0",
+        "sound1",
+        "sound2",
+        "sound3",
+        "finish"
+      ]
+    },
+    {
+      "host": "b",
+      "scene": "bridge",
+      "variant": "intact",
+      "rate": "30",
+      "digests": [
+        "c87f1e2365a7c834e48db324ffa38fdfd524e126fa1cb7ff4678d2d97bd33c7f",
+        "c87f1e2365a7c834e48db324ffa38fdfd524e126fa1cb7ff4678d2d97bd33c7f",
+        "c87f1e2365a7c834e48db324ffa38fdfd524e126fa1cb7ff4678d2d97bd33c7f"
+      ],
+      "events": [
+        "sound0",
+        "sound1",
+        "sound2",
+        "sound3",
+        "finish"
+      ]
+    },
+    {
+      "host": "b",
+      "scene": "bridge",
+      "variant": "intact",
+      "rate": "60",
+      "digests": [
+        "ca3574e932e335bb6a19ffc2218ec33ac9cc36c19846c5d2a7ee2833f874b555",
+        "ca3574e932e335bb6a19ffc2218ec33ac9cc36c19846c5d2a7ee2833f874b555",
+        "ca3574e932e335bb6a19ffc2218ec33ac9cc36c19846c5d2a7ee2833f874b555"
+      ],
+      "events": [
+        "sound0",
+        "sound1",
+        "sound2",
+        "sound3",
+        "finish"
+      ]
+    },
+    {
+      "host": "b",
+      "scene": "bridge",
+      "variant": "intact",
+      "rate": "variable",
+      "digests": [
+        "0fd3b319c14a70a00f7340561c7a3162bc84dddd83712e8e4d8010caec30a832",
+        "0fd3b319c14a70a00f7340561c7a3162bc84dddd83712e8e4d8010caec30a832",
+        "0fd3b319c14a70a00f7340561c7a3162bc84dddd83712e8e4d8010caec30a832"
+      ],
+      "events": [
+        "sound0",
+        "sound1",
+        "sound2",
+        "sound3",
+        "finish"
+      ]
+    },
+    {
+      "host": "b",
+      "scene": "bridge",
+      "variant": "late",
+      "rate": "30",
+      "digests": [
+        "57fdb9b609cf99d6a9d5750bd679e5a86c6a62cae4686217ea5bea2d94d21793",
+        "57fdb9b609cf99d6a9d5750bd679e5a86c6a62cae4686217ea5bea2d94d21793",
+        "57fdb9b609cf99d6a9d5750bd679e5a86c6a62cae4686217ea5bea2d94d21793"
+      ],
+      "events": [
+        "sound0",
+        "sound1",
+        "sound2",
+        "sound3",
+        "finish"
+      ]
+    },
+    {
+      "host": "b",
+      "scene": "bridge",
+      "variant": "late",
+      "rate": "60",
+      "digests": [
+        "7ccc8ee7d6f28b4c030e4c3cd651dee7b5c954ccff09f39814ff31e4d632c8fd",
+        "7ccc8ee7d6f28b4c030e4c3cd651dee7b5c954ccff09f39814ff31e4d632c8fd",
+        "7ccc8ee7d6f28b4c030e4c3cd651dee7b5c954ccff09f39814ff31e4d632c8fd"
+      ],
+      "events": [
+        "sound0",
+        "sound1",
+        "sound2",
+        "sound3",
+        "finish"
+      ]
+    },
+    {
+      "host": "b",
+      "scene": "bridge",
+      "variant": "late",
+      "rate": "variable",
+      "digests": [
+        "eb74cd5b05874ea5716d9d868e950dcdfe83215f9e692c64ba794ec236a59ce9",
+        "eb74cd5b05874ea5716d9d868e950dcdfe83215f9e692c64ba794ec236a59ce9",
+        "eb74cd5b05874ea5716d9d868e950dcdfe83215f9e692c64ba794ec236a59ce9"
+      ],
+      "events": [
+        "sound0",
+        "sound1",
+        "sound2",
+        "sound3",
+        "finish"
+      ]
+    },
+    {
+      "host": "b",
+      "scene": "bridge",
+      "variant": "cut",
+      "rate": "30",
+      "digests": [
+        "d08bc6c7ba6c9443da73091f99dc2892a98ffc6ef8cb0cffc7301c9e041761d5",
+        "d08bc6c7ba6c9443da73091f99dc2892a98ffc6ef8cb0cffc7301c9e041761d5",
+        "d08bc6c7ba6c9443da73091f99dc2892a98ffc6ef8cb0cffc7301c9e041761d5"
+      ],
+      "events": [
+        "sound0",
+        "sound1",
+        "sound2",
+        "sound3",
+        "finish"
+      ]
+    },
+    {
+      "host": "b",
+      "scene": "bridge",
+      "variant": "cut",
+      "rate": "60",
+      "digests": [
+        "af50d4e20812cf5f87a6ec27ae60ab0a241497d899d3e1a8a55411338a15524a",
+        "af50d4e20812cf5f87a6ec27ae60ab0a241497d899d3e1a8a55411338a15524a",
+        "af50d4e20812cf5f87a6ec27ae60ab0a241497d899d3e1a8a55411338a15524a"
+      ],
+      "events": [
+        "sound0",
+        "sound1",
+        "sound2",
+        "sound3",
+        "finish"
+      ]
+    },
+    {
+      "host": "b",
+      "scene": "bridge",
+      "variant": "cut",
+      "rate": "variable",
+      "digests": [
+        "80998bf9736f16178dd3658b439f926ac077a80ce7109985cc6535d51e0d1587",
+        "80998bf9736f16178dd3658b439f926ac077a80ce7109985cc6535d51e0d1587",
+        "80998bf9736f16178dd3658b439f926ac077a80ce7109985cc6535d51e0d1587"
+      ],
+      "events": [
+        "sound0",
+        "sound1",
+        "sound2",
+        "sound3",
+        "finish"
+      ]
+    },
+    {
+      "host": "b",
+      "scene": "door",
+      "variant": "clean",
+      "rate": "30",
+      "digests": [
+        "e76ae787a0525de8c72d132fc95b967e65b8ab1f44ab286ea820d9ff25692e50",
+        "e76ae787a0525de8c72d132fc95b967e65b8ab1f44ab286ea820d9ff25692e50",
+        "e76ae787a0525de8c72d132fc95b967e65b8ab1f44ab286ea820d9ff25692e50"
+      ],
+      "events": [
+        "sound0",
+        "sound1",
+        "sound2",
+        "sound3",
+        "finish"
+      ]
+    },
+    {
+      "host": "b",
+      "scene": "door",
+      "variant": "clean",
+      "rate": "60",
+      "digests": [
+        "0d9470e9c81ed491da531d7111f551c184cb4f8e399078563f534fcdb6b4b7b6",
+        "0d9470e9c81ed491da531d7111f551c184cb4f8e399078563f534fcdb6b4b7b6",
+        "0d9470e9c81ed491da531d7111f551c184cb4f8e399078563f534fcdb6b4b7b6"
+      ],
+      "events": [
+        "sound0",
+        "sound1",
+        "sound2",
+        "sound3",
+        "finish"
+      ]
+    },
+    {
+      "host": "b",
+      "scene": "door",
+      "variant": "clean",
+      "rate": "variable",
+      "digests": [
+        "a9b862809f5734197689afa6cf1369ef6e7a516c42881e8b1809e300b190b684",
+        "a9b862809f5734197689afa6cf1369ef6e7a516c42881e8b1809e300b190b684",
+        "a9b862809f5734197689afa6cf1369ef6e7a516c42881e8b1809e300b190b684"
+      ],
+      "events": [
+        "sound0",
+        "sound1",
+        "sound2",
+        "sound3",
+        "finish"
+      ]
+    },
+    {
+      "host": "b",
+      "scene": "door",
+      "variant": "early",
+      "rate": "30",
+      "digests": [
+        "63159bd59e8d5ef86ad53f5cac993843bf4ae4dd3e7d8af355ebdd6ef0b5e798",
+        "63159bd59e8d5ef86ad53f5cac993843bf4ae4dd3e7d8af355ebdd6ef0b5e798",
+        "63159bd59e8d5ef86ad53f5cac993843bf4ae4dd3e7d8af355ebdd6ef0b5e798"
+      ],
+      "events": [
+        "sound0",
+        "sound1",
+        "sound2",
+        "sound3",
+        "finish"
+      ]
+    },
+    {
+      "host": "b",
+      "scene": "door",
+      "variant": "early",
+      "rate": "60",
+      "digests": [
+        "be66c18e60d5c8c93f2cb1176ce5ef0145c1779821c0812018544ebb9ecb4ded",
+        "be66c18e60d5c8c93f2cb1176ce5ef0145c1779821c0812018544ebb9ecb4ded",
+        "be66c18e60d5c8c93f2cb1176ce5ef0145c1779821c0812018544ebb9ecb4ded"
+      ],
+      "events": [
+        "sound0",
+        "sound1",
+        "sound2",
+        "sound3",
+        "finish"
+      ]
+    },
+    {
+      "host": "b",
+      "scene": "door",
+      "variant": "early",
+      "rate": "variable",
+      "digests": [
+        "f00c3adab1b30f66bdcf6602fe96c7d699fdc58ef61460d20f49a00349baea04",
+        "f00c3adab1b30f66bdcf6602fe96c7d699fdc58ef61460d20f49a00349baea04",
+        "f00c3adab1b30f66bdcf6602fe96c7d699fdc58ef61460d20f49a00349baea04"
+      ],
+      "events": [
+        "sound0",
+        "sound1",
+        "sound2",
+        "sound3",
+        "finish"
+      ]
+    },
+    {
+      "host": "b",
+      "scene": "door",
+      "variant": "late",
+      "rate": "30",
+      "digests": [
+        "a7106df654e20a124551298cc6dcf7b7d0a6297a0485917815da86c5c6e5afe0",
+        "a7106df654e20a124551298cc6dcf7b7d0a6297a0485917815da86c5c6e5afe0",
+        "a7106df654e20a124551298cc6dcf7b7d0a6297a0485917815da86c5c6e5afe0"
+      ],
+      "events": [
+        "sound0",
+        "sound1",
+        "sound2",
+        "sound3",
+        "finish"
+      ]
+    },
+    {
+      "host": "b",
+      "scene": "door",
+      "variant": "late",
+      "rate": "60",
+      "digests": [
+        "b1059473e1baa155634db1b17b3c1dd64ed13e4de9895b5a74be9381277d959f",
+        "b1059473e1baa155634db1b17b3c1dd64ed13e4de9895b5a74be9381277d959f",
+        "b1059473e1baa155634db1b17b3c1dd64ed13e4de9895b5a74be9381277d959f"
+      ],
+      "events": [
+        "sound0",
+        "sound1",
+        "sound2",
+        "sound3",
+        "finish"
+      ]
+    },
+    {
+      "host": "b",
+      "scene": "door",
+      "variant": "late",
+      "rate": "variable",
+      "digests": [
+        "b6c3eb7699d5841c519f840468784efe8176dcc2d39f91bab119e802764cd598",
+        "b6c3eb7699d5841c519f840468784efe8176dcc2d39f91bab119e802764cd598",
+        "b6c3eb7699d5841c519f840468784efe8176dcc2d39f91bab119e802764cd598"
+      ],
+      "events": [
+        "sound0",
+        "sound1",
+        "sound2",
+        "sound3",
+        "finish"
+      ]
+    },
+    {
+      "host": "b",
+      "scene": "door",
+      "variant": "cut",
+      "rate": "30",
+      "digests": [
+        "fb06b2a1393ff598c21e99585b31cbb0530ef5c119e97719a91901943e599a19",
+        "fb06b2a1393ff598c21e99585b31cbb0530ef5c119e97719a91901943e599a19",
+        "fb06b2a1393ff598c21e99585b31cbb0530ef5c119e97719a91901943e599a19"
+      ],
+      "events": [
+        "sound0",
+        "sound1",
+        "sound2",
+        "sound3",
+        "finish"
+      ]
+    },
+    {
+      "host": "b",
+      "scene": "door",
+      "variant": "cut",
+      "rate": "60",
+      "digests": [
+        "942f087f5ec3cea80843054b868113e0e71cd26608a7228cc2e6d5415714d29c",
+        "942f087f5ec3cea80843054b868113e0e71cd26608a7228cc2e6d5415714d29c",
+        "942f087f5ec3cea80843054b868113e0e71cd26608a7228cc2e6d5415714d29c"
+      ],
+      "events": [
+        "sound0",
+        "sound1",
+        "sound2",
+        "sound3",
+        "finish"
+      ]
+    },
+    {
+      "host": "b",
+      "scene": "door",
+      "variant": "cut",
+      "rate": "variable",
+      "digests": [
+        "64ddbb9205565c3d404ac760dc8d7b223686de602bf3225a98d03f0c5ac05870",
+        "64ddbb9205565c3d404ac760dc8d7b223686de602bf3225a98d03f0c5ac05870",
+        "64ddbb9205565c3d404ac760dc8d7b223686de602bf3225a98d03f0c5ac05870"
+      ],
+      "events": [
+        "sound0",
+        "sound1",
+        "sound2",
+        "sound3",
+        "finish"
+      ]
+    }
+  ],
+  "negative": 92
+}

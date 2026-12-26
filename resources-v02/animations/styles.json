@@ -1,0 +1,130 @@
+[
+  {
+    "path": "animations/Angry_FW.bvh",
+    "frames": 4942,
+    "channels": 72,
+    "dt": 0.016667,
+    "duration": 82.352,
+    "sha256": "8b9972926e14b73134abced127be068c9d99b6b9fd77fdbf585ae26bdd6739e4"
+  },
+  {
+    "path": "animations/Angry_ID.bvh",
+    "frames": 1797,
+    "channels": 72,
+    "dt": 0.016667,
+    "duration": 29.934,
+    "sha256": "695db2d55a6af60e903afc9d797c92699e54b9c5cf98e74ab91bad704666f265"
+  },
+  {
+    "path": "animations/Crouched_FW.bvh",
+    "frames": 7250,
+    "channels": 72,
+    "dt": 0.016667,
+    "duration": 120.819,
+    "sha256": "e4242640c94810a6c5f1df0d0d0bb78c8ffaed4bb79a7569ba3391e57a34ac8a"
+  },
+  {
+    "path": "animations/Crouched_ID.bvh",
+    "frames": 1636,
+    "channels": 72,
+    "dt": 0.016667,
+    "duration": 27.251,
+    "sha256": "aa03c9671f38ca05e1073e8b15f961d3c4672f3e4e9ef21748dca1dabfa95e95"
+  },
+  {
+    "path": "animations/Depressed_FW.bvh",
+    "frames": 9664,
+    "channels": 72,
+    "dt": 0.016667,
+    "duration": 161.053,
+    "sha256": "16e5a44ae16fbf732a52dca8e59d2a9b6eeb7be9822ad5758402f73828088b66"
+  },
+  {
+    "path": "animations/Depressed_ID.bvh",
+    "frames": 2320,
+    "channels": 72,
+    "dt": 0.016667,
+    "duration": 38.651,
+    "sha256": "b0ed9a0eada80df18424fdb5b9eea676cf3033a0b4910420ad4021c29f62d7f9"
+  },
+  {
+    "path": "animations/Elated_FW.bvh",
+    "frames": 5223,
+    "channels": 72,
+    "dt": 0.016667,
+    "duration": 87.035,
+    "sha256": "c7dd0a6b9c85d6cac9946ac403f173facbdea06e227d3c57b1a1d40b6725f9e2"
+  },
+  {
+    "path": "animations/Elated_ID.bvh",
+    "frames": 1481,
+    "channels": 72,
+    "dt": 0.016667,
+    "duration": 24.667,
+    "sha256": "e400e99295abd5432af79c1d554a3ef5c09fa487fa6d83988d4a637ab63d9946"
+  },
+  {
+    "path": "animations/Neutral_FW.bvh",
+    "frames": 7896,
+    "channels": 72,
+    "dt": 0.016667,
+    "duration": 131.586,
+    "sha256": "2f28800baa299547c42c257d1c926172542a1e69b46a3d3e6aa0aded0e9b40f6"
+  },
+  {
+    "path": "animations/Neutral_ID.bvh",
+    "frames": 2103,
+    "channels": 72,
+    "dt": 0.016667,
+    "duration": 35.034,
+    "sha256": "71aead2e3246bdb47a5b839cb3e60e0574e9a1a046c071cc147e2922a35f259f"
+  },
+  {
+    "path": "animations/Old_FW.bvh",
+    "frames": 16010,
+    "channels": 72,
+    "dt": 0.016667,
+    "duration": 266.822,
+    "sha256": "382d2685a3cc928c696974d79fc6d710a154830beff39e2239270ec15b5e3a84"
+  },
+  {
+    "path": "animations/Old_ID.bvh",
+    "frames": 2736,
+    "channels": 72,
+    "dt": 0.016667,
+    "duration": 45.584,
+    "sha256": "78d62237a3c69f7b4907090e85ab5be6cec35e0234979510c3f3471673ed361f"
+  },
+  {
+    "path": "animations/Proud_FW.bvh",
+    "frames": 6563,
+    "channels": 72,
+    "dt": 0.016667,
+    "duration": 109.369,
+    "sha256": "dde403f6e8a64f1ff13689354d6b3e495c41c295fe364c620965ba98beeb7dca"
+  },
+  {
+    "path": "animations/Proud_ID.bvh",
+    "frames": 1559,
+    "channels": 72,
+    "dt": 0.016667,
+    "duration": 25.967,
+    "sha256": "9e29739d07c5b8d340011907099d11e298182de9280701d76e8497fd6826382b"
+  },
+  {
+    "path": "animations/Strutting_FW.bvh",
+    "frames": 8938,
+    "channels": 72,
+    "dt": 0.016667,
+    "duration": 148.953,
+    "sha256": "bd56c27cbc6a40a6626f45cd28a7fd805f08ea09eeaf9645fb487dc8c2ba49d6"
+  },
+  {
+    "path": "animations/Strutting_ID.bvh",
+    "frames": 1999,
+    "channels": 72,
+    "dt": 0.016667,
+    "duration": 33.301,
+    "sha256": "a98391a24acf795cd37310fe5b38af88c3be0ff34bc5e087a29611c68ba45d76"
+  }
+]

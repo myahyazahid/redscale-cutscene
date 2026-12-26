@@ -1,18 +1,41 @@
 # Redscale Cutscene — Product Requirements Document
 
-**Versi 0.1 · 26 Desember 2026 · Draf untuk peninjauan · Implementasi pertama Three.js di browser**
+**Versi 0.3 · 26 Desember 2026 · Draf untuk peninjauan · Implementasi pertama Three.js di browser**
 
 [Roadmap dan matriks uji](TAHAPAN.md) · [Kontrak adegan](#5-kontrak-adegan) · [Mutu dan performa](#9-mutu-dan-performa) · [Referensi](#12-referensi)
+
+## Fokus v0.3 · Pengalaman pemain
+
+[Riset penyutradaraan dan 57 klip gerak](riset-v02/README.md) · [Tiga rancangan adegan dan protokol penonton](riset-v02/uji.md)
+
+Mulai dari perubahan yang harus dialami pemain. Uji bagaimana pemain memahami sebab, merasakan keputusan tokoh dan kembali bermain. Riset T00 tetap menjadi acuan teknis. Prioritas rilis mengikuti bagian 1 dan 10. Belum ada validasi penonton.
+
+## Pembaruan T00 · Fondasi lintas proyek
+
+**Status v0.2:** fondasi riset dan paket uji siap untuk T01. Tiga rig telah dimuat oleh Three.js r180. Ini belum membuktikan portabilitas dua host, kualitas solver, atau FPS perangkat. [Indeks T00](foundation-v01/README.md) · [Pratinjau offline](foundation-v01/review.html) · [Audit](foundation-v01/audit.json) · [Hak pakai](foundation-v01/NOTICES.md).
+
+| Keputusan produk | Bukti atau konsekuensi |
+|---|---|
+| Gunakan dua rig berjari dan satu kontrol tanpa jari | Rocketbox Adult 02 (80 sendi, 25 klip), KinemIQ (66 sendi, 35 klip), Studio ACCAD (22 sendi, 10 klip) |
+| Ukur gerakan nyata pada ruas yang memiliki bobot | 52 dari 60 klip tambahan melewati 1° pada sedikitnya satu ruas relatif terhadap key pertama. Ini filter inventaris, bukan ambang mutu atau bukti kontak |
+| Pisahkan pose referensi dari kebenaran kontak | Klip tanpa prop diberi status kontak belum terverifikasi. T09 menyiapkan properti tersinkron dan label tersembunyi. Gunakan [profil](foundation-v01/grasp-profiles.json) serta [atlas](foundation-v01/atlas.jpg) sebagai acuan |
+| Tahan keputusan pada bukti yang hilang | [Rubrik](foundation-v01/evaluasi.md) memisahkan ketiadaan dukungan rig, bukti yang belum cukup dan kesalahan yang terukur. Tidak boleh menilai grip jari pada ACCAD |
+| Pisahkan alat riset dari game | [Arsitektur](foundation-v01/arsitektur.md) menetapkan host sebagai pemilik clock dan renderer. Jangan menyertakan bundel pratinjau, data mentah, label atau dependency pengujian pada game |
+| Jaga lisensi pada setiap turunan | Pemeriksaan isi pemberitahuan MIT dijalankan terpisah dari checksum. Tautkan setiap hasil ekspor ke ID aset, perubahan dan kewajiban atribusi |
+
+**Syarat tambahan FR01–FR06.** Profil per rig harus mencatat arah telapak, panjang rantai, ruas yang memiliki bobot serta kemampuan twist. Gunakan [panduan biomekanika](foundation-v01/biomekanika.md) untuk membedakan kesalahan geometri, keterbatasan aset, dan koreografi disengaja. Pertahankan acuan visual tanpa overlay sebelum mencari penyebab. Uji regresi minimal pada satu rig berjari lain dan kontrol tanpa jari.
+
+**Syarat tambahan FR07–FR09.** Periksa aksi di kedua sisi potongan dan dalam hasil decode. Pakai [latihan acting dan kamera](foundation-v01/acting-kamera.md). Uji peralihan antarrig secara mandiri sebelum integrasi game. SwiftShader hanya bukti pemuatan dan tampilan. Pengukuran FPS tetap dilakukan pada perangkat nyata.
 
 ## 1. Keputusan produk
 
 **Redscale Cutscene adalah skill lintas proyek dengan runtime pertama untuk Three.js.** Setiap proyek menyediakan aset, gaya, bahasa, rig dan cara integrasi sendiri. Zafu adalah studi kasus opsional. Skill, runtime, instalasi serta pengujian wajib dapat berjalan tanpa akses apa pun ke Zafu.
 
-Redscale Cutscene membantu kreator membuat, menonton, mendiagnosis, memperbaiki, dan memutar cutscene 3D di browser. Target pertama adalah karakter humanoid GLB yang berinteraksi dengan benda. Bukti keberhasilan pertama berupa rekaman sebelum dan sesudah koreksi genggaman, data kontak per frame, serta adegan yang bisa diputar ulang dalam Three.js.
+Redscale Cutscene membantu kreator menyusun, menyutradarai, menguji dan memutar cutscene 3D di browser. Bukti pertama adalah adegan yang dapat dimainkan ulang, jawaban penonton tanpa arahan, perbandingan revisi dan hasil pengembalian kontrol.
 
 Masalah yang memicu proyek ini berasal dari pengamatan pemain di Zafu. Tangan terlihat menembus meja, pergelangan membengkok, dan jari tetap terbuka saat memegang benda. Gerakan yang benar pada pose awal dan akhir juga dapat terlihat salah selama transisi. Laporan tersebut menjadi hipotesis uji sampai kejadian direproduksi pada build tertentu.
 
-**Keputusan utama.** Prioritaskan kualitas interaksi tangan, kontinuitas gerak, dan kelancaran pemutaran sebelum memperluas fitur kamera. Gunakan satu sumber adegan untuk pratinjau, pengukuran, ekspor video, dan pemutaran game. Biaya penilaian AI dan pencarian pose ditanggung saat produksi. Game dapat memutar hasil yang disetujui tanpa koneksi ke layanan AI.
+**Keputusan utama.** Prioritaskan tujuan adegan, akting tubuh, keterbacaan ruang, ritme gambar dan suara serta kelancaran kembali bermain. Pilih kedalaman pemeriksaan teknis sesuai risiko tiap adegan. Gunakan satu sumber adegan untuk pratinjau, pengukuran, ekspor video, dan pemutaran game. Biaya penilaian AI dan pencarian pose ditanggung saat produksi. Game dapat memutar hasil yang disetujui tanpa koneksi ke layanan AI.
 
 | Pengguna | Pekerjaan yang perlu selesai | Bukti yang diterima |
 |---|---|---|
@@ -25,8 +48,8 @@ Masalah yang memicu proyek ini berasal dari pengamatan pemain di Zafu. Tangan te
 
 | Prioritas | Lingkup |
 |---|---|
-| P0 · MVP | Inspeksi rig dan mesh, pose acuan, satu tangan dan benda kaku, bidang meja, genggaman silindris, koreksi lokal, putar ulang deterministik, bukti A/B, integrasi dasar browser |
-| P1 · Pilot lintas proyek | Dua tangan dan satu prop, kontinuitas tubuh, tatapan, dialog, kamera multi-shot, perpindahan gameplay, ekspor video, evaluasi artistik dan performa pada perangkat nyata |
+| P0 · MVP | Brief, animatic, blocking, gerak tubuh dan tatapan, kamera dan cut dasar, cahaya, dialog pendek, caption, evaluasi penonton, koreksi lokal, replay deterministik, skip dan pemulihan kontrol di browser |
+| P1 · Pilot lintas proyek | Solver tangan dan kontak rinci, interaksi dua tangan, dialog multiaktor, kamera lanjutan, integrasi dua host dan ekspor video |
 | P2 · Perlu eksperimen | Handoff antarkarakter, deformasi kompleks, model preferensi khusus, cabang cerita, editor timeline visual, solver dinamis lebih luas |
 | Di luar rilis pertama | Adapter Unity, Unreal, Godot atau Babylon.js, pelatihan fondasi AI, retopologi otomatis penuh, jaminan semua GLB dapat diperbaiki, simulasi otot dan kain lengkap |
 
@@ -85,7 +108,7 @@ Rujukan berikut relatif terhadap checkout Zafu. Redscale harus dapat berjalan de
 
 ## 3. Pengalaman produksi
 
-1. Kreator memberi brief berisi perubahan emosi, aksi, durasi, karakter, benda, batas kamera, target perangkat dan gerakan yang disengaja. Contoh tujuan adalah menunjukkan seorang mekanik mengangkat alat berat tanpa mengenai rekannya.
+1. Kreator menyebut apa yang pemain ketahui sebelumnya, perubahan yang diinginkan, informasi yang ditahan, gaya, durasi dan kondisi kembali bermain. Bandingkan penyampaian sambil bermain dengan animatic sebelum memilih cara mengambil kontrol.
 2. Agent menginventarisasi input, memeriksa kemampuan rig, mencatat keterbatasan dan memilih momen tersulit. Uji cuplikan pendek dengan kualitas akhir sebelum mengerjakan seluruh adegan.
 3. Susun blocking, arah pandang, posisi tubuh dan objek. Tinjau pose utama dari kamera pemain serta sudut diagnostik. Jika target di luar jangkauan, ubah langkah atau bahu sebelum memaksa pergelangan.
 4. Buat gerakan penghubung dan preview murah. Tonton satu kali dengan kecepatan normal tanpa overlay. Catat kapan sesuatu terasa aneh, baru gunakan data untuk menguji penyebabnya.
@@ -111,7 +134,9 @@ Pilih Three.js ESM dengan versi yang dikunci saat eksperimen. Gunakan GLTFLoader
 
 ## 5. Kontrak adegan
 
-Contoh data untuk fixture fiktif. Nilai waktu merupakan contoh. Ini rancangan kontrak, belum menjadi API stabil.
+Setiap adegan menyertakan lembar intent berisi keadaan masuk, perubahan yang dituju, fakta wajib, tafsir terbuka, waktu pengungkapan, jalur akses alternatif dan keadaan keluar. Kaitkan setiap momen ke shot, pelaku, aksi, suara atau teks dan respons yang diharapkan. Daftar prop dan target kontak boleh kosong. Lihat [contoh lengkap](riset-v02/uji.md).
+
+Contoh data untuk fixture fiktif modul kontak P1. Nilai waktu merupakan contoh. Ini rancangan kontrak, belum menjadi API stabil.
 
 ```json
 {
@@ -164,6 +189,10 @@ Contoh data untuk fixture fiktif. Nilai waktu merupakan contoh. Ini rancangan ko
 | bake, reload, exportVideo, profileRuntime | Klip, laporan kesetaraan, video bila dipilih, pengukuran browser |
 
 ## 6. Persyaratan fungsional
+
+### FR00 · Tujuan adegan dan bukti pemahaman
+
+Sebelum produksi, bandingkan versi tanpa interupsi dengan pengambilalihan kamera jika relevan. Uji animatic tanpa arahan. Catat pemahaman sebab, keputusan tokoh, informasi yang bocor dan orientasi sesudah adegan. Untuk adegan reflektif gunakan rentang tafsir yang disepakati. Periksa versi bisu dengan caption, teks panjang, replay dan skip. Gunakan [protokol penonton](riset-v02/uji.md) sebelum menilai detail teknis. Hasil teknis tidak menggantikan bukti pemahaman.
 
 ### FR01 · Pemetaan rig dan kelayakan aset
 
@@ -290,8 +319,9 @@ Urutan optimasi yang diuji berdasarkan profil bottleneck meliputi pemuatan berta
 
 ## 10. Demonstrasi penerimaan
 
-- **Hand and Table.** Tangan mendekati meja, telapak bertumpu lalu terangkat. Uji permukaan, tepi meja, siku, dan benturan singkat. Wajib untuk MVP.
-- **The Cup Test, 15–20 detik.** Berjalan, berhenti, melihat, meraih, mengangkat, minum, meletakkan dan pergi. Tinjau genggaman, kontak bibir, urutan lepas, gerak kaki dan kamera. Gunakan cangkir tanpa gagang untuk tahap silinder lalu varian bergagang.
+- **Jalur putus dan Suara di balik pintu · MVP.** Uji orientasi setelah rute berubah dan keraguan pendengar tanpa membocorkan identitas. Simpan jawaban penonton, revisi A/B dan bukti kontrol pulih. Gunakan Kursi kosong sebagai studi tambahan adegan tanpa tujuan navigasi.
+- **Hand and Table.** Tangan mendekati meja, telapak bertumpu lalu terangkat. Uji permukaan, tepi meja, siku, dan benturan singkat. Uji modul kontak P1.
+- **The Cup Test, P1, 15–20 detik.** Berjalan, berhenti, melihat, meraih, mengangkat, minum, meletakkan dan pergi. Tinjau genggaman, kontak bibir, urutan lepas, gerak kaki dan kamera. Gunakan cangkir tanpa gagang untuk tahap silinder lalu varian bergagang.
 - **Interaksi dua tangan.** Uji alat berat pada host mandiri. Sebagai pembanding opsional gunakan Zafu Prison Rescue. Bandingkan gerakan dua tangan, rotasi pedang dan momen mengenai kunci. Buktikan kondisi sebelum dan sesudah dalam game termasuk berakhirnya aksi. Jika laporan cacat tidak dapat direproduksi, simpan sebagai kontrol dan buat injeksi cacat pada fixture terpisah.
 - **Reveal makhluk besar, konsep 45 detik.** 0–5 detik lokasi, 5–10 tracking, 10–15 reaksi, 15–20 mata menyala, 20–27 makhluk bangkit, 27–32 karakter mundur, 32–38 senjata terangkat, 38–42 benturan, 42–45 transisi gameplay. Gunakan untuk menilai skala, bobot, reaksi, efek dan frame pacing setelah interaksi dasar stabil.
 

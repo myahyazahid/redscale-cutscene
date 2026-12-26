@@ -1,0 +1,18 @@
+{
+  "id": "b",
+  "renderer": "three r180",
+  "units": "m",
+  "up": "+Y",
+  "north": "-Z",
+  "east": "+X",
+  "origin": "bridge approach",
+  "actor": "scout",
+  "scale": 0.91,
+  "locale": "en",
+  "speech": "id",
+  "start": "door",
+  "camera": "perspective",
+  "clock": "AudioContext",
+  "timeline": "test-scenes/scenes.json",
+  "sha256": "eb467a992ccfc0e931bf32b5b96a793a33953fcc18829f24c6c3bf774bce83f7"
+}

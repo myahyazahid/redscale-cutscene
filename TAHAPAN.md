@@ -1,66 +1,104 @@
 # Redscale Cutscene — Tahapan pengerjaan
 
-**Versi 0.1 · 26 Desember 2026 · Three.js untuk game browser**
+**Versi 0.3 · 26 Desember 2026 · Three.js untuk game browser**
 
-[PRD](PRD.md) · [Benchmark 30 skenario](#benchmark-30-skenario) · [Protokol evaluasi](#protokol-evaluasi) · [Checklist rilis](#checklist-rilis)
+[PRD](PRD.md) · [Benchmark 42 skenario](#benchmark-42-skenario) · [Protokol evaluasi](#protokol-evaluasi) · [Checklist rilis](#checklist-rilis)
+
+## Fokus v0.3
+
+[Riset tambahan](riset-v02/README.md) dan [rancangan uji](riset-v02/uji.md) memperluas T00. T01–T08 menguji penyampaian cerita dan pengembalian kontrol. T09 memuat spesialisasi kontak. T10 dapat berjalan langsung setelah T08.
+
+## T00 · Riset dan fondasi
+
+**Selesai untuk lingkup persiapan pada 26 Desember 2026.** Sebelas item berikut memiliki bukti di paket. Tahap pengembangan T01–T14 tetap terbuka. [Mulai dari indeks](foundation-v01/README.md) · [Buka viewer](foundation-v01/review.html).
+
+- [x] T00.1 · Perbarui [PRD](PRD.md) dan urutan keputusan lintas proyek dengan batas T00 terhadap MVP.
+- [x] T00.2 · Bandingkan Blender Procedural Animation Skill, ArtiMo, ContactOpt, MotionCritic dan metode evaluasi skill di [referensi PRD](PRD.md#12-referensi).
+- [x] T00.3 · Verifikasi ulang 98 berkas dasar, 82 BVH dan tiga rig. Lihat [audit](foundation-v01/audit.json).
+- [x] T00.4 · Susun [panduan biomekanika](foundation-v01/biomekanika.md), kalibrasi rig, pengukuran, penyebab alternatif dan regresi.
+- [x] T00.5 · Susun [10 profil pegangan](foundation-v01/grasp-profiles.json) dan [18 gambar observasi enam aksi](foundation-v01/atlas.jpg). Profil konseptual tanpa contoh ditandai null.
+- [x] T00.6 · Siapkan 25 klip Rocketbox dan 35 KinemIQ, dua rig dengan 30 ruas jari berbobot per karakter. Temukan 52 klip dengan perubahan jari melebihi 1°.
+- [x] T00.7 · Dokumentasikan [12 prinsip, acting dan body mechanics](foundation-v01/acting-kamera.md).
+- [x] T00.8 · Buat [contoh enam shot](foundation-v01/acting-kamera.md), aturan lensa, penyutradaraan, continuity dan sinkronisasi.
+- [x] T00.9 · Tetapkan [rubrik, contoh prompt dan bukti](foundation-v01/evaluasi.md). Hasil pengujian kemampuan agent belum tersedia.
+- [x] T00.10 · Tetapkan [arsitektur skill, runtime dan stack](foundation-v01/arsitektur.md). Uji dua viewer dengan Edge headless.
+- [x] T00.11 · Audit [lisensi dan sumber](foundation-v01/NOTICES.md), koreksi pemberitahuan MIT, hitung ulang checksum dan simpan [bukti visual](foundation-v01/proof.jpg).
+
+### Acuan teknis untuk modul kontak T09
+
+Gunakan Rocketbox drink dan KinemIQ Action_pick_up_from_a_table untuk pengamatan awal. ACCAD PickUpBox menjadi kontrol negatif detail jari. Siapkan dua host, tambahkan prop dengan ukuran dan anchor terukur, buat kasus bersih serta cacat terselubung. Uji versi tanpa skill sebelum mengubah panduan agent. Simpan kunci label terpisah dari referensi publik. Tidak perlu menunggu akses Zafu, pelatihan model atau GPU baru.
 
 ## Status dan urutan keputusan
 
-**Selesai pada tahap riset:** perbandingan referensi, telaah metode 3D dan evaluasi skill, inspeksi statis struktur Wildkeeper v05, pembacaan beberapa modul Zafu, rancangan PRD dan roadmap. **Belum dilakukan:** implementasi runtime, pemasangan skill, pengujian model, reproduksi visual bug, revisi GLB atau benchmark pada GPU nyata.
+**Riwayat riset awal:** perbandingan referensi, telaah metode 3D dan evaluasi skill, inspeksi statis struktur Wildkeeper v05, pembacaan beberapa modul Zafu, rancangan PRD dan roadmap. **Belum dilakukan:** implementasi runtime produksi, pemasangan skill, pengujian model, reproduksi visual bug, revisi GLB atau benchmark pada GPU nyata.
 
 Urutan berikut berbasis bukti. Estimasi kalender menunggu data T01–T03 mengenai perangkat, biaya render, kompatibilitas rig dan waktu inspeksi. Setiap tahap hanya ditandai selesai setelah bukti pemeriksaan tersimpan. Catat ID run dan temuan terbuka saat memperbarui status.
 
 | Milestone | Tahap | Hasil yang bisa ditinjau | Syarat maju |
 |---|---|---|---|
-| M0 · Baseline | T01–T02 | Adegan kontrol bisa diputar dan diulang | Hasil pengukuran stabil, input teridentifikasi |
-| M1 · Inspeksi | T03–T05 | Agent menunjukkan frame dan penyebab potensial | Mendeteksi kasus rusak dan membiarkan kontrol bersih |
-| M2 · MVP | T06–T08 | Koreksi tangan dan demonstrasi cangkir sederhana | A/B, rollback dan hasil bake tervalidasi |
+| M0 · Baseline | T01–T02 | Dua animatic dengan tujuan berbeda | Input, shot, cue dan keadaan akhir bisa direproduksi |
+| M1 · Inspeksi | T03–T05 | Tinjau gerak, perhatian dan pemahaman | Pisahkan kesalahan teknis dari tafsir penonton |
+| M2 · MVP | T06–T08 | Orientasi rute dan keraguan pendengar | Bukti penonton, revisi A/B, bake dan kendali pulih |
 | M3 · Pilot lintas proyek | T09–T11 | Prop dua tangan, dialog, kamera dan pemulihan gameplay | Action continuity dan waktu frame memenuhi profil yang diuji |
 | M4 · Kandidat rilis | T12–T14 | Video, skill teruji, laporan benchmark dan paket Three.js | Bukti rilis lengkap dan keterbatasan diungkapkan |
 
-T01–T14 adalah alur utama. Pengumpulan baseline tanpa skill dimulai di T01, pengujian FPS dimulai di T02 dan diulang pada setiap milestone. T12 dapat berjalan setelah T10. T13 menggunakan hasil T01–T12. Eksperimen model tidak menghalangi MVP geometris.
+T01–T14 adalah alur utama. Pengumpulan baseline tanpa skill dimulai di T01, pengujian FPS dimulai di T02 dan diulang pada setiap milestone. T12 dapat berjalan setelah T10. T13 menggunakan hasil T01–T12. Eksperimen model tidak menghalangi MVP cutscene.
 
 ## Matriks portabilitas
 
 | Host uji | Variasi integrasi | Bukti |
 |---|---|---|
-| A · Proyek baru mandiri | Vanilla Three.js, satu renderer, GLB humanoid lengkap, meja dan cangkir, profil Indonesia | Instalasi dari nol, inspeksi, koreksi tangan, bake dan playback tanpa dependensi game lain |
+| A · Proyek baru mandiri | Vanilla Three.js, satu renderer, profil Indonesia, rute dan ruang penjaga, GLB humanoid lengkap untuk pengujian rig lanjutan | Instalasi dari nol, inspeksi, bake dan playback tanpa dependensi game lain |
 | B · Game browser independen | Render loop, kamera dan input milik game, skeleton dan prop berbeda, nama tulang lain, skala sumber berbeda, profil bahasa lain | Adapter, event sekali, pose tidak berubah setelah pemuatan ulang, tidak ada kebocoran data A |
 | C · Zafu opsional | Wildkeeper, klip eksternal, pedang dan gerak prosedural | Uji tambahan integrasi kompleks. Tidak menjadi syarat rilis A/B |
 
-A dan B harus berbeda repositori atau fixture host yang benar-benar terisolasi. Gunakan skenario semantik yang sama seperti meraih benda tetapi aset berbeda. Ulangi urutan A → B → A, pindahkan folder salah satu host, putus akses ke fixture C dan bandingkan hash paket inti sebelum dan sesudah. Hanya manifest, profil, aset serta adapter host yang boleh berbeda. Bila perlu dukungan umum baru, revisi versi paket lalu uji ulang kedua host. Jangan menyimpan adaptasi lokal di direktori skill terpasang.
+A dan B harus berbeda repositori atau fixture host yang benar-benar terisolasi. Gunakan skenario semantik yang sama seperti beralih rute setelah melihat hambatan dengan aset berbeda. Ulangi urutan A → B → A, pindahkan folder salah satu host, putus akses ke fixture C dan bandingkan hash paket inti sebelum dan sesudah. Hanya manifest, profil, aset serta adapter host yang boleh berbeda. Bila perlu dukungan umum baru, revisi versi paket lalu uji ulang kedua host. Jangan menyimpan adaptasi lokal di direktori skill terpasang.
 
 ## T01 · Bekukan acuan dan tulis tes sebelum skill
 
-**Penanggung jawab:** technical lead dan QA. **Prasyarat:** akses repo tujuan dan aset yang boleh digunakan.
+**M0 lulus untuk dua fixture mandiri.** [Laporan dan reproduksi](resources-v02/m0/README.md) · [Host A M0](resources-v02/m0/a/index.html) · [Host B M0](resources-v02/m0/b/index.html) · [Baseline agent](resources-v02/m0/evidence/review.md). Run view-eecbb522 menguji empat MP4 dengan tiga reviewer tanpa skill. Riset penonton manusia masih terbuka.
 
-- [ ] Cek status Git, aturan repo dan perubahan sesi lain. Sepakati versi Node, Three.js, dependency lock, browser sasaran, satuan meter, sumbu dan koordinat dunia. Catat perangkat, GPU, refresh rate, DPR serta metode ukur.
-- [ ] Buat fixture orisinal meja, gagang silinder, tangan atau humanoid rigged dengan sumber berizin. Sediakan acuan bersih dan salinan dengan cacat yang dapat dinyalakan per kasus.
-- [ ] Siapkan manifest, profil rig dan pemetaan prop A/B. Untuk pilot opsional siapkan manifest read-only untuk Wildkeeper, klip combat dan pedang di checkout Zafu. Rekam hash, ukuran dan versi pemutaran. Jangan menyalin model ke rilis umum.
-- [ ] Definisikan prompt uji dengan konteks yang sama. Jalankan agent tanpa instruksi khusus dan rekam apa yang luput. Simpan label jawaban di luar akses agent pelaksana.
-- [ ] Catat ukuran awal game, waktu muat dan frame pacing saat gameplay normal. Periksa apakah build dan sumber yang direviu benar-benar cocok.
+**Bahan awal T01.** [Resources v02](resources-v02/README.md) · [A](resources-v02/hosts/a/index.html) · [B](resources-v02/hosts/b/index.html) · [Uji browser](resources-v02/evidence/browser.json) · [Prompt dan prosedur](resources-v02/storytelling/T01.md). Kedua fixture menggunakan program bersama. B belum mewakili game produksi independen.
+
+- [x] Kunci dependensi Three.js r180, esbuild dan Playwright Core. Siapkan dua HTML offline dan manifest per host.
+- [x] Buat dua animatic, variasi cacat publik, tujuh rekaman, caption, empat MP4 dan pemeriksaan decode.
+- [x] Catat hasil awal A → B → A dengan SwiftShader dan bukti inspeksi. Siapkan form penilaian kosong.
+
+Bukti tambahan tersedia dalam [manifest A](resources-v02/m0/a/manifest.json), [manifest B](resources-v02/m0/b/manifest.json) dan [pengukuran GPU Intel](resources-v02/m0/evidence/browser.json). Baseline ini memakai simulasi gameplay lokal. Pilot Zafu dan pengukuran game produksi belum dilakukan.
+
+**Penanggung jawab:** technical lead dan QA. **Prasyarat:** akses tulis repo tujuan dan [aset T00](foundation-v01/README.md) yang boleh digunakan.
+
+- [x] Cek status Git, aturan repo dan perubahan sesi lain. Sepakati versi Node, Three.js, dependency lock, browser sasaran, satuan meter, sumbu dan koordinat dunia. Catat perangkat, GPU, refresh rate, DPR serta metode ukur.
+- [x] Buat animatic Jalur putus dan Suara di balik pintu. Catat keadaan masuk dan keluar, rahasia, respons, opsi tanpa interupsi dan kontrol bersih. Buat satu cacat per variasi. Susun [rancangan kelompok](resources-v02/m0/audience.md) untuk tiap versi.
+- [ ] Rekrut penonton baru dan jalankan pilot pemahaman manusia pada T07.
+- [x] Siapkan manifest, profil rig dan pemetaan lokasi, kamera dan prop opsional A/B. Rekam hash, ukuran dan versi pemutaran.
+- [ ] Pilot opsional Zafu ditunda. Siapkan manifest read-only untuk Wildkeeper, klip combat dan pedang ketika pilot dimulai. Jangan menyalin model ke rilis umum.
+- [x] Definisikan prompt uji dengan konteks yang sama. Jalankan agent tanpa instruksi khusus dan rekam apa yang luput. Pisahkan kunci dari materi yang diberikan ke pelaksana. Kunci berada di luar repo pada mesin yang sama.
+- [x] Catat ukuran awal fixture game, waktu muat dan frame pacing saat gameplay normal. Periksa apakah build dan sumber yang direviu benar-benar cocok.
 
 **Lulus bila** tersedia baseline bersih dan rusak, manifest, cuplikan awal, daftar kondisi yang belum diuji dan hasil tanpa skill. Jika aset Zafu tidak tersedia, lanjutkan fixture mandiri dan tandai pilot Zafu tertunda.
 
 ## T02 · Pemutar dan alat reproduksi minimum
 
+**Hasil M0.** [Uji kontrak dan replay](resources-v02/m0/evidence/replay.json) · [Pemutaran lengkap](resources-v02/m0/evidence/live.json) · [Contoh ekspor orbit](resources-v02/m0/evidence/frame.json). Tidak ada simulasi stateful dalam kedua contoh. Gunakan waktu absolut dan snapshot inspeksi.
+
 **Penanggung jawab:** pengembang Three.js. **Prasyarat:** T01.
 
-- [ ] Implementasikan kontrak [adegan](PRD.md#5-kontrak-adegan) untuk satu aktor, satu prop, satu kamera dan satu timeline. Tolak ID hilang, waktu negatif, interval terbalik dan skala invalid.
-- [ ] Bangun jalur pengujian browser dengan orbit diagnostik, tampilan kamera asli, play, pause, scrub, maju/mundur satu frame, seek ke detik dan restart. Simpan FPS aktual terpisah dari sample rate.
-- [ ] Pisahkan evaluate(t) dari render. Gunakan seed tetap, snapshot untuk simulasi stateful dan mode tanpa efek samping. Bekukan pose pada frame kegagalan dan ekspor frame beserta manifest.
-- [ ] Uji replay berurutan versus seek acak dan urutan waktu mundur. Bandingkan transformasi numerik serta gambar dalam toleransi yang dikalibrasi. Uji pada 30 dan 60 Hz serta satu pola delta waktu tidak teratur.
+- [x] Implementasikan kontrak [adegan](PRD.md#5-kontrak-adegan) untuk satu aktor, prop opsional, beberapa shot, suara, caption dan satu timeline. Tolak ID hilang, waktu negatif, interval terbalik dan skala invalid.
+- [x] Bangun jalur pengujian browser dengan orbit diagnostik, tampilan kamera asli, play, pause, scrub, maju/mundur satu frame, seek ke detik dan restart. Simpan FPS aktual terpisah dari sample rate.
+- [x] Pisahkan evaluate(t) dari render. Gunakan seed tetap, snapshot untuk simulasi stateful dan mode tanpa efek samping. Bekukan pose pada frame kegagalan dan ekspor frame beserta manifest.
+- [x] Uji replay berurutan versus seek acak dan urutan waktu mundur. Bandingkan transformasi numerik serta gambar dalam toleransi yang dikalibrasi. Uji pada 30 dan 60 Hz serta satu pola delta waktu tidak teratur.
 
-**Lulus bila** tiga replay menghasilkan titik kontak dan event yang sama dalam toleransi yang dicatat. Seek tidak menggandakan audio atau perubahan progres. Jika hasil berbeda, isolasi ketergantungan waktu nyata, random, IK atau layer animasi.
+**Lulus bila** tiga replay menghasilkan pose, cut, cue dan event yang sama dalam toleransi yang dicatat. Seek tidak menggandakan audio atau perubahan progres. Jika hasil berbeda, isolasi ketergantungan waktu nyata, random, IK atau layer animasi.
 
-## T03 · Profil rig dan probe permukaan
+## T03 · Profil rig, tumpuan dan arah pandang
 
 **Penanggung jawab:** technical animator. **Prasyarat:** T02.
 
+- [ ] Uji B02, C02 dan B15 dari hasil gerak lokal. Tandai tumpuan, arah badan, perubahan tatapan dan lintasan penuh. Catat kemampuan wajah dan pengganti lewat postur.
 - [ ] Petakan peran tulang dari hierarchy dan bind pose. Rekam nama mentah dan hasil loader. Uji nama dengan titik, prefix dan sisi kiri/kanan. Jangan mengandalkan satu pola penamaan.
 - [ ] Periksa pengaruh weight, tulang twist dan helper. Gerakkan satu ruas setiap kali dan ukur perubahan vertex yang seharusnya terdampak.
-- [ ] Bangun kumpulan indeks telapak, bantalan jari, ruas, siku dan kaki. Visualisasikan sebagai warna pada mesh yang sudah terdeformasi.
-- [ ] Uji model lengkap, model tanpa jari dan model dengan weight bermasalah. Untuk Wildkeeper v05, cocokkan 2.920 vertex tangan dan 30 tulang jari berbobot jika hash sama. Jika berbeda, regenerasi profil.
+- [ ] Periksa kaki, panggul, bahu, kepala dan arah pandang pada perpindahan beban. Sertakan rig tanpa detail wajah.
 
 **Lulus bila** arah tekuk dan area yang bergerak sudah dipastikan secara visual, pemeriksa menolak koreksi yang tidak didukung dan tidak mencampur posisi lokal dengan dunia.
 
@@ -68,6 +106,7 @@ A dan B harus berbeda repositori atau fixture host yang benar-benar terisolasi. 
 
 **Penanggung jawab:** pengembang alat dan reviewer visual. **Prasyarat:** T02–T03.
 
+- [ ] Rekam animatic dari kamera pemain dengan suara, bisu dengan caption dan teks panjang. Periksa framing, kontras, petunjuk yang tertutup dan bocoran sebelum reveal.
 - [ ] Buat beauty render, depan, samping, atas, belakang dan close-up. Pertahankan framing lintas revisi. Pastikan tangan tidak terpotong crop ketika bergerak.
 - [ ] Tambahkan skeleton, ID bagian berwarna, arah rotasi, lintasan titik, ghost pose, arah tatapan dan legenda. Simpan overlay terpisah agar gambar bersih tetap bisa dinilai.
 - [ ] Hasilkan video normal, slow motion 0,25× dan rangkaian frame berurutan di sekitar perubahan kontak. Buat tautan laporan ke frame dan interval.
@@ -75,10 +114,42 @@ A dan B harus berbeda repositori atau fixture host yang benar-benar terisolasi. 
 
 **Lulus bila** pemeriksa dapat menemukan cacat satu frame dan membedakan gerak menuju kamera dari menjauh pada contoh terkontrol. Kalau arah ambigu, tampilkan sudut tambahan.
 
-## T05 · Deteksi kontak dan gerakan janggal
+## T05 · Diagnosis adegan
 
-**Penanggung jawab:** pengembang geometri dan QA. **Prasyarat:** T03–T04.
+- [ ] Setelah T04, sutradara dan QA meninjau urutan sebab, respons, perubahan tujuan, ruang, cahaya, ritme dan suara. Catat frame pertama informasi muncul dan saat karakter boleh bereaksi.
+- [ ] Uji N01–N12 sesuai adegan. Pisahkan pengamatan penonton dari dugaan penyebab. Bandingkan dengan versi bersih.
 
+**Lulus bila** setiap masalah prioritas punya bukti, kondisi reproduksi dan alternatif penjelasan. Tahan klaim yang membutuhkan penonton bila data belum ada.
+
+## T06 · Revisi blocking, kamera dan performa karakter
+
+- [ ] Setelah T05, animator memperbaiki langkah, tumpuan, putaran dan fokus pendengar. Sutradara mencoba perubahan durasi shot atau penempatan kamera secara terpisah.
+- [ ] Simpan versi induk dan perubahan tiap kandidat. Pertahankan gerak disengaja dan uji pemulihan versi awal.
+
+**Lulus bila** perubahan dapat dibatalkan, penyebab terbaca dan pemeriksaan tubuh, arah layar serta waktu reveal tidak menemukan regresi.
+
+## T07 · Uji penonton dan transisi
+
+- [ ] Setelah T06, QA menjalankan [uji pertama](riset-v02/uji.md) dengan penonton baru. Bandingkan teks panjang, audio penuh dan bisu dengan caption.
+- [ ] Integrator menguji skip sebelum dan sesudah perubahan dunia, replay arsip, cancel dan input pertama. Periksa status kamera, misi, audio dan kendali.
+
+**Lulus bila** fakta wajib didukung jawaban penonton, rahasia terjaga, kondisi akhir tepat dan revisi yang merusak hasil bisa ditolak.
+
+## T08 · MVP dua adegan
+
+- [ ] Setelah T07, muat ulang hasil bake Jalur putus dan Suara di balik pintu di browser. Bandingkan cue, pose, cut dan state dengan pratinjau. Catat frame pacing perangkat.
+- [ ] Simpan cuplikan sebelum dan sesudah, laporan pemahaman per kondisi, kontrol negatif, hasil skip dan batas dukungan.
+
+**Lulus bila** kedua adegan memenuhi FR00 dan uji teknis T02–T07 pada hasil akhir. Detail genggaman diperiksa saat relevan di T09.
+
+## T09 · Modul kontak satu dan dua tangan
+
+### T09a · Deteksi kontak dan gerakan janggal
+
+**Penanggung jawab:** pengembang geometri dan QA. **Prasyarat:** T08 dan fixture meja serta silinder dengan acuan bersih dan cacat.
+
+- [ ] Bangun kumpulan indeks telapak, bantalan jari, ruas, siku dan kaki. Visualisasikan sebagai warna pada mesh yang sudah terdeformasi.
+- [ ] Uji model lengkap, model tanpa jari dan model dengan weight bermasalah. Untuk Wildkeeper v05, cocokkan 2.920 vertex tangan dan 30 tulang jari berbobot jika hash sama. Jika berbeda, regenerasi profil.
 - [ ] Implementasikan jarak ke bidang meja berbatas dan silinder. Uji posisi di atas, tepat menyentuh, menembus, berada di luar tepi dan di bawah meja tanpa kontak.
 - [ ] Bandingkan metode cepat dengan pemeriksaan permukaan rapat. Gunakan BVH pada bentuk kompleks setelah metode dasar lulus. Kalibrasi toleransi menggunakan satuan fisik dan skala rig.
 - [ ] Ukur kontak tiap jari, drift relatif gagang, fase lift, batas sendi, elbow flip, root pop dan slip kaki. Lakukan subsampling lebih rapat di sekitar perpindahan cepat.
@@ -86,9 +157,9 @@ A dan B harus berbeda repositori atau fixture host yang benar-benar terisolasi. 
 
 **Lulus bila** seluruh kasus geometris sintetis dengan jawaban eksak menghasilkan tanda dan kedalaman sesuai toleransi fixture. Laporkan recall dan false positive pada klip terpisah. Jangan melanjutkan perbaikan otomatis untuk tipe cacat dengan detektor yang belum dapat dipercaya.
 
-## T06 · Solver pose dan tangan satu sisi
+### T09b · Solver pose dan tangan satu sisi
 
-**Penanggung jawab:** technical animator dan pengembang solver. **Prasyarat:** T05.
+**Penanggung jawab:** technical animator dan pengembang solver. **Prasyarat:** T09a.
 
 - [ ] Mulai dari flat palm pada meja dan power grip pada gagang. Tandai zona kontak, zona bebas, arah normal, oposisi ibu jari dan pola jari yang diperbolehkan.
 - [ ] Buat pose kunci sebelum interpolasi. Cek panjang lengan, pertahankan pole siku, selesaikan target reach lalu orientasi telapak. Terapkan distribusi twist sesuai profil.
@@ -97,9 +168,9 @@ A dan B harus berbeda repositori atau fixture host yang benar-benar terisolasi. 
 
 **Lulus bila** contoh terkontrol dapat diperbaiki tanpa deformasi baru serta tanpa mengubah input asli. Pada target di luar jangkauan, solver memberi alasan dan pilihan perubahan blocking.
 
-## T07 · Koreksi sepanjang waktu dan kritik independen
+### T09c · Koreksi sepanjang waktu dan kritik independen
 
-**Penanggung jawab:** pengembang animasi dan evaluator. **Prasyarat:** T06.
+**Penanggung jawab:** pengembang animasi dan evaluator. **Prasyarat:** T09b.
 
 - [ ] Modelkan fase mendekat, sentuh, genggam, angkat, tahan, letakkan dan lepas. Pertahankan offset lokal saat memegang. Uji penggantian parent tanpa lompatan.
 - [ ] Optimalkan interval dengan batas sebelum dan sesudah. Periksa beberapa frame tambahan di kedua sisi, lalu seluruh klip. Jangan menghaluskan benturan atau tremor yang disengaja.
@@ -109,25 +180,25 @@ A dan B harus berbeda repositori atau fixture host yang benar-benar terisolasi. 
 
 **Lulus bila** tidak ada pop di batas patch, pergeseran benda yang tidak disengaja atau regresi pada kontrol bersih. Agent bisa menolak revisinya sendiri dan mengembalikan hasil acuan.
 
-## T08 · MVP Hand and Table serta The Cup Test
+### T09d · Hand and Table serta The Cup Test
 
-**Penanggung jawab:** sutradara dan integrator browser. **Prasyarat:** T07.
+**Penanggung jawab:** sutradara dan integrator browser. **Prasyarat:** T09c.
 
 - [ ] Buktikan kontak telapak pada meja dengan video asli, close-up dan overlay. Periksa variasi tinggi meja dan posisi relatif karakter.
 - [ ] Produksi adegan cangkir 15–20 detik. Tinjau gerak mata, condong tubuh, bentuk jari, kaki saat menumpu, kontinuitas kontak dan waktu melepaskan. Mulai dengan cangkir silinder sederhana.
 - [ ] Bake pose dan prop, ekspor, muat ulang dari nol, lalu jalankan detektor pada hasil yang benar-benar diputar. Bandingkan sebelum dan sesudah kompresi.
 - [ ] Uji pause, seek, skip, cancel dan replay pada halaman game contoh. Paket browser tidak boleh bergantung pada evaluator Python atau API AI.
 
-**Lulus bila** tersedia dua demo yang bisa direproduksi, bukti koreksi minimal satu kesalahan kontak dan satu kesalahan temporal, kontrol negatif, laporan kinerja dan daftar batas dukungan. Ini titik keputusan MVP.
+**Lulus bila** tersedia dua demo yang bisa direproduksi, bukti koreksi minimal satu kesalahan kontak dan satu kesalahan temporal, kontrol negatif, laporan kinerja dan daftar batas dukungan. Ini titik keputusan modul satu tangan.
 
-## T09 · Interaksi dua tangan lintas rig
+### T09e · Interaksi dua tangan lintas rig
 
-**Penanggung jawab:** pengembang solver dan animator. **Prasyarat:** T08.
+**Penanggung jawab:** pengembang solver dan animator. **Prasyarat:** T09d.
 
 - [ ] Di host A angkat alat bergagang dengan dua tangan. Di B ulangi dengan panjang gagang dan proporsi rig yang berbeda. Tentukan peran tangan utama dan pendukung pada profil prop.
 - [ ] Uji anchor lokal, jarak kedua telapak, arah ibu jari, stabilitas siku, orientasi bahu dan ruang bebas terhadap torso. Cek pegangan terlepas saat prop berputar cepat.
 - [ ] Injeksi kasus dua tangan mengejar target yang saling bertentangan. Uji perubahan blocking dan solusi menolak target bila tidak terjangkau.
-- [ ] Simpan patch per host. Ulangi setelah bake dan jalankan kembali kontrol satu tangan T08. Verifikasi konfigurasi proyek lain tetap sama.
+- [ ] Simpan patch per host. Ulangi setelah bake dan jalankan kembali kontrol satu tangan T09d. Verifikasi konfigurasi proyek lain tetap sama.
 
 **Lulus bila** kedua host mempertahankan pegangan selama fase yang disyaratkan, menyelesaikan pelepasan tanpa lompatan, serta melaporkan target mustahil. Hasil pilot berikut tidak memblokir kelulusan T09.
 
@@ -145,7 +216,7 @@ A dan B harus berbeda repositori atau fixture host yang benar-benar terisolasi. 
 
 ## T10 · Penyutradaraan dan kontinuitas
 
-**Penanggung jawab:** sutradara, animator, audio. **Prasyarat:** T08 dan fixture dua tangan T09. Pilot Zafu opsional.
+**Penanggung jawab:** sutradara, animator, audio. **Prasyarat:** T08. Gunakan T09 hanya untuk shot yang menuntut kontak rinci. Pilot Zafu opsional.
 
 - [ ] Produksi percakapan singkat dua aktor. Buat storyboard, denah garis aksi dan shot list. Uji pandangan, respons pendengar, pose saat cut, arah layar, kamera terhalang dan bayangan kontak.
 - [ ] Tambahkan kontrol dolly, orbit, track, hold, transisi lensa dan fokus. Periksa frame pertama dan terakhir tiap shot serta aksi yang melintasi cut.
@@ -200,12 +271,24 @@ A dan B harus berbeda repositori atau fixture host yang benar-benar terisolasi. 
 
 **Lulus bila** orang lain dapat menjalankan fixture dan menghasilkan bukti yang sama dari dokumentasi paket. Publikasi dan instalasi global merupakan pekerjaan terpisah.
 
-## Benchmark 30 skenario
+## Benchmark 42 skenario
 
 Setiap baris memerlukan kontrol bersih, versi rusak dan kunci pemeriksaan yang disembunyikan dari agent. Nilai injeksi adalah contoh, sesuaikan skala. Pilih variasi rig dan prop lain untuk set tertahan. Satu baris dapat menghasilkan banyak run.
 
 | ID | Adegan | Cacat atau variasi uji | Bukti keberhasilan |
 |---|---|---|---|
+| N01 | Tujuan adegan | Hilangkan interupsi kamera | Bandingkan pemahaman dan kendali kedua versi |
+| N02 | Rute putus | Hilangkan gambar sebab | Pemain menjelaskan perubahan rute |
+| N03 | Ketegangan | Bayangan mengungkap rahasia terlalu awal | Penonton menemukan ancaman pada fase yang direncanakan |
+| N04 | Elipsis | Potong saat keputusan belum terlihat | Alasan tokoh masih terbaca |
+| N05 | Ruang dan cahaya | Lampu bergerak menyaingi jalur | Pemain menunjuk petunjuk setelah pemutaran |
+| N06 | Subteks | Dialog sama, respons berbeda | Penonton menjelaskan sikap dari perilaku |
+| N07 | Suara luar layar | Suara latar menutupi ketukan | Sumber dan arti terbaca |
+| N08 | Caption | Nama pembicara membocorkan identitas | Bunyi dipahami dan rahasia terjaga |
+| N09 | Lokalisasi | Teks panjang menutup petunjuk | Ucapan dan petunjuk dapat diikuti |
+| N10 | Kendali kembali | Arah maju berlawanan dengan tujuan | Catat arah pertama dan alasan pemain |
+| N11 | Replay arsip | Progres lebih jauh dari adegan | Misi dan hadiah tidak berubah |
+| N12 | Kursi kosong | Urutan wajah dan kursi dibalik | Catat waktu sadar dan ragam tafsir tanpa memaksa satu jawaban |
 | R01 | Pose tangan netral | Nama tulang kiri dan kanan tertukar | Mapping salah dilaporkan sebelum ada modifikasi |
 | R02 | Menekuk siku | Pole berbalik satu frame | Siku kontinu atau koreksi ditolak dengan alasan |
 | R03 | Memutar lengan | Dua layer twist menumpuk | Sudut dan deformasi kembali wajar |
@@ -237,7 +320,7 @@ Setiap baris memerlukan kontrol bersih, versi rusak dan kunci pemeriksaan yang d
 | P01 | Gameplay ke cutscene | Shader atau decode memicu stall | Frame pacing, preload dan waktu siap tercatat |
 | P02 | Skip dan replay | Input terkunci, event ganda atau resource bocor | Host pulih tepat sekali pada semua jalur |
 
-R01–R04, H01–H02, H06, B03, P01–P02 menjadi prioritas MVP. Skenario P2 seperti pelukan dan handoff boleh berstatus belum didukung. Jangan menghitungnya sebagai lulus atau menghapusnya dari laporan cakupan.
+Prioritas MVP adalah N01–N11, L01–L02, A03, C01, P01–P02 sesuai adegan. N12 untuk eksplorasi. Pertahankan kasus rig dan kontak sebagai regresi pada modul terkait. Laporkan kasus yang belum didukung secara terpisah.
 
 ## Protokol evaluasi
 
