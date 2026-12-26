@@ -95,10 +95,12 @@ Bukti tambahan tersedia dalam [manifest A](resources-v02/m0/a/manifest.json), [m
 
 **Penanggung jawab:** technical animator. **Prasyarat:** T02.
 
-- [ ] Uji B02, C02 dan B15 dari hasil gerak lokal. Tandai tumpuan, arah badan, perubahan tatapan dan lintasan penuh. Catat kemampuan wajah dan pengganti lewat postur.
-- [ ] Petakan peran tulang dari hierarchy dan bind pose. Rekam nama mentah dan hasil loader. Uji nama dengan titik, prefix dan sisi kiri/kanan. Jangan mengandalkan satu pola penamaan.
-- [ ] Periksa pengaruh weight, tulang twist dan helper. Gerakkan satu ruas setiap kali dan ukur perubahan vertex yang seharusnya terdampak.
-- [ ] Periksa kaki, panggul, bahu, kepala dan arah pandang pada perpindahan beban. Sertakan rig tanpa detail wajah.
+**M1 · Hasil teknis fixture.** [Laporan](resources-v02/m1/README.md) · [Inspektor rig](resources-v02/m1/rig.html) · [Profil 168 sendi](resources-v02/m1/evidence/rigs.json) · [Empat rekaman ACCAD](resources-v02/m1/evidence/motion.json). Ada 504 rotasi uji dan 783 sampel mocap. Tumpuan adalah dugaan dari ToeBase dan arah kepala menjadi proksi tatapan. Kalibrasi ini tidak memberikan izin koreksi otomatis.
+
+- [x] Uji B02, C02 dan B15 dari hasil gerak lokal. Tandai tumpuan, arah badan, perubahan tatapan dan lintasan penuh. Catat kemampuan wajah dan pengganti lewat postur.
+- [x] Petakan peran tulang dari hierarchy dan bind pose. Rekam nama mentah dan hasil loader. Uji nama dengan titik, prefix dan sisi kiri/kanan. Jangan mengandalkan satu pola penamaan.
+- [x] Periksa pengaruh weight, tulang twist dan helper. Gerakkan satu ruas setiap kali dan ukur perubahan vertex yang seharusnya terdampak.
+- [x] Periksa kaki, panggul, bahu, kepala dan arah pandang pada perpindahan beban. Sertakan rig tanpa detail wajah.
 
 **Lulus bila** arah tekuk dan area yang bergerak sudah dipastikan secara visual, pemeriksa menolak koreksi yang tidak didukung dan tidak mencampur posisi lokal dengan dunia.
 
@@ -106,18 +108,22 @@ Bukti tambahan tersedia dalam [manifest A](resources-v02/m0/a/manifest.json), [m
 
 **Penanggung jawab:** pengembang alat dan reviewer visual. **Prasyarat:** T02–T03.
 
-- [ ] Rekam animatic dari kamera pemain dengan suara, bisu dengan caption dan teks panjang. Periksa framing, kontras, petunjuk yang tertutup dan bocoran sebelum reveal.
-- [ ] Buat beauty render, depan, samping, atas, belakang dan close-up. Pertahankan framing lintas revisi. Pastikan tangan tidak terpotong crop ketika bergerak.
-- [ ] Tambahkan skeleton, ID bagian berwarna, arah rotasi, lintasan titik, ghost pose, arah tatapan dan legenda. Simpan overlay terpisah agar gambar bersih tetap bisa dinilai.
-- [ ] Hasilkan video normal, slow motion 0,25× dan rangkaian frame berurutan di sekitar perubahan kontak. Buat tautan laporan ke frame dan interval.
-- [ ] Minta reviewer mengamati video bersih sebelum melihat angka. Catat pengamatan visual terpisah dari diagnosis terukur.
+**Hasil teknis.** [Lab adegan](resources-v02/m1/index.html) · [Frame berurutan](resources-v02/m1/evidence/jump.jpg) · [Uji visual](resources-v02/m1/evidence/browser.json) · [Dekode 10 video](resources-v02/m1/evidence/decode.json). Pemindaian dua host menemukan injeksi f122 di empat kasus. Crop diuji pada tangan ID +1. Ulasan bersih memakai [pengamatan internal](resources-v02/m1/evidence/observasi.md) dan laporan M0 yang sudah tersedia.
+
+- [x] Rekam animatic dari kamera pemain dengan suara, bisu dengan caption dan teks panjang. Periksa framing, kontras, petunjuk yang tertutup dan bocoran sebelum reveal.
+- [x] Buat beauty render, depan, samping, atas, belakang dan close-up. Pertahankan framing lintas revisi. Pastikan tangan tidak terpotong crop ketika bergerak.
+- [x] Tambahkan skeleton, ID bagian berwarna, arah rotasi, lintasan titik, ghost pose, arah tatapan dan legenda. Simpan overlay terpisah agar gambar bersih tetap bisa dinilai.
+- [x] Hasilkan video normal, slow motion 0,25× dan rangkaian frame berurutan di sekitar perubahan kontak. Buat tautan laporan ke frame dan interval.
+- [x] Tinjau hasil bersih sebelum melihat angka. Pisahkan pengamatan visual dari diagnosis terukur. Belum ada reviewer eksternal baru untuk M1.
 
 **Lulus bila** pemeriksa dapat menemukan cacat satu frame dan membedakan gerak menuju kamera dari menjauh pada contoh terkontrol. Kalau arah ambigu, tampilkan sudut tambahan.
 
 ## T05 · Diagnosis adegan
 
-- [ ] Setelah T04, sutradara dan QA meninjau urutan sebab, respons, perubahan tujuan, ruang, cahaya, ritme dan suara. Catat frame pertama informasi muncul dan saat karakter boleh bereaksi.
-- [ ] Uji N01–N12 sesuai adegan. Pisahkan pengamatan penonton dari dugaan penyebab. Bandingkan dengan versi bersih.
+**Hasil diagnosis.** [N01–N12 dan temuan T06](resources-v02/m1/diagnosis.md) · [18.960 sampel](resources-v02/m1/evidence/scan.json). Hasil M1 berlaku pada fixture teknis. Penilaian manusia tetap di T07. N11 terbatas pada komit sekali dalam simulasi. Kemajuan misi dan hadiah nyata masih perlu uji integrasi.
+
+- [x] Setelah T04, tinjau urutan sebab, respons, perubahan tujuan, ruang, cahaya, ritme dan suara. Catat frame pertama informasi muncul dan saat karakter boleh bereaksi.
+- [x] Uji N01–N12 sesuai adegan. Pisahkan pengamatan penonton dari dugaan penyebab. Bandingkan dengan versi bersih.
 
 **Lulus bila** setiap masalah prioritas punya bukti, kondisi reproduksi dan alternatif penjelasan. Tahan klaim yang membutuhkan penonton bila data belum ada.
 

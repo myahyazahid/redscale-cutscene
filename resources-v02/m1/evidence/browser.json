@@ -1,0 +1,555 @@
+{
+  "browser": "159.0.4402.78",
+  "errors": [],
+  "tests": [
+    {
+      "id": "bridge",
+      "v": "clean",
+      "host": "A",
+      "fr": 122,
+      "hits": [],
+      "playing": false,
+      "sources": 0
+    },
+    {
+      "id": "bridge",
+      "v": "pop",
+      "host": "A",
+      "fr": 122,
+      "hits": [
+        {
+          "frame": 122,
+          "delta": 0.46
+        }
+      ],
+      "playing": false,
+      "sources": 0
+    },
+    {
+      "id": "bridge",
+      "v": "slide",
+      "host": "A",
+      "fr": 122,
+      "hits": [],
+      "playing": false,
+      "sources": 0
+    },
+    {
+      "id": "bridge",
+      "v": "freeze",
+      "host": "A",
+      "fr": 122,
+      "hits": [],
+      "playing": false,
+      "sources": 0
+    },
+    {
+      "id": "bridge",
+      "v": "intact",
+      "host": "A",
+      "fr": 122,
+      "hits": [],
+      "playing": false,
+      "sources": 0
+    },
+    {
+      "id": "bridge",
+      "v": "cut",
+      "host": "A",
+      "fr": 122,
+      "hits": [],
+      "playing": false,
+      "sources": 0
+    },
+    {
+      "id": "bridge",
+      "v": "occlude",
+      "host": "A",
+      "fr": 122,
+      "hits": [],
+      "playing": false,
+      "sources": 0
+    },
+    {
+      "id": "bridge",
+      "v": "late",
+      "host": "A",
+      "fr": 122,
+      "hits": [],
+      "playing": false,
+      "sources": 0
+    },
+    {
+      "id": "bridge",
+      "v": "dark",
+      "host": "A",
+      "fr": 122,
+      "hits": [],
+      "playing": false,
+      "sources": 0
+    },
+    {
+      "id": "bridge",
+      "v": "wide",
+      "host": "A",
+      "fr": 122,
+      "hits": [],
+      "playing": false,
+      "sources": 0
+    },
+    {
+      "id": "bridge",
+      "v": "lamp",
+      "host": "A",
+      "fr": 122,
+      "hits": [],
+      "playing": false,
+      "sources": 0
+    },
+    {
+      "id": "bridge",
+      "v": "reverse",
+      "host": "A",
+      "fr": 122,
+      "hits": [],
+      "playing": false,
+      "sources": 0
+    },
+    {
+      "id": "door",
+      "v": "clean",
+      "host": "A",
+      "fr": 122,
+      "hits": [],
+      "playing": false,
+      "sources": 0
+    },
+    {
+      "id": "door",
+      "v": "pop",
+      "host": "A",
+      "fr": 122,
+      "hits": [
+        {
+          "frame": 122,
+          "delta": 0.46
+        }
+      ],
+      "playing": false,
+      "sources": 0
+    },
+    {
+      "id": "door",
+      "v": "early",
+      "host": "A",
+      "fr": 122,
+      "hits": [],
+      "playing": false,
+      "sources": 0
+    },
+    {
+      "id": "door",
+      "v": "freeze",
+      "host": "A",
+      "fr": 122,
+      "hits": [],
+      "playing": false,
+      "sources": 0
+    },
+    {
+      "id": "door",
+      "v": "spoiler",
+      "host": "A",
+      "fr": 122,
+      "hits": [],
+      "playing": false,
+      "sources": 0
+    },
+    {
+      "id": "door",
+      "v": "cut",
+      "host": "A",
+      "fr": 122,
+      "hits": [],
+      "playing": false,
+      "sources": 0
+    },
+    {
+      "id": "door",
+      "v": "late",
+      "host": "A",
+      "fr": 122,
+      "hits": [],
+      "playing": false,
+      "sources": 0
+    },
+    {
+      "id": "door",
+      "v": "dark",
+      "host": "A",
+      "fr": 122,
+      "hits": [],
+      "playing": false,
+      "sources": 0
+    },
+    {
+      "id": "door",
+      "v": "wide",
+      "host": "A",
+      "fr": 122,
+      "hits": [],
+      "playing": false,
+      "sources": 0
+    },
+    {
+      "id": "door",
+      "v": "long",
+      "host": "A",
+      "fr": 122,
+      "hits": [],
+      "playing": false,
+      "sources": 0
+    },
+    {
+      "id": "door",
+      "v": "masked",
+      "host": "A",
+      "fr": 122,
+      "hits": [],
+      "playing": false,
+      "sources": 0
+    },
+    {
+      "id": "chair",
+      "v": "clean",
+      "host": "A",
+      "fr": 122,
+      "hits": [],
+      "playing": false,
+      "sources": 0
+    },
+    {
+      "id": "chair",
+      "v": "swap",
+      "host": "A",
+      "fr": 122,
+      "hits": [],
+      "playing": false,
+      "sources": 0
+    },
+    {
+      "id": "bridge",
+      "v": "clean",
+      "host": "B",
+      "fr": 122,
+      "hits": [],
+      "playing": false,
+      "sources": 0
+    },
+    {
+      "id": "bridge",
+      "v": "pop",
+      "host": "B",
+      "fr": 122,
+      "hits": [
+        {
+          "frame": 122,
+          "delta": 0.46
+        }
+      ],
+      "playing": false,
+      "sources": 0
+    },
+    {
+      "id": "bridge",
+      "v": "slide",
+      "host": "B",
+      "fr": 122,
+      "hits": [],
+      "playing": false,
+      "sources": 0
+    },
+    {
+      "id": "bridge",
+      "v": "freeze",
+      "host": "B",
+      "fr": 122,
+      "hits": [],
+      "playing": false,
+      "sources": 0
+    },
+    {
+      "id": "bridge",
+      "v": "intact",
+      "host": "B",
+      "fr": 122,
+      "hits": [],
+      "playing": false,
+      "sources": 0
+    },
+    {
+      "id": "bridge",
+      "v": "cut",
+      "host": "B",
+      "fr": 122,
+      "hits": [],
+      "playing": false,
+      "sources": 0
+    },
+    {
+      "id": "bridge",
+      "v": "occlude",
+      "host": "B",
+      "fr": 122,
+      "hits": [],
+      "playing": false,
+      "sources": 0
+    },
+    {
+      "id": "bridge",
+      "v": "late",
+      "host": "B",
+      "fr": 122,
+      "hits": [],
+      "playing": false,
+      "sources": 0
+    },
+    {
+      "id": "bridge",
+      "v": "dark",
+      "host": "B",
+      "fr": 122,
+      "hits": [],
+      "playing": false,
+      "sources": 0
+    },
+    {
+      "id": "bridge",
+      "v": "wide",
+      "host": "B",
+      "fr": 122,
+      "hits": [],
+      "playing": false,
+      "sources": 0
+    },
+    {
+      "id": "bridge",
+      "v": "lamp",
+      "host": "B",
+      "fr": 122,
+      "hits": [],
+      "playing": false,
+      "sources": 0
+    },
+    {
+      "id": "bridge",
+      "v": "reverse",
+      "host": "B",
+      "fr": 122,
+      "hits": [],
+      "playing": false,
+      "sources": 0
+    },
+    {
+      "id": "door",
+      "v": "clean",
+      "host": "B",
+      "fr": 122,
+      "hits": [],
+      "playing": false,
+      "sources": 0
+    },
+    {
+      "id": "door",
+      "v": "pop",
+      "host": "B",
+      "fr": 122,
+      "hits": [
+        {
+          "frame": 122,
+          "delta": 0.46
+        }
+      ],
+      "playing": false,
+      "sources": 0
+    },
+    {
+      "id": "door",
+      "v": "early",
+      "host": "B",
+      "fr": 122,
+      "hits": [],
+      "playing": false,
+      "sources": 0
+    },
+    {
+      "id": "door",
+      "v": "freeze",
+      "host": "B",
+      "fr": 122,
+      "hits": [],
+      "playing": false,
+      "sources": 0
+    },
+    {
+      "id": "door",
+      "v": "spoiler",
+      "host": "B",
+      "fr": 122,
+      "hits": [],
+      "playing": false,
+      "sources": 0
+    },
+    {
+      "id": "door",
+      "v": "cut",
+      "host": "B",
+      "fr": 122,
+      "hits": [],
+      "playing": false,
+      "sources": 0
+    },
+    {
+      "id": "door",
+      "v": "late",
+      "host": "B",
+      "fr": 122,
+      "hits": [],
+      "playing": false,
+      "sources": 0
+    },
+    {
+      "id": "door",
+      "v": "dark",
+      "host": "B",
+      "fr": 122,
+      "hits": [],
+      "playing": false,
+      "sources": 0
+    },
+    {
+      "id": "door",
+      "v": "wide",
+      "host": "B",
+      "fr": 122,
+      "hits": [],
+      "playing": false,
+      "sources": 0
+    },
+    {
+      "id": "door",
+      "v": "long",
+      "host": "B",
+      "fr": 122,
+      "hits": [],
+      "playing": false,
+      "sources": 0
+    },
+    {
+      "id": "door",
+      "v": "masked",
+      "host": "B",
+      "fr": 122,
+      "hits": [],
+      "playing": false,
+      "sources": 0
+    },
+    {
+      "id": "chair",
+      "v": "clean",
+      "host": "B",
+      "fr": 122,
+      "hits": [],
+      "playing": false,
+      "sources": 0
+    },
+    {
+      "id": "chair",
+      "v": "swap",
+      "host": "B",
+      "fr": 122,
+      "hits": [],
+      "playing": false,
+      "sources": 0
+    }
+  ],
+  "replays": [
+    {
+      "h": "a",
+      "id": "bridge",
+      "result": {
+        "before": [
+          "finish"
+        ],
+        "inspect": [
+          "finish"
+        ],
+        "after": [
+          "finish"
+        ],
+        "committed": true,
+        "sources": 0
+      }
+    },
+    {
+      "h": "a",
+      "id": "door",
+      "result": {
+        "before": [
+          "finish"
+        ],
+        "inspect": [
+          "finish"
+        ],
+        "after": [
+          "finish"
+        ],
+        "committed": true,
+        "sources": 0
+      }
+    },
+    {
+      "h": "b",
+      "id": "bridge",
+      "result": {
+        "before": [
+          "finish"
+        ],
+        "inspect": [
+          "finish"
+        ],
+        "after": [
+          "finish"
+        ],
+        "committed": true,
+        "sources": 0
+      }
+    },
+    {
+      "h": "b",
+      "id": "door",
+      "result": {
+        "before": [
+          "finish"
+        ],
+        "inspect": [
+          "finish"
+        ],
+        "after": [
+          "finish"
+        ],
+        "committed": true,
+        "sources": 0
+      }
+    }
+  ],
+  "pixels": {
+    "early59": 0,
+    "early60": 933,
+    "shadowPixels": 19679,
+    "covered": 13,
+    "meanClean": 109.77525655864197,
+    "meanDark": 12.673232381687242,
+    "longCaptionPixels": 50182
+  }
+}

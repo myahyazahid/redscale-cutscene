@@ -1,0 +1,8447 @@
+{
+  "rocket": {
+    "file": "../../resources-v01/models/rocketbox-female-adult-02.glb",
+    "sha256": "52c777f370ffa82fff0ab5ddebdfd23fd14a57076386a9d273af8304431621d6",
+    "vertexCount": 5666,
+    "badWeights": 0,
+    "face": 67,
+    "record": [
+      {
+        "raw": "Bip01 Pelvis",
+        "loaded": "Bip01_Pelvis",
+        "parent": "Bip01",
+        "role": "pelvis",
+        "local": [
+          -1.38293414115432e-12,
+          0.10468245448003592,
+          0.0561279331141228
+        ],
+        "bindWorld": [
+          -1.38293414115432e-12,
+          0.10468245448003592,
+          0.0561279331141228
+        ],
+        "direct": 205,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 5666,
+            "outside": 0,
+            "peak": 0.127421,
+            "distal": [
+              -0.0003318,
+              0.2478567,
+              0.0542456
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 5666,
+            "outside": 0,
+            "peak": 0.1959933,
+            "distal": [
+              -0.024862,
+              0.2456816,
+              0.0542166
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 5666,
+            "outside": 0,
+            "peak": 0.1927322,
+            "distal": [
+              1e-7,
+              0.2460135,
+              0.0791076
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 Spine",
+        "loaded": "Bip01_Spine",
+        "parent": "Bip01_Pelvis",
+        "role": null,
+        "local": [
+          0.12026360658521149,
+          -0.0016051632912213523,
+          -1.7506724272656606e-7
+        ],
+        "bindWorld": [
+          -2.953108139075264e-9,
+          0.24785674583261252,
+          0.054216560362814054
+        ],
+        "direct": 108,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 5666,
+            "outside": 0,
+            "peak": 0.1273968,
+            "distal": [
+              0.1033946,
+              0.1042855,
+              0.0378823
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 5666,
+            "outside": 0,
+            "peak": 0.2207065,
+            "distal": [
+              0.1284679,
+              0.125122,
+              0.0556823
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 5666,
+            "outside": 0,
+            "peak": 0.2176581,
+            "distal": [
+              0.105203,
+              0.1065265,
+              0.031237
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 L Thigh",
+        "loaded": "Bip01_L_Thigh",
+        "parent": "Bip01_Spine",
+        "role": "l.hip",
+        "local": [
+          -0.12026933607931159,
+          -0.0010164628507319667,
+          0.08836846233890706
+        ],
+        "bindWorld": [
+          0.10520298142830849,
+          0.10468326088109406,
+          0.056127853696427366
+        ],
+        "direct": 246,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 625,
+            "outside": 0,
+            "peak": 0.0409592,
+            "distal": [
+              0.1237294,
+              -0.400769,
+              0.0180038
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 625,
+            "outside": 0,
+            "peak": 0.1927485,
+            "distal": [
+              0.2079958,
+              -0.3881663,
+              -0.0056101
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 625,
+            "outside": 0,
+            "peak": 0.1935444,
+            "distal": [
+              0.1479264,
+              -0.3985612,
+              0.103015
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 L Calf",
+        "loaded": "Bip01_L_Calf",
+        "parent": "Bip01_L_Thigh",
+        "role": "l.knee",
+        "local": [
+          0.4260602448587869,
+          -7.152319732306456e-8,
+          -1.2824604767036618e-8
+        ],
+        "bindWorld": [
+          0.12372934016342005,
+          -0.4007689660474564,
+          0.018003751015366214
+        ],
+        "direct": 211,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 459,
+            "outside": 0,
+            "peak": 0.0410646,
+            "distal": [
+              0.1409976,
+              -0.875811,
+              -0.018328
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 459,
+            "outside": 0,
+            "peak": 0.1043411,
+            "distal": [
+              0.2202018,
+              -0.8639662,
+              -0.040515
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 459,
+            "outside": 0,
+            "peak": 0.1078656,
+            "distal": [
+              0.1637459,
+              -0.8738264,
+              0.0615748
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 L Foot",
+        "loaded": "Bip01_L_Foot",
+        "parent": "Bip01_L_Calf",
+        "role": "l.foot",
+        "local": [
+          0.400454073704286,
+          -6.300984016494038e-8,
+          -7.021702742859848e-8
+        ],
+        "bindWorld": [
+          0.14099758117512085,
+          -0.875810969342601,
+          -0.018327966742118604
+        ],
+        "direct": 301,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 313,
+            "outside": 0,
+            "peak": 0.0395275,
+            "distal": [
+              0.1535203,
+              -0.9916819,
+              0.1424267
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 313,
+            "outside": 0,
+            "peak": 0.0235617,
+            "distal": [
+              0.2008587,
+              -0.9898618,
+              0.1327813
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 313,
+            "outside": 0,
+            "peak": 0.0438493,
+            "distal": [
+              0.1852917,
+              -0.9618909,
+              0.1550307
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 L Toe0",
+        "loaded": "Bip01_L_Toe0",
+        "parent": "Bip01_L_Foot",
+        "role": "l.toe",
+        "local": [
+          0.09969450746362274,
+          0.1337084668866037,
+          -1.45067606885374e-7
+        ],
+        "bindWorld": [
+          0.18089873237240867,
+          -0.991653652060456,
+          0.13791962254784979
+        ],
+        "direct": 108,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 108,
+            "outside": 0,
+            "peak": 0.0069902,
+            "distal": null
+          },
+          {
+            "axis": "Y",
+            "moved": 108,
+            "outside": 0,
+            "peak": 0.0127056,
+            "distal": null
+          },
+          {
+            "axis": "Z",
+            "moved": 108,
+            "outside": 0,
+            "peak": 0.0115399,
+            "distal": null
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 R Thigh",
+        "loaded": "Bip01_R_Thigh",
+        "parent": "Bip01_Spine",
+        "role": "r.hip",
+        "local": [
+          -0.1202694789295634,
+          -0.0010159160619493263,
+          -0.08836838517339013
+        ],
+        "bindWorld": [
+          -0.10520293111265254,
+          0.10468312777891067,
+          0.05612824913435221
+        ],
+        "direct": 252,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 631,
+            "outside": 0,
+            "peak": 0.0410414,
+            "distal": [
+              -0.1237296,
+              -0.4007691,
+              0.0180041
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 631,
+            "outside": 0,
+            "peak": 0.1927485,
+            "distal": [
+              -0.0389001,
+              -0.3980139,
+              0.0427761
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 631,
+            "outside": 0,
+            "peak": 0.1935409,
+            "distal": [
+              -0.1479263,
+              -0.3985613,
+              0.1030154
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 R Calf",
+        "loaded": "Bip01_R_Calf",
+        "parent": "Bip01_R_Thigh",
+        "role": "r.knee",
+        "local": [
+          0.4260602559460578,
+          -8.98100803031765e-8,
+          1.2723544258463892e-7
+        ],
+        "bindWorld": [
+          -0.12372959309860197,
+          -0.400769096241092,
+          0.018004129791951616
+        ],
+        "direct": 207,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 455,
+            "outside": 0,
+            "peak": 0.0411485,
+            "distal": [
+              -0.1409979,
+              -0.875811,
+              -0.0183274
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 455,
+            "outside": 0,
+            "peak": 0.104341,
+            "distal": [
+              -0.0612689,
+              -0.8732218,
+              0.0049633
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 455,
+            "outside": 0,
+            "peak": 0.1079071,
+            "distal": [
+              -0.163746,
+              -0.8738264,
+              0.0615754
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 R Foot",
+        "loaded": "Bip01_R_Foot",
+        "parent": "Bip01_R_Calf",
+        "role": "r.foot",
+        "local": [
+          0.400453946954073,
+          -3.487248056988079e-8,
+          -5.162471859720963e-8
+        ],
+        "bindWorld": [
+          -0.14099794664262555,
+          -0.8758109546815371,
+          -0.018327415771874155
+        ],
+        "direct": 301,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 313,
+            "outside": 0,
+            "peak": 0.0396083,
+            "distal": [
+              -0.207079,
+              -0.9917114,
+              0.1287283
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 313,
+            "outside": 0,
+            "peak": 0.0235617,
+            "distal": [
+              -0.1609249,
+              -0.98984,
+              0.1429961
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 313,
+            "outside": 0,
+            "peak": 0.0440474,
+            "distal": [
+              -0.1852918,
+              -0.961891,
+              0.1550313
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 R Toe0",
+        "loaded": "Bip01_R_Toe0",
+        "parent": "Bip01_R_Foot",
+        "role": "r.toe",
+        "local": [
+          0.09969467416309363,
+          0.13370841529149066,
+          3.1823001028774556e-7
+        ],
+        "bindWorld": [
+          -0.1808988999164697,
+          -0.9916537171389659,
+          0.13792029086232324
+        ],
+        "direct": 108,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 108,
+            "outside": 0,
+            "peak": 0.0069725,
+            "distal": null
+          },
+          {
+            "axis": "Y",
+            "moved": 108,
+            "outside": 0,
+            "peak": 0.012701,
+            "distal": null
+          },
+          {
+            "axis": "Z",
+            "moved": 108,
+            "outside": 0,
+            "peak": 0.0118037,
+            "distal": null
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 Spine1",
+        "loaded": "Bip01_Spine1",
+        "parent": "Bip01_Spine",
+        "role": null,
+        "local": [
+          0.12408150388938344,
+          -0.00009698315428043752,
+          -2.1180200202255612e-8
+        ],
+        "bindWorld": [
+          -8.105998026861988e-9,
+          0.39553864798908467,
+          0.050881224436453085
+        ],
+        "direct": 214,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 4494,
+            "outside": 0,
+            "peak": 0.1269048,
+            "distal": [
+              -0.0000204,
+              0.5398305,
+              0.0351397
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 4494,
+            "outside": 0,
+            "peak": 0.1375428,
+            "distal": [
+              -0.0252047,
+              0.537638,
+              0.0353754
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 4494,
+            "outside": 0,
+            "peak": 0.1172057,
+            "distal": [
+              -1e-7,
+              0.540372,
+              0.0604331
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 Spine2",
+        "loaded": "Bip01_Spine2",
+        "parent": "Bip01_Spine1",
+        "role": null,
+        "local": [
+          0.12192139944865227,
+          -0.00009847205192360653,
+          -1.1393828737796588e-8
+        ],
+        "bindWorld": [
+          -3.243609467350739e-8,
+          0.5398303037227203,
+          0.03513797656800679
+        ],
+        "direct": 1232,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 4457,
+            "outside": 0,
+            "peak": 0.1265791,
+            "distal": [
+              -0.0056004,
+              0.7363684,
+              -0.0287833
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 4457,
+            "outside": 0,
+            "peak": 0.1498986,
+            "distal": [
+              -0.0354618,
+              0.7332275,
+              -0.0287723
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 4457,
+            "outside": 0,
+            "peak": 0.0919169,
+            "distal": [
+              -1e-7,
+              0.7444894,
+              0.0058264
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 Neck",
+        "loaded": "Bip01_Neck",
+        "parent": "Bip01_Spine2",
+        "role": null,
+        "local": [
+          0.17153786408210103,
+          -0.027090508269397934,
+          1.612122319301131e-8
+        ],
+        "bindWorld": [
+          -2.4814031353873663e-8,
+          0.736290310617562,
+          -0.029266971345865055
+        ],
+        "direct": 203,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 3897,
+            "outside": 0,
+            "peak": 0.1388214,
+            "distal": [
+              2e-7,
+              0.8179,
+              -0.0107068
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 3897,
+            "outside": 0,
+            "peak": 0.1626418,
+            "distal": [
+              -0.0145333,
+              0.8166601,
+              -0.0109887
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 3897,
+            "outside": 0,
+            "peak": 0.1181462,
+            "distal": [
+              -1e-7,
+              0.8134372,
+              0.0031826
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 Head",
+        "loaded": "Bip01_Head",
+        "parent": "Bip01_Neck",
+        "role": "head",
+        "local": [
+          0.07030096522016072,
+          0.000001102173081746205,
+          -3.456121736161894e-8
+        ],
+        "bindWorld": [
+          -3.1851098831118254e-8,
+          0.8178999553652921,
+          -0.010706756778915343
+        ],
+        "direct": 1937,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 2261,
+            "outside": 0,
+            "peak": 0.036034,
+            "distal": [
+              0.0537133,
+              0.8684088,
+              0.110647
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 2261,
+            "outside": 0,
+            "peak": 0.0434487,
+            "distal": [
+              0.0209766,
+              0.8719081,
+              0.1189316
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 2261,
+            "outside": 0,
+            "peak": 0.0434522,
+            "distal": [
+              0.0334741,
+              0.8440742,
+              0.1247827
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 LCaninus",
+        "loaded": "Bip01_LCaninus",
+        "parent": "Bip01_Head",
+        "role": null,
+        "local": [
+          0.05799381621055821,
+          0.10036166838309837,
+          0.028117760878484076
+        ],
+        "bindWorld": [
+          0.03347415931004846,
+          0.8672040565391694,
+          0.11817918220471858
+        ],
+        "direct": 26,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 26,
+            "outside": 0,
+            "peak": 0.0007379,
+            "distal": null
+          },
+          {
+            "axis": "Y",
+            "moved": 26,
+            "outside": 0,
+            "peak": 0.0006024,
+            "distal": null
+          },
+          {
+            "axis": "Z",
+            "moved": 26,
+            "outside": 0,
+            "peak": 0.0007385,
+            "distal": null
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 LCheek",
+        "loaded": "Bip01_LCheek",
+        "parent": "Bip01_Head",
+        "role": null,
+        "local": [
+          0.07866692768609818,
+          0.08960224538816963,
+          0.03950591440234106
+        ],
+        "bindWorld": [
+          0.04703182944542515,
+          0.8935296638528758,
+          0.10941803799014502
+        ],
+        "direct": 20,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 20,
+            "outside": 0,
+            "peak": 0.001883,
+            "distal": null
+          },
+          {
+            "axis": "Y",
+            "moved": 20,
+            "outside": 0,
+            "peak": 0.0019735,
+            "distal": null
+          },
+          {
+            "axis": "Z",
+            "moved": 20,
+            "outside": 0,
+            "peak": 0.0008879,
+            "distal": null
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 LEye",
+        "loaded": "Bip01_LEye",
+        "parent": "Bip01_Head",
+        "role": null,
+        "local": [
+          0.1020783319453279,
+          0.07027061302443563,
+          0.030000269603864198
+        ],
+        "bindWorld": [
+          0.03571536484396868,
+          0.9246861643812035,
+          0.09109459749144062
+        ],
+        "direct": 122,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 122,
+            "outside": 0,
+            "peak": 0.0033179,
+            "distal": null
+          },
+          {
+            "axis": "Y",
+            "moved": 122,
+            "outside": 0,
+            "peak": 0.003224,
+            "distal": null
+          },
+          {
+            "axis": "Z",
+            "moved": 122,
+            "outside": 0,
+            "peak": 0.0033484,
+            "distal": null
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 LEyeBlinkBottom",
+        "loaded": "Bip01_LEyeBlinkBottom",
+        "parent": "Bip01_Head",
+        "role": null,
+        "local": [
+          0.09629400952785994,
+          0.08121858867178527,
+          0.03257051929115531
+        ],
+        "bindWorld": [
+          0.03877523743544868,
+          0.9158277735333193,
+          0.10287697681626036
+        ],
+        "direct": 39,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 39,
+            "outside": 0,
+            "peak": 0.0007197,
+            "distal": null
+          },
+          {
+            "axis": "Y",
+            "moved": 39,
+            "outside": 0,
+            "peak": 0.0006742,
+            "distal": null
+          },
+          {
+            "axis": "Z",
+            "moved": 39,
+            "outside": 0,
+            "peak": 0.0003802,
+            "distal": null
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 LEyeBlinkTop",
+        "loaded": "Bip01_LEyeBlinkTop",
+        "parent": "Bip01_Head",
+        "role": null,
+        "local": [
+          0.11015320841258747,
+          0.07833243777000541,
+          0.031852068238679934
+        ],
+        "bindWorld": [
+          0.037919931339584274,
+          0.9326627970873378,
+          0.1020900956450324
+        ],
+        "direct": 25,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 25,
+            "outside": 0,
+            "peak": 0.001256,
+            "distal": null
+          },
+          {
+            "axis": "Y",
+            "moved": 25,
+            "outside": 0,
+            "peak": 0.0013779,
+            "distal": null
+          },
+          {
+            "axis": "Z",
+            "moved": 25,
+            "outside": 0,
+            "peak": 0.0012582,
+            "distal": null
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 LInnerEyebrow",
+        "loaded": "Bip01_LInnerEyebrow",
+        "parent": "Bip01_Head",
+        "role": null,
+        "local": [
+          0.1207118651044885,
+          0.08785040890528946,
+          0.025220872691647588
+        ],
+        "bindWorld": [
+          0.03002545922210905,
+          0.9432854710526175,
+          0.11526439955494823
+        ],
+        "direct": 22,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 22,
+            "outside": 0,
+            "peak": 0.0018957,
+            "distal": null
+          },
+          {
+            "axis": "Y",
+            "moved": 22,
+            "outside": 0,
+            "peak": 0.001483,
+            "distal": null
+          },
+          {
+            "axis": "Z",
+            "moved": 22,
+            "outside": 0,
+            "peak": 0.0019415,
+            "distal": null
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 LMasseter",
+        "loaded": "Bip01_LMasseter",
+        "parent": "Bip01_Head",
+        "role": null,
+        "local": [
+          0.04251410518631982,
+          0.07166388579562014,
+          0.05461162411041601
+        ],
+        "bindWorld": [
+          0.06501524097710067,
+          0.8544027739444359,
+          0.08153255894306373
+        ],
+        "direct": 23,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 23,
+            "outside": 0,
+            "peak": 0.0019212,
+            "distal": null
+          },
+          {
+            "axis": "Y",
+            "moved": 23,
+            "outside": 0,
+            "peak": 0.0014758,
+            "distal": null
+          },
+          {
+            "axis": "Z",
+            "moved": 23,
+            "outside": 0,
+            "peak": 0.0019158,
+            "distal": null
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 LMouthCorner",
+        "loaded": "Bip01_LMouthCorner",
+        "parent": "Bip01_Head",
+        "role": null,
+        "local": [
+          0.03789488997662238,
+          0.0994453449808704,
+          0.02645099563013189
+        ],
+        "bindWorld": [
+          0.031489857868240365,
+          0.8437488387834057,
+          0.11332275546806066
+        ],
+        "direct": 36,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 36,
+            "outside": 0,
+            "peak": 0.0013559,
+            "distal": null
+          },
+          {
+            "axis": "Y",
+            "moved": 36,
+            "outside": 0,
+            "peak": 0.0015517,
+            "distal": null
+          },
+          {
+            "axis": "Z",
+            "moved": 36,
+            "outside": 0,
+            "peak": 0.0014533,
+            "distal": null
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 LOuterEyebrow",
+        "loaded": "Bip01_LOuterEyebrow",
+        "parent": "Bip01_Head",
+        "role": null,
+        "local": [
+          0.11640611604411333,
+          0.07697145862486893,
+          0.047042330247669864
+        ],
+        "bindWorld": [
+          0.05600400386669222,
+          0.9402693665939683,
+          0.10166594621259398
+        ],
+        "direct": 22,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 22,
+            "outside": 0,
+            "peak": 0.0032517,
+            "distal": null
+          },
+          {
+            "axis": "Y",
+            "moved": 22,
+            "outside": 0,
+            "peak": 0.002278,
+            "distal": null
+          },
+          {
+            "axis": "Z",
+            "moved": 22,
+            "outside": 0,
+            "peak": 0.0027951,
+            "distal": null
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 LUpperlip",
+        "loaded": "Bip01_LUpperlip",
+        "parent": "Bip01_Head",
+        "role": null,
+        "local": [
+          0.04663935855897072,
+          0.10844761350201693,
+          0.013612240968557792
+        ],
+        "bindWorld": [
+          0.016205261857487933,
+          0.8523357971972476,
+          0.12554968666273014
+        ],
+        "direct": 13,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 13,
+            "outside": 0,
+            "peak": 0.0009516,
+            "distal": null
+          },
+          {
+            "axis": "Y",
+            "moved": 13,
+            "outside": 0,
+            "peak": 0.0010302,
+            "distal": null
+          },
+          {
+            "axis": "Z",
+            "moved": 13,
+            "outside": 0,
+            "peak": 0.0010334,
+            "distal": null
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 MJaw",
+        "loaded": "Bip01_MJaw",
+        "parent": "Bip01_Head",
+        "role": null,
+        "local": [
+          0.030539034492041983,
+          0.011509799374069249,
+          2.7397273883466165e-8
+        ],
+        "bindWorld": [
+          2.229157660594398e-9,
+          0.8516362532493404,
+          0.008566011106746773
+        ],
+        "direct": 313,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 341,
+            "outside": 0,
+            "peak": 0.0061149,
+            "distal": [
+              0.0113486,
+              0.8416762,
+              0.1350361
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 341,
+            "outside": 0,
+            "peak": 0.0196577,
+            "distal": [
+              -0.0049866,
+              0.8393047,
+              0.1352378
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 341,
+            "outside": 0,
+            "peak": 0.0201113,
+            "distal": [
+              0.0165242,
+              0.8178543,
+              0.1302558
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 LMouthBottom",
+        "loaded": "Bip01_LMouthBottom",
+        "parent": "Bip01_MJaw",
+        "role": null,
+        "local": [
+          0.10335371773416688,
+          -0.02435786489489189,
+          0.013072688017661895
+        ],
+        "bindWorld": [
+          0.0166090924104579,
+          0.8395219168156693,
+          0.1342642804315867
+        ],
+        "direct": 16,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 16,
+            "outside": 0,
+            "peak": 0.0014413,
+            "distal": null
+          },
+          {
+            "axis": "Y",
+            "moved": 16,
+            "outside": 0,
+            "peak": 0.0021981,
+            "distal": null
+          },
+          {
+            "axis": "Z",
+            "moved": 16,
+            "outside": 0,
+            "peak": 0.0020654,
+            "distal": null
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 MBottomLip",
+        "loaded": "Bip01_MBottomLip",
+        "parent": "Bip01_MJaw",
+        "role": null,
+        "local": [
+          0.10554087678112976,
+          -0.023333049220595203,
+          -0.000890072715108879
+        ],
+        "bindWorld": [
+          7.992618267796263e-8,
+          0.8375687318346083,
+          0.13647991144143815
+        ],
+        "direct": 22,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 22,
+            "outside": 0,
+            "peak": 0.001811,
+            "distal": null
+          },
+          {
+            "axis": "Y",
+            "moved": 22,
+            "outside": 0,
+            "peak": 0.0024547,
+            "distal": null
+          },
+          {
+            "axis": "Z",
+            "moved": 22,
+            "outside": 0,
+            "peak": 0.0026051,
+            "distal": null
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 MTongue",
+        "loaded": "Bip01_MTongue",
+        "parent": "Bip01_MJaw",
+        "role": null,
+        "local": [
+          0.07251179056780721,
+          -0.01566662672678354,
+          0.0006097454352932414
+        ],
+        "bindWorld": [
+          0.0014517739424799486,
+          0.8415570419203513,
+          0.09629739220112431
+        ],
+        "direct": 37,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 37,
+            "outside": 0,
+            "peak": 0.0029208,
+            "distal": null
+          },
+          {
+            "axis": "Y",
+            "moved": 37,
+            "outside": 0,
+            "peak": 0.0041053,
+            "distal": null
+          },
+          {
+            "axis": "Z",
+            "moved": 37,
+            "outside": 0,
+            "peak": 0.0034912,
+            "distal": null
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 RMouthBottom",
+        "loaded": "Bip01_RMouthBottom",
+        "parent": "Bip01_MJaw",
+        "role": null,
+        "local": [
+          0.10315009868959991,
+          -0.024216477705610417,
+          -0.014824931727783161
+        ],
+        "bindWorld": [
+          -0.016604443205712003,
+          0.8395180482211964,
+          0.13426433811495594
+        ],
+        "direct": 16,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 16,
+            "outside": 0,
+            "peak": 0.0014174,
+            "distal": null
+          },
+          {
+            "axis": "Y",
+            "moved": 16,
+            "outside": 0,
+            "peak": 0.0021988,
+            "distal": null
+          },
+          {
+            "axis": "Z",
+            "moved": 16,
+            "outside": 0,
+            "peak": 0.0020814,
+            "distal": null
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 MMiddleEyebrow",
+        "loaded": "Bip01_MMiddleEyebrow",
+        "parent": "Bip01_Head",
+        "role": null,
+        "local": [
+          0.11793799336803756,
+          0.09293524384347625,
+          9.634491696481803e-8
+        ],
+        "bindWorld": [
+          1.6482324659140935e-8,
+          0.939068527252021,
+          0.12072032217136792
+        ],
+        "direct": 33,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 33,
+            "outside": 0,
+            "peak": 0.0013773,
+            "distal": null
+          },
+          {
+            "axis": "Y",
+            "moved": 33,
+            "outside": 0,
+            "peak": 0.0011693,
+            "distal": null
+          },
+          {
+            "axis": "Z",
+            "moved": 33,
+            "outside": 0,
+            "peak": 0.0015867,
+            "distal": null
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 MNose",
+        "loaded": "Bip01_MNose",
+        "parent": "Bip01_Head",
+        "role": null,
+        "local": [
+          0.08082796649710489,
+          0.11317249928135323,
+          1.3239412252421425e-7
+        ],
+        "bindWorld": [
+          6.786567628547824e-9,
+          0.8916381804992881,
+          0.13753259244458288
+        ],
+        "direct": 122,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 122,
+            "outside": 0,
+            "peak": 0.0024749,
+            "distal": null
+          },
+          {
+            "axis": "Y",
+            "moved": 122,
+            "outside": 0,
+            "peak": 0.0028438,
+            "distal": null
+          },
+          {
+            "axis": "Z",
+            "moved": 122,
+            "outside": 0,
+            "peak": 0.002408,
+            "distal": null
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 MUpperLip",
+        "loaded": "Bip01_MUpperLip",
+        "parent": "Bip01_Head",
+        "role": null,
+        "local": [
+          0.0471669344867528,
+          0.10981397873247958,
+          1.4203612162082404e-7
+        ],
+        "bindWorld": [
+          2.7968906824563447e-9,
+          0.8526990866534598,
+          0.12725511421392152
+        ],
+        "direct": 36,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 36,
+            "outside": 0,
+            "peak": 0.0013686,
+            "distal": null
+          },
+          {
+            "axis": "Y",
+            "moved": 36,
+            "outside": 0,
+            "peak": 0.0015387,
+            "distal": null
+          },
+          {
+            "axis": "Z",
+            "moved": 36,
+            "outside": 0,
+            "peak": 0.0011203,
+            "distal": null
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 RCaninus",
+        "loaded": "Bip01_RCaninus",
+        "parent": "Bip01_Head",
+        "role": null,
+        "local": [
+          0.05799445974899187,
+          0.10036170777732532,
+          -0.028117228761703025
+        ],
+        "bindWorld": [
+          -0.03347381717823483,
+          0.8672048525904252,
+          0.11817927243843916
+        ],
+        "direct": 26,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 26,
+            "outside": 0,
+            "peak": 0.0007308,
+            "distal": null
+          },
+          {
+            "axis": "Y",
+            "moved": 26,
+            "outside": 0,
+            "peak": 0.0006067,
+            "distal": null
+          },
+          {
+            "axis": "Z",
+            "moved": 26,
+            "outside": 0,
+            "peak": 0.0007306,
+            "distal": null
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 RCheek",
+        "loaded": "Bip01_RCheek",
+        "parent": "Bip01_Head",
+        "role": null,
+        "local": [
+          0.07866676509863324,
+          0.08960240545033524,
+          -0.039505434254971994
+        ],
+        "bindWorld": [
+          -0.047031492093491264,
+          0.8935295085760979,
+          0.10941808727945648
+        ],
+        "direct": 20,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 20,
+            "outside": 0,
+            "peak": 0.0018848,
+            "distal": null
+          },
+          {
+            "axis": "Y",
+            "moved": 20,
+            "outside": 0,
+            "peak": 0.0019709,
+            "distal": null
+          },
+          {
+            "axis": "Z",
+            "moved": 20,
+            "outside": 0,
+            "peak": 0.0006857,
+            "distal": null
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 REye",
+        "loaded": "Bip01_REye",
+        "parent": "Bip01_Head",
+        "role": null,
+        "local": [
+          0.10207849771469313,
+          0.07027076566792147,
+          -0.029999930946289756
+        ],
+        "bindWorld": [
+          -0.03571511005169034,
+          0.9246863806341339,
+          0.09109472585989922
+        ],
+        "direct": 122,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 122,
+            "outside": 0,
+            "peak": 0.0033161,
+            "distal": null
+          },
+          {
+            "axis": "Y",
+            "moved": 122,
+            "outside": 0,
+            "peak": 0.0032143,
+            "distal": null
+          },
+          {
+            "axis": "Z",
+            "moved": 122,
+            "outside": 0,
+            "peak": 0.0033483,
+            "distal": null
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 REyeBlinkBottom",
+        "loaded": "Bip01_REyeBlinkBottom",
+        "parent": "Bip01_Head",
+        "role": null,
+        "local": [
+          0.09629373716664147,
+          0.08121877241973369,
+          -0.03257015954598997
+        ],
+        "bindWorld": [
+          -0.03877499709237664,
+          0.9158274731791415,
+          0.10287705232144358
+        ],
+        "direct": 39,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 39,
+            "outside": 0,
+            "peak": 0.0007094,
+            "distal": null
+          },
+          {
+            "axis": "Y",
+            "moved": 39,
+            "outside": 0,
+            "peak": 0.0006685,
+            "distal": null
+          },
+          {
+            "axis": "Z",
+            "moved": 39,
+            "outside": 0,
+            "peak": 0.000418,
+            "distal": null
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 REyeBlinkTop",
+        "loaded": "Bip01_REyeBlinkTop",
+        "parent": "Bip01_Head",
+        "role": null,
+        "local": [
+          0.11015322780302672,
+          0.07833259009846336,
+          -0.03185156557736203
+        ],
+        "bindWorld": [
+          -0.03791949543466853,
+          0.9326628444134126,
+          0.10209019104296584
+        ],
+        "direct": 25,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 25,
+            "outside": 0,
+            "peak": 0.0012901,
+            "distal": null
+          },
+          {
+            "axis": "Y",
+            "moved": 25,
+            "outside": 0,
+            "peak": 0.0013743,
+            "distal": null
+          },
+          {
+            "axis": "Z",
+            "moved": 25,
+            "outside": 0,
+            "peak": 0.0012226,
+            "distal": null
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 RInnerEyebrow",
+        "loaded": "Bip01_RInnerEyebrow",
+        "parent": "Bip01_Head",
+        "role": null,
+        "local": [
+          0.12071161557052579,
+          0.08785061679510803,
+          -0.0252203777247515
+        ],
+        "bindWorld": [
+          -0.030025047918842026,
+          0.9432851807241035,
+          0.11526452788131487
+        ],
+        "direct": 22,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 22,
+            "outside": 0,
+            "peak": 0.0018947,
+            "distal": null
+          },
+          {
+            "axis": "Y",
+            "moved": 22,
+            "outside": 0,
+            "peak": 0.0014864,
+            "distal": null
+          },
+          {
+            "axis": "Z",
+            "moved": 22,
+            "outside": 0,
+            "peak": 0.0019417,
+            "distal": null
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 RMasseter",
+        "loaded": "Bip01_RMasseter",
+        "parent": "Bip01_Head",
+        "role": null,
+        "local": [
+          0.04251301914275052,
+          0.07166258430823434,
+          -0.05461083632496727
+        ],
+        "bindWorld": [
+          -0.06501452803275623,
+          0.8544018331233331,
+          0.0815306750425021
+        ],
+        "direct": 23,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 23,
+            "outside": 0,
+            "peak": 0.0019546,
+            "distal": null
+          },
+          {
+            "axis": "Y",
+            "moved": 23,
+            "outside": 0,
+            "peak": 0.0014732,
+            "distal": null
+          },
+          {
+            "axis": "Z",
+            "moved": 23,
+            "outside": 0,
+            "peak": 0.0019467,
+            "distal": null
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 RMouthCorner",
+        "loaded": "Bip01_RMouthCorner",
+        "parent": "Bip01_Head",
+        "role": null,
+        "local": [
+          0.03789454594398478,
+          0.09944560066908066,
+          -0.026450475356162687
+        ],
+        "bindWorld": [
+          -0.03148955154389901,
+          0.8437484304318863,
+          0.11332291884335798
+        ],
+        "direct": 36,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 36,
+            "outside": 0,
+            "peak": 0.001336,
+            "distal": null
+          },
+          {
+            "axis": "Y",
+            "moved": 36,
+            "outside": 0,
+            "peak": 0.001551,
+            "distal": null
+          },
+          {
+            "axis": "Z",
+            "moved": 36,
+            "outside": 0,
+            "peak": 0.0014501,
+            "distal": null
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 ROuterEyebrow",
+        "loaded": "Bip01_ROuterEyebrow",
+        "parent": "Bip01_Head",
+        "role": null,
+        "local": [
+          0.11640731051726072,
+          0.07697168711066293,
+          -0.04704183664262046
+        ],
+        "bindWorld": [
+          -0.05600356709939493,
+          0.9402708063405367,
+          0.10166631044762138
+        ],
+        "direct": 22,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 22,
+            "outside": 0,
+            "peak": 0.0026893,
+            "distal": null
+          },
+          {
+            "axis": "Y",
+            "moved": 22,
+            "outside": 0,
+            "peak": 0.0023326,
+            "distal": null
+          },
+          {
+            "axis": "Z",
+            "moved": 22,
+            "outside": 0,
+            "peak": 0.0023745,
+            "distal": null
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 RUpperlip",
+        "loaded": "Bip01_RUpperlip",
+        "parent": "Bip01_Head",
+        "role": null,
+        "local": [
+          0.04664022375950283,
+          0.1084474754154851,
+          -0.013611556327189436
+        ],
+        "bindWorld": [
+          -0.01620477596606243,
+          0.8523368629819306,
+          0.12554964970252222
+        ],
+        "direct": 13,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 13,
+            "outside": 0,
+            "peak": 0.0009566,
+            "distal": null
+          },
+          {
+            "axis": "Y",
+            "moved": 13,
+            "outside": 0,
+            "peak": 0.0010319,
+            "distal": null
+          },
+          {
+            "axis": "Z",
+            "moved": 13,
+            "outside": 0,
+            "peak": 0.0010307,
+            "distal": null
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 L Clavicle",
+        "loaded": "Bip01_L_Clavicle",
+        "parent": "Bip01_Neck",
+        "role": "l.shoulder",
+        "local": [
+          -0.04631048448954467,
+          0.026462267038395715,
+          0.07650541890773008
+        ],
+        "bindWorld": [
+          0.09107991511896077,
+          0.6755441808096443,
+          -0.010773381514851736
+        ],
+        "direct": 109,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 786,
+            "outside": 0,
+            "peak": 0.0827919,
+            "distal": [
+              0.2049172,
+              0.6484549,
+              -0.0159219
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 786,
+            "outside": 0,
+            "peak": 0.1517653,
+            "distal": [
+              0.1987032,
+              0.6293471,
+              -0.0122986
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 786,
+            "outside": 0,
+            "peak": 0.1311554,
+            "distal": [
+              0.2015099,
+              0.6456181,
+              -0.0358517
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 L UpperArm",
+        "loaded": "Bip01_L_UpperArm",
+        "parent": "Bip01_L_Clavicle",
+        "role": "l.upperArm",
+        "local": [
+          0.09838616714149334,
+          -3.3320852550755564e-7,
+          1.3394734443838985e-7
+        ],
+        "bindWorld": [
+          0.204917226231194,
+          0.6484549708992867,
+          -0.01592192029594447
+        ],
+        "direct": 86,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 727,
+            "outside": 0,
+            "peak": 0.0407298,
+            "distal": [
+              0.4272347,
+              0.4458335,
+              -0.0186219
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 727,
+            "outside": 0,
+            "peak": 0.1328762,
+            "distal": [
+              0.3886993,
+              0.4103145,
+              -0.0169343
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 727,
+            "outside": 0,
+            "peak": 0.1360496,
+            "distal": [
+              0.4224016,
+              0.4480104,
+              -0.0707882
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 L Forearm",
+        "loaded": "Bip01_L_Forearm",
+        "parent": "Bip01_L_UpperArm",
+        "role": "l.elbow",
+        "local": [
+          0.2526758328506665,
+          2.604131048192064e-8,
+          -1.0342426426390716e-7
+        ],
+        "bindWorld": [
+          0.4272346839214348,
+          0.445833509075776,
+          -0.018621879816199925
+        ],
+        "direct": 177,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 664,
+            "outside": 0,
+            "peak": 0.0185822,
+            "distal": [
+              0.6243054,
+              0.2710677,
+              0.0925706
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 664,
+            "outside": 0,
+            "peak": 0.08694,
+            "distal": [
+              0.5878954,
+              0.2370378,
+              0.0924464
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 664,
+            "outside": 0,
+            "peak": 0.0860229,
+            "distal": [
+              0.634622,
+              0.2596483,
+              0.0451692
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 L Hand",
+        "loaded": "Bip01_L_Hand",
+        "parent": "Bip01_L_Forearm",
+        "role": "l.hand",
+        "local": [
+          0.24015742703021423,
+          -3.479937825947785e-7,
+          -9.005507606296703e-8
+        ],
+        "bindWorld": [
+          0.6243054152310288,
+          0.2710677504400485,
+          0.09257066897498628
+        ],
+        "direct": 282,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 631,
+            "outside": 0,
+            "peak": 0.014662,
+            "distal": [
+              0.6213333,
+              0.2442395,
+              0.1376584
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 631,
+            "outside": 0,
+            "peak": 0.0381479,
+            "distal": [
+              0.6201091,
+              0.2551577,
+              0.1424781
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 631,
+            "outside": 0,
+            "peak": 0.0383087,
+            "distal": [
+              0.6198321,
+              0.2458384,
+              0.1384505
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 L Finger0",
+        "loaded": "Bip01_L_Finger0",
+        "parent": "Bip01_L_Hand",
+        "role": "l.thumb",
+        "local": [
+          0.03126209088056445,
+          0.005255483501728775,
+          -0.030716094113226906
+        ],
+        "bindWorld": [
+          0.6256863705593753,
+          0.24842486420491114,
+          0.13997196092431602
+        ],
+        "direct": 68,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 122,
+            "outside": 0,
+            "peak": 0.0042834,
+            "distal": [
+              0.6238923,
+              0.224309,
+              0.1606724
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 122,
+            "outside": 0,
+            "peak": 0.0184063,
+            "distal": [
+              0.6192807,
+              0.2229237,
+              0.1579153
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 122,
+            "outside": 0,
+            "peak": 0.0186063,
+            "distal": [
+              0.6269092,
+              0.221521,
+              0.1569423
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 L Finger01",
+        "loaded": "Bip01_L_Finger01",
+        "parent": "Bip01_L_Finger0",
+        "role": null,
+        "local": [
+          0.026738634519215085,
+          -4.140599698804204e-7,
+          1.3648704610957907e-8
+        ],
+        "bindWorld": [
+          0.6238923839807394,
+          0.224308991570654,
+          0.16067247260869588
+        ],
+        "direct": 47,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 83,
+            "outside": 0,
+            "peak": 0.0022571,
+            "distal": [
+              0.6274347,
+              0.1848291,
+              0.1822564
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 83,
+            "outside": 0,
+            "peak": 0.0131402,
+            "distal": [
+              0.6208034,
+              0.1829452,
+              0.1784651
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 83,
+            "outside": 0,
+            "peak": 0.0131436,
+            "distal": [
+              0.631598,
+              0.1825552,
+              0.1759801
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 L Finger02",
+        "loaded": "Bip01_L_Finger02",
+        "parent": "Bip01_L_Finger01",
+        "role": null,
+        "local": [
+          0.03791167617518376,
+          4.262317827574691e-7,
+          4.06091301696776e-8
+        ],
+        "bindWorld": [
+          0.6274346111149929,
+          0.18482902576628185,
+          0.18225633995369483
+        ],
+        "direct": 54,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 54,
+            "outside": 0,
+            "peak": 0.0019295,
+            "distal": null
+          },
+          {
+            "axis": "Y",
+            "moved": 54,
+            "outside": 0,
+            "peak": 0.0052477,
+            "distal": null
+          },
+          {
+            "axis": "Z",
+            "moved": 54,
+            "outside": 0,
+            "peak": 0.0052907,
+            "distal": null
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 L Finger1",
+        "loaded": "Bip01_L_Finger1",
+        "parent": "Bip01_L_Hand",
+        "role": null,
+        "local": [
+          0.09361891267695341,
+          -0.0010404373485497498,
+          -0.017136803369635904
+        ],
+        "bindWorld": [
+          0.6750686634212356,
+          0.19266379125651362,
+          0.15672359626738044
+        ],
+        "direct": 63,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 113,
+            "outside": 0,
+            "peak": 0.0026449,
+            "distal": [
+              0.6972852,
+              0.1566205,
+              0.1718907
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 113,
+            "outside": 0,
+            "peak": 0.0170344,
+            "distal": [
+              0.6941162,
+              0.1584386,
+              0.178827
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 113,
+            "outside": 0,
+            "peak": 0.0171316,
+            "distal": [
+              0.6907759,
+              0.1526731,
+              0.1700186
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 L Finger11",
+        "loaded": "Bip01_L_Finger11",
+        "parent": "Bip01_L_Finger1",
+        "role": null,
+        "local": [
+          0.03777792983872985,
+          1.777555496129679e-7,
+          -2.719139762935585e-7
+        ],
+        "bindWorld": [
+          0.6972852590072196,
+          0.15662057845332225,
+          0.17189072733865407
+        ],
+        "direct": 36,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 64,
+            "outside": 0,
+            "peak": 0.0015337,
+            "distal": [
+              0.7057698,
+              0.1325387,
+              0.1795121
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 64,
+            "outside": 0,
+            "peak": 0.0093783,
+            "distal": [
+              0.7039634,
+              0.1336572,
+              0.1836422
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 64,
+            "outside": 0,
+            "peak": 0.0093753,
+            "distal": [
+              0.7015883,
+              0.1310727,
+              0.1781197
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 L Finger12",
+        "loaded": "Bip01_L_Finger12",
+        "parent": "Bip01_L_Finger11",
+        "role": null,
+        "local": [
+          0.02238211511926759,
+          -3.5694652189555143e-7,
+          -1.9346432071631892e-7
+        ],
+        "bindWorld": [
+          0.7057698820884897,
+          0.13253870004021293,
+          0.17951200682852128
+        ],
+        "direct": 50,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 50,
+            "outside": 0,
+            "peak": 0.0013192,
+            "distal": null
+          },
+          {
+            "axis": "Y",
+            "moved": 50,
+            "outside": 0,
+            "peak": 0.0046803,
+            "distal": null
+          },
+          {
+            "axis": "Z",
+            "moved": 50,
+            "outside": 0,
+            "peak": 0.0047313,
+            "distal": null
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 L Finger2",
+        "loaded": "Bip01_L_Finger2",
+        "parent": "Bip01_L_Hand",
+        "role": null,
+        "local": [
+          0.0936963598268023,
+          -0.004604299045305904,
+          0.003778874546333043
+        ],
+        "bindWorld": [
+          0.6870916906712154,
+          0.18882605749362508,
+          0.13484327292041415
+        ],
+        "direct": 79,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 129,
+            "outside": 0,
+            "peak": 0.002825,
+            "distal": [
+              0.7078843,
+              0.144182,
+              0.1477294
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 129,
+            "outside": 0,
+            "peak": 0.0193329,
+            "distal": [
+              0.7069461,
+              0.1470368,
+              0.1560787
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 129,
+            "outside": 0,
+            "peak": 0.019448,
+            "distal": [
+              0.6995236,
+              0.1412125,
+              0.1478769
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 L Finger21",
+        "loaded": "Bip01_L_Finger21",
+        "parent": "Bip01_L_Finger2",
+        "role": null,
+        "local": [
+          0.04276050057464634,
+          -3.241569446199577e-8,
+          2.342412977474062e-8
+        ],
+        "bindWorld": [
+          0.7078842832713432,
+          0.14418196931011373,
+          0.14772938693318227
+        ],
+        "direct": 40,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 68,
+            "outside": 0,
+            "peak": 0.0018228,
+            "distal": [
+              0.7176296,
+              0.1130049,
+              0.1563806
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 68,
+            "outside": 0,
+            "peak": 0.0106478,
+            "distal": [
+              0.7170684,
+              0.1149234,
+              0.1619212
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 68,
+            "outside": 0,
+            "peak": 0.0106722,
+            "distal": [
+              0.7118783,
+              0.111737,
+              0.1562847
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 L Finger22",
+        "loaded": "Bip01_L_Finger22",
+        "parent": "Bip01_L_Finger21",
+        "role": null,
+        "local": [
+          0.02838364071180656,
+          -1.1206649219719367e-7,
+          3.176784850456027e-8
+        ],
+        "bindWorld": [
+          0.7176295588146416,
+          0.113004928524709,
+          0.1563805828244372
+        ],
+        "direct": 49,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 49,
+            "outside": 0,
+            "peak": 0.0012772,
+            "distal": null
+          },
+          {
+            "axis": "Y",
+            "moved": 49,
+            "outside": 0,
+            "peak": 0.0047879,
+            "distal": null
+          },
+          {
+            "axis": "Z",
+            "moved": 49,
+            "outside": 0,
+            "peak": 0.0048164,
+            "distal": null
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 L Finger3",
+        "loaded": "Bip01_L_Finger3",
+        "parent": "Bip01_L_Hand",
+        "role": null,
+        "local": [
+          0.08819135354804836,
+          0.00014288551406727024,
+          0.025354484695402697
+        ],
+        "bindWorld": [
+          0.6882095223612068,
+          0.183856397738275,
+          0.1082217227974241
+        ],
+        "direct": 76,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 126,
+            "outside": 0,
+            "peak": 0.002641,
+            "distal": [
+              0.7059525,
+              0.1429698,
+              0.1205994
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 126,
+            "outside": 0,
+            "peak": 0.0168511,
+            "distal": [
+              0.7053571,
+              0.1457866,
+              0.128131
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 126,
+            "outside": 0,
+            "peak": 0.0169264,
+            "distal": [
+              0.698272,
+              0.1405427,
+              0.1209655
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 L Finger31",
+        "loaded": "Bip01_L_Finger31",
+        "parent": "Bip01_L_Finger3",
+        "role": null,
+        "local": [
+          0.03885513715240224,
+          -2.688309936882405e-7,
+          6.129624682826851e-8
+        ],
+        "bindWorld": [
+          0.7059524818767253,
+          0.14296982163163852,
+          0.1205993244866036
+        ],
+        "direct": 38,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 66,
+            "outside": 0,
+            "peak": 0.0015137,
+            "distal": [
+              0.711236,
+              0.1186511,
+              0.1277384
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 66,
+            "outside": 0,
+            "peak": 0.0089435,
+            "distal": [
+              0.7109733,
+              0.1202494,
+              0.1319507
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 66,
+            "outside": 0,
+            "peak": 0.0089353,
+            "distal": [
+              0.7067583,
+              0.1180886,
+              0.1277095
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 L Finger32",
+        "loaded": "Bip01_L_Finger32",
+        "parent": "Bip01_L_Finger31",
+        "role": null,
+        "local": [
+          0.02174689725482784,
+          3.270066133431726e-7,
+          4.193885698999811e-7
+        ],
+        "bindWorld": [
+          0.7112358880375437,
+          0.11865113341259666,
+          0.12773845654095883
+        ],
+        "direct": 51,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 51,
+            "outside": 0,
+            "peak": 0.0014046,
+            "distal": null
+          },
+          {
+            "axis": "Y",
+            "moved": 51,
+            "outside": 0,
+            "peak": 0.0043796,
+            "distal": null
+          },
+          {
+            "axis": "Z",
+            "moved": 51,
+            "outside": 0,
+            "peak": 0.0044225,
+            "distal": null
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 L Finger4",
+        "loaded": "Bip01_L_Finger4",
+        "parent": "Bip01_L_Hand",
+        "role": null,
+        "local": [
+          0.07935990066697524,
+          0.00885473649588675,
+          0.04166857115032729
+        ],
+        "bindWorld": [
+          0.6814195369304772,
+          0.18063045109929182,
+          0.08500939235952495
+        ],
+        "direct": 50,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 88,
+            "outside": 0,
+            "peak": 0.0014233,
+            "distal": [
+              0.6874904,
+              0.1464695,
+              0.0930445
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 88,
+            "outside": 0,
+            "peak": 0.0131186,
+            "distal": [
+              0.6891024,
+              0.148635,
+              0.0986348
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 88,
+            "outside": 0,
+            "peak": 0.0131152,
+            "distal": [
+              0.6815474,
+              0.1463993,
+              0.094838
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 L Finger41",
+        "loaded": "Bip01_L_Finger41",
+        "parent": "Bip01_L_Finger4",
+        "role": null,
+        "local": [
+          0.029915437439139058,
+          2.2723912440625327e-7,
+          2.8324149159431045e-7
+        ],
+        "bindWorld": [
+          0.6874903028466747,
+          0.14646949771559203,
+          0.09304458426931386
+        ],
+        "direct": 35,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 57,
+            "outside": 0,
+            "peak": 0.0012406,
+            "distal": [
+              0.688958,
+              0.1281066,
+              0.0978993
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 57,
+            "outside": 0,
+            "peak": 0.0068886,
+            "distal": [
+              0.6898474,
+              0.1292663,
+              0.1008811
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 57,
+            "outside": 0,
+            "peak": 0.0069074,
+            "distal": [
+              0.6857659,
+              0.1283825,
+              0.0987722
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 L Finger42",
+        "loaded": "Bip01_L_Finger42",
+        "parent": "Bip01_L_Finger41",
+        "role": null,
+        "local": [
+          0.01600196287262417,
+          1.9590502386979125e-7,
+          3.260820928829844e-7
+        ],
+        "bindWorld": [
+          0.6889579786079838,
+          0.12810662088023592,
+          0.09789932194177263
+        ],
+        "direct": 44,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 44,
+            "outside": 0,
+            "peak": 0.0010488,
+            "distal": null
+          },
+          {
+            "axis": "Y",
+            "moved": 44,
+            "outside": 0,
+            "peak": 0.0035707,
+            "distal": null
+          },
+          {
+            "axis": "Z",
+            "moved": 44,
+            "outside": 0,
+            "peak": 0.0036105,
+            "distal": null
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 R Clavicle",
+        "loaded": "Bip01_R_Clavicle",
+        "parent": "Bip01_Neck",
+        "role": "r.shoulder",
+        "local": [
+          -0.04631067172253289,
+          0.02646268687437897,
+          -0.07650544318351314
+        ],
+        "bindWorld": [
+          -0.09108011840059918,
+          0.6755439761840663,
+          -0.0107731521110448
+        ],
+        "direct": 109,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 786,
+            "outside": 0,
+            "peak": 0.0827918,
+            "distal": [
+              -0.2049171,
+              0.6484553,
+              -0.0159214
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 786,
+            "outside": 0,
+            "peak": 0.1517653,
+            "distal": [
+              -0.2076722,
+              0.6683861,
+              -0.0193882
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 786,
+            "outside": 0,
+            "peak": 0.1311554,
+            "distal": [
+              -0.2015099,
+              0.6456184,
+              -0.035851
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 R UpperArm",
+        "loaded": "Bip01_R_UpperArm",
+        "parent": "Bip01_R_Clavicle",
+        "role": "r.upperArm",
+        "local": [
+          0.09838581087737222,
+          -3.955081693540752e-7,
+          -3.7631132332460737e-7
+        ],
+        "bindWorld": [
+          -0.20491711930879372,
+          0.6484552055925596,
+          -0.015921289292829446
+        ],
+        "direct": 86,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 727,
+            "outside": 0,
+            "peak": 0.0407294,
+            "distal": [
+              -0.4272349,
+              0.4458336,
+              -0.0186204
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 727,
+            "outside": 0,
+            "peak": 0.1328763,
+            "distal": [
+              -0.4590153,
+              0.4875092,
+              -0.0202259
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 727,
+            "outside": 0,
+            "peak": 0.1360496,
+            "distal": [
+              -0.4224021,
+              0.4480105,
+              -0.0707867
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 R Forearm",
+        "loaded": "Bip01_R_Forearm",
+        "parent": "Bip01_R_UpperArm",
+        "role": "r.elbow",
+        "local": [
+          0.2526761301441248,
+          -7.492414088293171e-8,
+          1.2698815554657017e-8
+        ],
+        "bindWorld": [
+          -0.4272349301780802,
+          0.44583358557600256,
+          -0.018620374189972994
+        ],
+        "direct": 177,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 664,
+            "outside": 0,
+            "peak": 0.0185819,
+            "distal": [
+              -0.6243054,
+              0.2710675,
+              0.0925723
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 664,
+            "outside": 0,
+            "peak": 0.0869399,
+            "distal": [
+              -0.6547276,
+              0.3104076,
+              0.089318
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 664,
+            "outside": 0,
+            "peak": 0.0860228,
+            "distal": [
+              -0.6346222,
+              0.2596481,
+              0.0451707
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 R Hand",
+        "loaded": "Bip01_R_Hand",
+        "parent": "Bip01_R_Forearm",
+        "role": "r.hand",
+        "local": [
+          0.2401574964068022,
+          3.73090650513698e-7,
+          2.0702577152587054e-7
+        ],
+        "bindWorld": [
+          -0.6243054827057438,
+          0.27106751186100203,
+          0.09257220547795106
+        ],
+        "direct": 282,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 631,
+            "outside": 0,
+            "peak": 0.0146618,
+            "distal": [
+              -0.6305742,
+              0.2524425,
+              0.1413095
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 631,
+            "outside": 0,
+            "peak": 0.0381478,
+            "distal": [
+              -0.6310718,
+              0.2422653,
+              0.1360022
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 631,
+            "outside": 0,
+            "peak": 0.0383086,
+            "distal": [
+              -0.6198319,
+              0.2458383,
+              0.1384523
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 R Finger0",
+        "loaded": "Bip01_R_Finger0",
+        "parent": "Bip01_R_Hand",
+        "role": "r.thumb",
+        "local": [
+          0.03126201923341551,
+          0.005255556165425057,
+          0.030716391482500036
+        ],
+        "bindWorld": [
+          -0.6256860752454633,
+          0.24842474366401174,
+          0.13997378921762538
+        ],
+        "direct": 67,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 121,
+            "outside": 0,
+            "peak": 0.0042836,
+            "distal": [
+              -0.6238923,
+              0.2243086,
+              0.1606744
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 121,
+            "outside": 0,
+            "peak": 0.0184061,
+            "distal": [
+              -0.6285585,
+              0.2264267,
+              0.1628026
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 121,
+            "outside": 0,
+            "peak": 0.0186061,
+            "distal": [
+              -0.6269091,
+              0.2215207,
+              0.1569442
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 R Finger01",
+        "loaded": "Bip01_R_Finger01",
+        "parent": "Bip01_R_Finger0",
+        "role": null,
+        "local": [
+          0.026738820805121133,
+          -2.2663974014180965e-7,
+          -1.1920928966180355e-7
+        ],
+        "bindWorld": [
+          -0.6238922469250633,
+          0.22430864307991766,
+          0.160674392175225
+        ],
+        "direct": 47,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 83,
+            "outside": 0,
+            "peak": 0.0022573,
+            "distal": [
+              -0.6274342,
+              0.1848287,
+              0.1822581
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 83,
+            "outside": 0,
+            "peak": 0.01314,
+            "distal": [
+              -0.6339579,
+              0.1879121,
+              0.1853935
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 83,
+            "outside": 0,
+            "peak": 0.0131434,
+            "distal": [
+              -0.6315977,
+              0.1825549,
+              0.1759818
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 R Finger02",
+        "loaded": "Bip01_R_Finger02",
+        "parent": "Bip01_R_Finger01",
+        "role": null,
+        "local": [
+          0.0379115516449542,
+          5.268629160309901e-7,
+          1.0869090094622891e-7
+        ],
+        "bindWorld": [
+          -0.6274343381400775,
+          0.18482873368746067,
+          0.18225807518855244
+        ],
+        "direct": 54,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 54,
+            "outside": 0,
+            "peak": 0.0019295,
+            "distal": null
+          },
+          {
+            "axis": "Y",
+            "moved": 54,
+            "outside": 0,
+            "peak": 0.0052476,
+            "distal": null
+          },
+          {
+            "axis": "Z",
+            "moved": 54,
+            "outside": 0,
+            "peak": 0.0052905,
+            "distal": null
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 R Finger1",
+        "loaded": "Bip01_R_Finger1",
+        "parent": "Bip01_R_Hand",
+        "role": null,
+        "local": [
+          0.09361876192393609,
+          -0.0010405404394189244,
+          0.017137292582664318
+        ],
+        "bindWorld": [
+          -0.6750683923616199,
+          0.19266394790331262,
+          0.15672578236674645
+        ],
+        "direct": 63,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 113,
+            "outside": 0,
+            "peak": 0.0026451,
+            "distal": [
+              -0.6972851,
+              0.1566209,
+              0.171893
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 113,
+            "outside": 0,
+            "peak": 0.0170343,
+            "distal": [
+              -0.6997792,
+              0.155898,
+              0.164496
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 113,
+            "outside": 0,
+            "peak": 0.0171315,
+            "distal": [
+              -0.6907757,
+              0.1526733,
+              0.1700209
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 R Finger11",
+        "loaded": "Bip01_R_Finger11",
+        "parent": "Bip01_R_Finger1",
+        "role": null,
+        "local": [
+          0.03777793028433887,
+          -2.0642713094431997e-8,
+          2.578335635133877e-7
+        ],
+        "bindWorld": [
+          -0.6972850805375564,
+          0.15662083003249921,
+          0.17189303773636952
+        ],
+        "direct": 36,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 64,
+            "outside": 0,
+            "peak": 0.0015334,
+            "distal": [
+              -0.7057698,
+              0.1325384,
+              0.1795136
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 64,
+            "outside": 0,
+            "peak": 0.0093783,
+            "distal": [
+              -0.7073186,
+              0.1321517,
+              0.1751518
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 64,
+            "outside": 0,
+            "peak": 0.0093753,
+            "distal": [
+              -0.7015883,
+              0.1310725,
+              0.1781214
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 R Finger12",
+        "loaded": "Bip01_R_Finger12",
+        "parent": "Bip01_R_Finger11",
+        "role": null,
+        "local": [
+          0.02238239991309532,
+          -2.7733063046042616e-7,
+          -4.690742478954957e-7
+        ],
+        "bindWorld": [
+          -0.7057699162990458,
+          0.13253844945804527,
+          0.17951369490093505
+        ],
+        "direct": 50,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 50,
+            "outside": 0,
+            "peak": 0.0013195,
+            "distal": null
+          },
+          {
+            "axis": "Y",
+            "moved": 50,
+            "outside": 0,
+            "peak": 0.0046801,
+            "distal": null
+          },
+          {
+            "axis": "Z",
+            "moved": 50,
+            "outside": 0,
+            "peak": 0.0047312,
+            "distal": null
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 R Finger2",
+        "loaded": "Bip01_R_Finger2",
+        "parent": "Bip01_R_Hand",
+        "role": null,
+        "local": [
+          0.09369576091931461,
+          -0.004604404418229069,
+          -0.003778527610996757
+        ],
+        "bindWorld": [
+          -0.6870912766906272,
+          0.18882657306232475,
+          0.1348451207548217
+        ],
+        "direct": 79,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 129,
+            "outside": 0,
+            "peak": 0.0028248,
+            "distal": [
+              -0.707884,
+              0.1441819,
+              0.1477315
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 129,
+            "outside": 0,
+            "peak": 0.0193329,
+            "distal": [
+              -0.7081905,
+              0.1426836,
+              0.1389905
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 129,
+            "outside": 0,
+            "peak": 0.019448,
+            "distal": [
+              -0.6995232,
+              0.1412124,
+              0.1478789
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 R Finger21",
+        "loaded": "Bip01_R_Finger21",
+        "parent": "Bip01_R_Finger2",
+        "role": null,
+        "local": [
+          0.04276100396157795,
+          -2.265144083413162e-8,
+          -6.450290622461718e-8
+        ],
+        "bindWorld": [
+          -0.7078840437214354,
+          0.14418193784189792,
+          0.1477314551691007
+        ],
+        "direct": 40,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 68,
+            "outside": 0,
+            "peak": 0.0018226,
+            "distal": [
+              -0.7176294,
+              0.1130047,
+              0.1563826
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 68,
+            "outside": 0,
+            "peak": 0.0106477,
+            "distal": [
+              -0.7178945,
+              0.1120336,
+              0.1505791
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 68,
+            "outside": 0,
+            "peak": 0.0106721,
+            "distal": [
+              -0.7118782,
+              0.1117368,
+              0.1562867
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 R Finger22",
+        "loaded": "Bip01_R_Finger22",
+        "parent": "Bip01_R_Finger21",
+        "role": null,
+        "local": [
+          0.0283837838354023,
+          -1.5247729379108677e-7,
+          -1.50965637282785e-7
+        ],
+        "bindWorld": [
+          -0.7176294447164503,
+          0.11300474248309658,
+          0.15638262010073284
+        ],
+        "direct": 49,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 49,
+            "outside": 0,
+            "peak": 0.0012768,
+            "distal": null
+          },
+          {
+            "axis": "Y",
+            "moved": 49,
+            "outside": 0,
+            "peak": 0.0047878,
+            "distal": null
+          },
+          {
+            "axis": "Z",
+            "moved": 49,
+            "outside": 0,
+            "peak": 0.0048163,
+            "distal": null
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 R Finger3",
+        "loaded": "Bip01_R_Finger3",
+        "parent": "Bip01_R_Hand",
+        "role": null,
+        "local": [
+          0.0881914982816904,
+          0.0001433921567345342,
+          -0.025354151673776568
+        ],
+        "bindWorld": [
+          -0.6882090722642058,
+          0.18385578904716565,
+          0.10822382191046755
+        ],
+        "direct": 76,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 126,
+            "outside": 0,
+            "peak": 0.0026407,
+            "distal": [
+              -0.7059519,
+              0.1429696,
+              0.1206015
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 126,
+            "outside": 0,
+            "peak": 0.016851,
+            "distal": [
+              -0.7060082,
+              0.1413951,
+              0.1126938
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 126,
+            "outside": 0,
+            "peak": 0.0169262,
+            "distal": [
+              -0.6982715,
+              0.1405425,
+              0.1209677
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 R Finger31",
+        "loaded": "Bip01_R_Finger31",
+        "parent": "Bip01_R_Finger3",
+        "role": null,
+        "local": [
+          0.03885484810695375,
+          -3.1921743870455543e-7,
+          1.2467393645243519e-8
+        ],
+        "bindWorld": [
+          -0.7059518865919445,
+          0.1429695703019396,
+          0.12060152240353327
+        ],
+        "direct": 38,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 66,
+            "outside": 0,
+            "peak": 0.0015134,
+            "distal": [
+              -0.7112356,
+              0.118651,
+              0.1277406
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 66,
+            "outside": 0,
+            "peak": 0.0089433,
+            "distal": [
+              -0.7113378,
+              0.1177917,
+              0.1233114
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 66,
+            "outside": 0,
+            "peak": 0.0089352,
+            "distal": [
+              -0.7067581,
+              0.1180884,
+              0.1277116
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 R Finger32",
+        "loaded": "Bip01_R_Finger32",
+        "parent": "Bip01_R_Finger31",
+        "role": null,
+        "local": [
+          0.021746811423657586,
+          -2.941284538149347e-8,
+          -4.93964960254778e-7
+        ],
+        "bindWorld": [
+          -0.7112356853640602,
+          0.11865104151259069,
+          0.12774056551981727
+        ],
+        "direct": 51,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 51,
+            "outside": 0,
+            "peak": 0.0014042,
+            "distal": null
+          },
+          {
+            "axis": "Y",
+            "moved": 51,
+            "outside": 0,
+            "peak": 0.0043795,
+            "distal": null
+          },
+          {
+            "axis": "Z",
+            "moved": 51,
+            "outside": 0,
+            "peak": 0.0044224,
+            "distal": null
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 R Finger4",
+        "loaded": "Bip01_R_Finger4",
+        "parent": "Bip01_R_Hand",
+        "role": null,
+        "local": [
+          0.0793597881198965,
+          0.008855161330792227,
+          -0.041668576490813625
+        ],
+        "bindWorld": [
+          -0.6814192141083038,
+          0.18063001692299446,
+          0.08501099392452806
+        ],
+        "direct": 50,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 88,
+            "outside": 0,
+            "peak": 0.0014231,
+            "distal": [
+              -0.6874906,
+              0.1464693,
+              0.0930467
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 88,
+            "outside": 0,
+            "peak": 0.0131185,
+            "distal": [
+              -0.685694,
+              0.1453417,
+              0.0872124
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 88,
+            "outside": 0,
+            "peak": 0.0131151,
+            "distal": [
+              -0.6815477,
+              0.1463991,
+              0.0948402
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 R Finger41",
+        "loaded": "Bip01_R_Finger41",
+        "parent": "Bip01_R_Finger4",
+        "role": null,
+        "local": [
+          0.02991540186195743,
+          -9.834917114037722e-8,
+          3.6622599797198063e-7
+        ],
+        "bindWorld": [
+          -0.6874905684729206,
+          0.14646934647627094,
+          0.09304679268856868
+        ],
+        "direct": 35,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 57,
+            "outside": 0,
+            "peak": 0.001241,
+            "distal": [
+              -0.6889577,
+              0.1281064,
+              0.097901
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 57,
+            "outside": 0,
+            "peak": 0.0068885,
+            "distal": [
+              -0.6880239,
+              0.1275048,
+              0.0947716
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 57,
+            "outside": 0,
+            "peak": 0.0069073,
+            "distal": [
+              -0.6857658,
+              0.1283823,
+              0.0987737
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "Bip01 R Finger42",
+        "loaded": "Bip01_R_Finger42",
+        "parent": "Bip01_R_Finger41",
+        "role": null,
+        "local": [
+          0.01600183070219286,
+          3.714924826647703e-7,
+          -9.653116941343853e-7
+        ],
+        "bindWorld": [
+          -0.6889578138757377,
+          0.12810642299574618,
+          0.09790088243784069
+        ],
+        "direct": 44,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 44,
+            "outside": 0,
+            "peak": 0.0010486,
+            "distal": null
+          },
+          {
+            "axis": "Y",
+            "moved": 44,
+            "outside": 0,
+            "peak": 0.0035705,
+            "distal": null
+          },
+          {
+            "axis": "Z",
+            "moved": 44,
+            "outside": 0,
+            "peak": 0.0036104,
+            "distal": null
+          }
+        ]
+      }
+    ],
+    "twist": 0,
+    "helper": 0,
+    "eligibility": {
+      "l.elbow": "probe-only",
+      "r.elbow": "probe-only",
+      "l.knee": "probe-only",
+      "l.thumb": "probe-only",
+      "r.thumb": "probe-only",
+      "unknown": "reject"
+    }
+  },
+  "kin": {
+    "file": "../../foundation-v01/kinemiq/KinemIQ_Mannequin.glb",
+    "sha256": "3d1306e089f6374dc48fa6eb1354e94bd2ef4a8b1a90886ae23821cbfda93d3d",
+    "vertexCount": 8483,
+    "badWeights": 0,
+    "face": 0,
+    "record": [
+      {
+        "raw": "root",
+        "loaded": "root",
+        "parent": "Armature",
+        "role": null,
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "bindWorld": [
+          0,
+          0,
+          0
+        ],
+        "direct": 0,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 8483,
+            "outside": 0,
+            "peak": 0.3155176,
+            "distal": [
+              0,
+              0.9421479,
+              0.1224628
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 8483,
+            "outside": 0,
+            "peak": 0.3155172,
+            "distal": [
+              0.1648095,
+              0.934681,
+              -0.0429999
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 8483,
+            "outside": 0,
+            "peak": 0.1622337,
+            "distal": [
+              -0.0074669,
+              0.9491,
+              -0.0423467
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "pelvis",
+        "loaded": "pelvis",
+        "parent": "root",
+        "role": "pelvis",
+        "local": [
+          1.6543612251060553e-24,
+          0.04299995822045833,
+          0.9491000098622635
+        ],
+        "bindWorld": [
+          1.29856251782111e-8,
+          0.9491000098622635,
+          -0.0429999582204544
+        ],
+        "direct": 668,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 8483,
+            "outside": 0,
+            "peak": 0.1687909,
+            "distal": [
+              0,
+              1.0638643,
+              0.0138929
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 8483,
+            "outside": 0,
+            "peak": 0.1640421,
+            "distal": [
+              0,
+              1.0720001,
+              -0.0069001
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 8483,
+            "outside": 0,
+            "peak": 0.1825126,
+            "distal": [
+              -0.022243,
+              1.070133,
+              -0.0074485
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "spine_01",
+        "loaded": "spine_01",
+        "parent": "pelvis",
+        "role": null,
+        "local": [
+          -1.0339771481340696e-24,
+          0.12809231730381243,
+          -1.0645892961624881e-7
+        ],
+        "bindWorld": [
+          2.083763152355763e-9,
+          1.0720001276390754,
+          -0.006900073267316939
+        ],
+        "direct": 639,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 6625,
+            "outside": 0,
+            "peak": 0.1286572,
+            "distal": [
+              0,
+              1.174317,
+              0.0221078
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 6625,
+            "outside": 0,
+            "peak": 0.1626155,
+            "distal": [
+              0,
+              1.1777997,
+              0.0039
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 6625,
+            "outside": 0,
+            "peak": 0.1747065,
+            "distal": [
+              -0.0184674,
+              1.1761924,
+              0.0037359
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "spine_02",
+        "loaded": "spine_02",
+        "parent": "spine_01",
+        "role": null,
+        "local": [
+          1.1084408066097711e-16,
+          0.1063494403561096,
+          7.693860949731235e-8
+        ],
+        "bindWorld": [
+          -1.1777579652091913e-9,
+          1.1777997481286544,
+          0.0038999644876906037
+        ],
+        "direct": 700,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 6519,
+            "outside": 0,
+            "peak": 0.1102194,
+            "distal": [
+              0,
+              1.3083571,
+              0.029967
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 6519,
+            "outside": 0,
+            "peak": 0.1623354,
+            "distal": [
+              0,
+              1.3109001,
+              0.0069
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 6519,
+            "outside": 0,
+            "peak": 0.1689169,
+            "distal": [
+              -0.0231185,
+              1.308878,
+              0.0068544
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "spine_03",
+        "loaded": "spine_03",
+        "parent": "spine_02",
+        "role": null,
+        "local": [
+          -7.497647237778448e-15,
+          0.13313416149961088,
+          -1.009441791960386e-8
+        ],
+        "bindWorld": [
+          -2.0837379454642703e-9,
+          1.3109000940581106,
+          0.006899953919658315
+        ],
+        "direct": 847,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 6316,
+            "outside": 0,
+            "peak": 0.0870437,
+            "distal": [
+              0,
+              1.5257027,
+              -0.0042697
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 6316,
+            "outside": 0,
+            "peak": 0.1620573,
+            "distal": [
+              0,
+              1.5204997,
+              -0.0414001
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 6316,
+            "outside": 0,
+            "peak": 0.1641427,
+            "distal": [
+              -0.0373505,
+              1.5173154,
+              -0.0406663
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "neck_01",
+        "loaded": "neck_01",
+        "parent": "spine_03",
+        "role": null,
+        "local": [
+          4.752110125390066e-15,
+          0.21509280881756543,
+          -5.970697092294586e-8
+        ],
+        "bindWorld": [
+          1.2502461981677106e-8,
+          1.5204997364993416,
+          -0.041400054174936224
+        ],
+        "direct": 1496,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 2941,
+            "outside": 0,
+            "peak": 0.0511274,
+            "distal": [
+              0,
+              1.5944279,
+              -0.0039942
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 2941,
+            "outside": 0,
+            "peak": 0.0215398,
+            "distal": [
+              0,
+              1.5998002,
+              -0.0174
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 2941,
+            "outside": 0,
+            "peak": 0.0510025,
+            "distal": [
+              -0.0143872,
+              1.5985955,
+              -0.0177646
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "Head",
+        "loaded": "Head",
+        "parent": "neck_01",
+        "role": "head",
+        "local": [
+          2.6645356243006106e-15,
+          0.0828526920367183,
+          -6.070548502767892e-8
+        ],
+        "bindWorld": [
+          5.254650801278688e-9,
+          1.5998002105632179,
+          -0.01739999834051978
+        ],
+        "direct": 2835,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 2835,
+            "outside": 0,
+            "peak": 0.0367415,
+            "distal": [
+              0,
+              1.8068822,
+              0.0191141
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 2835,
+            "outside": 0,
+            "peak": 0.0210786,
+            "distal": [
+              -0.0010577,
+              1.8100741,
+              -0.0173075
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 2835,
+            "outside": 0,
+            "peak": 0.036735,
+            "distal": [
+              -0.0364988,
+              1.8068849,
+              -0.0174925
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "head_leaf",
+        "loaded": "head_leaf",
+        "parent": "Head",
+        "role": null,
+        "local": [
+          -2.1699988319459214e-15,
+          0.21018833558264438,
+          -0.006090950443262036
+        ],
+        "bindWorld": [
+          5.254652319342183e-9,
+          1.8100767617161255,
+          -0.017400004737743714
+        ],
+        "direct": 0,
+        "helper": true,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 0,
+            "outside": 0,
+            "peak": 0,
+            "distal": null
+          },
+          {
+            "axis": "Y",
+            "moved": 0,
+            "outside": 0,
+            "peak": 0,
+            "distal": null
+          },
+          {
+            "axis": "Z",
+            "moved": 0,
+            "outside": 0,
+            "peak": 0,
+            "distal": null
+          }
+        ]
+      },
+      {
+        "raw": "clavicle_l",
+        "loaded": "clavicle_l",
+        "parent": "spine_03",
+        "role": "l.shoulder",
+        "local": [
+          0.03139999686722735,
+          0.1737173685542992,
+          0.06732846056374242
+        ],
+        "bindWorld": [
+          0.03139998675048932,
+          1.495299852363354,
+          0.03350003065306779
+        ],
+        "direct": 469,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 1834,
+            "outside": 0,
+            "peak": 0.1478517,
+            "distal": [
+              0.2154091,
+              1.4918265,
+              -0.0670702
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 1835,
+            "outside": 0,
+            "peak": 0.0635031,
+            "distal": [
+              0.2090367,
+              1.4576888,
+              -0.0714591
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 1835,
+            "outside": 0,
+            "peak": 0.1571971,
+            "distal": [
+              0.1920915,
+              1.4555018,
+              -0.0952639
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "upperarm_l",
+        "loaded": "upperarm_l",
+        "parent": "clavicle_l",
+        "role": "l.upperArm",
+        "local": [
+          -0.00913576242883285,
+          0.20573905089637057,
+          -0.03967111652609234
+        ],
+        "bindWorld": [
+          0.21201161491798617,
+          1.4554999601485932,
+          -0.06539995826988593
+        ],
+        "direct": 354,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 1528,
+            "outside": 0,
+            "peak": 0.1250883,
+            "distal": [
+              0.4605182,
+              1.4555036,
+              -0.0292987
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 1528,
+            "outside": 0,
+            "peak": 0.0240083,
+            "distal": [
+              0.4630117,
+              1.4555,
+              -0.0729999
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 1528,
+            "outside": 0,
+            "peak": 0.1249103,
+            "distal": [
+              0.4591983,
+              1.4991057,
+              -0.072888
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "lowerarm_l",
+        "loaded": "lowerarm_l",
+        "parent": "upperarm_l",
+        "role": "l.elbow",
+        "local": [
+          -3.092446054786535e-8,
+          0.2511151764130868,
+          -8.063411119363373e-9
+        ],
+        "bindWorld": [
+          0.4630116942227793,
+          1.4555000090674084,
+          -0.07299990376038741
+        ],
+        "direct": 300,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 1304,
+            "outside": 0,
+            "peak": 0.0814121,
+            "distal": [
+              0.7014687,
+              1.4555005,
+              -0.0232362
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 1304,
+            "outside": 0,
+            "peak": 0.0211408,
+            "distal": [
+              0.7064874,
+              1.4555006,
+              -0.0653998
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 1304,
+            "outside": 0,
+            "peak": 0.0813956,
+            "distal": [
+              0.7027884,
+              1.4978003,
+              -0.0655152
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "hand_l",
+        "loaded": "hand_l",
+        "parent": "lowerarm_l",
+        "role": "l.hand",
+        "local": [
+          -1.9156267483388945e-7,
+          0.24359435980743493,
+          2.2837599866765146e-9
+        ],
+        "bindWorld": [
+          0.7064874138982897,
+          1.4555005712858324,
+          -0.06539985257835657
+        ],
+        "direct": 282,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 1115,
+            "outside": 0,
+            "peak": 0.0389698,
+            "distal": [
+              0.8150487,
+              1.4483408,
+              -0.0049872
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 1115,
+            "outside": 0,
+            "peak": 0.0215951,
+            "distal": [
+              0.8238899,
+              1.4413919,
+              -0.0266172
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 1115,
+            "outside": 0,
+            "peak": 0.0388638,
+            "distal": [
+              0.8233496,
+              1.4688363,
+              -0.0247565
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "index_01_l",
+        "loaded": "index_01_l",
+        "parent": "hand_l",
+        "role": null,
+        "local": [
+          0.007159616603229724,
+          0.117402575114401,
+          0.040643333469560894
+        ],
+        "bindWorld": [
+          0.8238899395588436,
+          1.4483407741419534,
+          -0.02475646466259839
+        ],
+        "direct": 141,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 241,
+            "outside": 0,
+            "peak": 0.016978,
+            "distal": [
+              0.8557637,
+              1.4414543,
+              -0.0252073
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 240,
+            "outside": 0,
+            "peak": 0.0024893,
+            "distal": [
+              0.8564752,
+              1.4470943,
+              -0.0252182
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 241,
+            "outside": 0,
+            "peak": 0.0169835,
+            "distal": [
+              0.8560604,
+              1.447114,
+              -0.0195487
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "index_02_l",
+        "loaded": "index_02_l",
+        "parent": "index_01_l",
+        "role": null,
+        "local": [
+          1.6969022124946331e-9,
+          0.03261234742239105,
+          6.636003879734176e-8
+        ],
+        "bindWorld": [
+          0.8564751723780964,
+          1.4470942545569012,
+          -0.025218190866763128
+        ],
+        "direct": 78,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 140,
+            "outside": 0,
+            "peak": 0.0112931,
+            "distal": [
+              0.8837539,
+              1.4412002,
+              -0.0256337
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 140,
+            "outside": 0,
+            "peak": 0.0020988,
+            "distal": [
+              0.8843628,
+              1.4460272,
+              -0.0256431
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 140,
+            "outside": 0,
+            "peak": 0.011302,
+            "distal": [
+              0.884013,
+              1.4460435,
+              -0.0207905
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "index_03_l",
+        "loaded": "index_03_l",
+        "parent": "index_02_l",
+        "role": null,
+        "local": [
+          -8.254055095663348e-10,
+          0.02791128645058394,
+          -1.1296461832621674e-7
+        ],
+        "bindWorld": [
+          0.8843628094951316,
+          1.4460272099148972,
+          -0.025643109241465244
+        ],
+        "direct": 101,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 103,
+            "outside": 0,
+            "peak": 0.0064284,
+            "distal": [
+              0.9079263,
+              1.4409359,
+              -0.0260109
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 103,
+            "outside": 0,
+            "peak": 0.0020755,
+            "distal": [
+              0.9084523,
+              1.4451055,
+              -0.0260191
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 103,
+            "outside": 0,
+            "peak": 0.0064442,
+            "distal": [
+              0.9081517,
+              1.4451196,
+              -0.0218272
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "index_04_leaf_l",
+        "loaded": "index_04_leaf_l",
+        "parent": "index_03_l",
+        "role": null,
+        "local": [
+          7.124465080388109e-10,
+          0.02411008484678523,
+          7.455157380320543e-8
+        ],
+        "bindWorld": [
+          0.908452330443426,
+          1.4451055292900468,
+          -0.02601911062152203
+        ],
+        "direct": 68,
+        "helper": true,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 68,
+            "outside": 0,
+            "peak": 0.0022304,
+            "distal": null
+          },
+          {
+            "axis": "Y",
+            "moved": 68,
+            "outside": 0,
+            "peak": 0.001404,
+            "distal": null
+          },
+          {
+            "axis": "Z",
+            "moved": 68,
+            "outside": 0,
+            "peak": 0.0022729,
+            "distal": null
+          }
+        ]
+      },
+      {
+        "raw": "middle_01_l",
+        "loaded": "middle_01_l",
+        "parent": "hand_l",
+        "role": null,
+        "local": [
+          0.004682784243959626,
+          0.11543882024456753,
+          0.015113361055325167
+        ],
+        "bindWorld": [
+          0.8219261983275482,
+          1.4508175585180914,
+          -0.05028643924597603
+        ],
+        "direct": 160,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 259,
+            "outside": 0,
+            "peak": 0.018733,
+            "distal": [
+              0.8585955,
+              1.4428937,
+              -0.0511626
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 259,
+            "outside": 0,
+            "peak": 0.0026069,
+            "distal": [
+              0.859414,
+              1.4493835,
+              -0.0511823
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 258,
+            "outside": 0,
+            "peak": 0.0187111,
+            "distal": [
+              0.8590001,
+              1.4494053,
+              -0.0446542
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "middle_02_l",
+        "loaded": "middle_02_l",
+        "parent": "middle_01_l",
+        "role": null,
+        "local": [
+          2.296790542477556e-9,
+          0.03752590292338287,
+          5.808262759643412e-9
+        ],
+        "bindWorld": [
+          0.8594139701594201,
+          1.4493834665690366,
+          -0.051182260839451724
+        ],
+        "direct": 76,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 137,
+            "outside": 0,
+            "peak": 0.0122136,
+            "distal": [
+              0.8888456,
+              1.4430239,
+              -0.0517645
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 137,
+            "outside": 0,
+            "peak": 0.0023828,
+            "distal": [
+              0.8895026,
+              1.4482323,
+              -0.0517776
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 137,
+            "outside": 0,
+            "peak": 0.0121772,
+            "distal": [
+              0.8891489,
+              1.4482499,
+              -0.0465399
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "middle_03_l",
+        "loaded": "middle_03_l",
+        "parent": "middle_02_l",
+        "role": null,
+        "local": [
+          4.830319109971892e-9,
+          0.03011652506308793,
+          -1.2391295345359765e-7
+        ],
+        "bindWorld": [
+          0.8895025862949919,
+          1.4482322707305624,
+          -0.05177758469715999
+        ],
+        "direct": 101,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 101,
+            "outside": 0,
+            "peak": 0.0070029,
+            "distal": [
+              0.9193265,
+              1.4417881,
+              -0.0524525
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 101,
+            "outside": 0,
+            "peak": 0.001849,
+            "distal": [
+              0.9199922,
+              1.4470662,
+              -0.0524675
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 101,
+            "outside": 0,
+            "peak": 0.0069412,
+            "distal": [
+              0.9196489,
+              1.4470839,
+              -0.0471587
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "middle_04_leaf_l",
+        "loaded": "middle_04_leaf_l",
+        "parent": "middle_03_l",
+        "role": null,
+        "local": [
+          -1.3488483809054319e-8,
+          0.030519697320589567,
+          8.924140226795885e-8
+        ],
+        "bindWorld": [
+          0.9199921814561912,
+          1.4470661982489197,
+          -0.05246751653686621
+        ],
+        "direct": 60,
+        "helper": true,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 60,
+            "outside": 0,
+            "peak": 0.0016877,
+            "distal": null
+          },
+          {
+            "axis": "Y",
+            "moved": 60,
+            "outside": 0,
+            "peak": 0.0012076,
+            "distal": null
+          },
+          {
+            "axis": "Z",
+            "moved": 60,
+            "outside": 0,
+            "peak": 0.0015135,
+            "distal": null
+          }
+        ]
+      },
+      {
+        "raw": "pinky_01_l",
+        "loaded": "pinky_01_l",
+        "parent": "hand_l",
+        "role": null,
+        "local": [
+          0.006037921355340314,
+          0.09854139936710804,
+          -0.03461741322278228
+        ],
+        "bindWorld": [
+          0.8050287922950851,
+          1.4494623587957032,
+          -0.10001721050810305
+        ],
+        "direct": 130,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 231,
+            "outside": 0,
+            "peak": 0.0150904,
+            "distal": [
+              0.8359319,
+              1.4427837,
+              -0.100971
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 225,
+            "outside": 0,
+            "peak": 0.0028129,
+            "distal": [
+              0.8366216,
+              1.448254,
+              -0.1009923
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 231,
+            "outside": 0,
+            "peak": 0.0151001,
+            "distal": [
+              0.8363111,
+              1.4482724,
+              -0.0954875
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "pinky_02_l",
+        "loaded": "pinky_02_l",
+        "parent": "pinky_01_l",
+        "role": null,
+        "local": [
+          5.295748353728591e-9,
+          0.03163091354281389,
+          -3.528879544134611e-8
+        ],
+        "bindWorld": [
+          0.8366215757005536,
+          1.4482539712564986,
+          -0.10099234030642812
+        ],
+        "direct": 109,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 155,
+            "outside": 0,
+            "peak": 0.0095765,
+            "distal": [
+              0.8634185,
+              1.442462,
+              -0.101905
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 155,
+            "outside": 0,
+            "peak": 0.0023059,
+            "distal": [
+              0.8640166,
+              1.4472059,
+              -0.1019239
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 155,
+            "outside": 0,
+            "peak": 0.0095938,
+            "distal": [
+              0.8637622,
+              1.4472205,
+              -0.0971492
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "pinky_03_l",
+        "loaded": "pinky_03_l",
+        "parent": "pinky_02_l",
+        "role": null,
+        "local": [
+          3.114269966908445e-9,
+          0.027430862640787756,
+          -6.285092157831684e-8
+        ],
+        "bindWorld": [
+          0.8640165813418467,
+          1.4472059478297463,
+          -0.10192391992689058
+        ],
+        "direct": 102,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 102,
+            "outside": 0,
+            "peak": 0.0048067,
+            "distal": [
+              0.885043,
+              1.4426611,
+              -0.1026193
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 102,
+            "outside": 0,
+            "peak": 0.0019185,
+            "distal": [
+              0.8855123,
+              1.4463833,
+              -0.1026349
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 102,
+            "outside": 0,
+            "peak": 0.0048342,
+            "distal": [
+              0.8853093,
+              1.4463959,
+              -0.0988886
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "pinky_04_leaf_l",
+        "loaded": "pinky_04_leaf_l",
+        "parent": "pinky_03_l",
+        "role": null,
+        "local": [
+          -7.894210979353389e-10,
+          0.021523224391560625,
+          6.367287652686571e-8
+        ],
+        "bindWorld": [
+          0.8855123328933243,
+          1.4463833415174088,
+          -0.10263484791690104
+        ],
+        "direct": 54,
+        "helper": true,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 54,
+            "outside": 0,
+            "peak": 0.0010407,
+            "distal": null
+          },
+          {
+            "axis": "Y",
+            "moved": 54,
+            "outside": 0,
+            "peak": 0.0008605,
+            "distal": null
+          },
+          {
+            "axis": "Z",
+            "moved": 54,
+            "outside": 0,
+            "peak": 0.0009164,
+            "distal": null
+          }
+        ]
+      },
+      {
+        "raw": "ring_01_l",
+        "loaded": "ring_01_l",
+        "parent": "hand_l",
+        "role": null,
+        "local": [
+          0.0047518254921958825,
+          0.10940063916420506,
+          -0.012370203298103469
+        ],
+        "bindWorld": [
+          0.8158880264080255,
+          1.4507484750752326,
+          -0.07777000200305817
+        ],
+        "direct": 136,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 235,
+            "outside": 0,
+            "peak": 0.0181501,
+            "distal": [
+              0.8510766,
+              1.443146,
+              -0.0775885
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 236,
+            "outside": 0,
+            "peak": 0.0027192,
+            "distal": [
+              0.8518622,
+              1.4493721,
+              -0.0775861
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 235,
+            "outside": 0,
+            "peak": 0.0181185,
+            "distal": [
+              0.8512838,
+              1.4493946,
+              -0.0713375
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "ring_02_l",
+        "loaded": "ring_02_l",
+        "parent": "ring_01_l",
+        "role": null,
+        "local": [
+          -7.589314440781258e-9,
+          0.03600093994217801,
+          1.5351612736580478e-7
+        ],
+        "bindWorld": [
+          0.8518621765005088,
+          1.449372053968747,
+          -0.07758608366068359
+        ],
+        "direct": 79,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 144,
+            "outside": 0,
+            "peak": 0.0118998,
+            "distal": [
+              0.8795228,
+              1.4433961,
+              -0.0773117
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 144,
+            "outside": 0,
+            "peak": 0.002346,
+            "distal": [
+              0.8801403,
+              1.4482904,
+              -0.0773057
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 144,
+            "outside": 0,
+            "peak": 0.011847,
+            "distal": [
+              0.8796619,
+              1.4483069,
+              -0.0723959
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "ring_03_l",
+        "loaded": "ring_03_l",
+        "parent": "ring_02_l",
+        "role": null,
+        "local": [
+          -5.338457009784747e-9,
+          0.02830014800075098,
+          -1.366461206409042e-7
+        ],
+        "bindWorld": [
+          0.8801402567681184,
+          1.4482903692261884,
+          -0.07730567656192952
+        ],
+        "direct": 106,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 106,
+            "outside": 0,
+            "peak": 0.007014,
+            "distal": [
+              0.9085857,
+              1.4421451,
+              -0.0772152
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 106,
+            "outside": 0,
+            "peak": 0.0017928,
+            "distal": [
+              0.9092206,
+              1.4471779,
+              -0.0772145
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 106,
+            "outside": 0,
+            "peak": 0.0069204,
+            "distal": [
+              0.9087631,
+              1.4471961,
+              -0.0721624
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "ring_04_leaf_l",
+        "loaded": "ring_04_leaf_l",
+        "parent": "ring_03_l",
+        "role": null,
+        "local": [
+          7.104702479110436e-9,
+          0.029101799620481206,
+          -3.1302110015118956e-8
+        ],
+        "bindWorld": [
+          0.9092206458909248,
+          1.4471779385284815,
+          -0.07721450357595139
+        ],
+        "direct": 63,
+        "helper": true,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 63,
+            "outside": 0,
+            "peak": 0.0020659,
+            "distal": null
+          },
+          {
+            "axis": "Y",
+            "moved": 63,
+            "outside": 0,
+            "peak": 0.0012175,
+            "distal": null
+          },
+          {
+            "axis": "Z",
+            "moved": 63,
+            "outside": 0,
+            "peak": 0.0018198,
+            "distal": null
+          }
+        ]
+      },
+      {
+        "raw": "thumb_01_l",
+        "loaded": "thumb_01_l",
+        "parent": "hand_l",
+        "role": "l.thumb",
+        "local": [
+          0.027481735048717315,
+          0.03381352882067834,
+          0.041063141016455675
+        ],
+        "bindWorld": [
+          0.7403008618487115,
+          1.4280188495631345,
+          -0.02433664919685955
+        ],
+        "direct": 178,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 322,
+            "outside": 0,
+            "peak": 0.0198987,
+            "distal": [
+              0.7739236,
+              1.4091186,
+              -0.0157276
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 324,
+            "outside": 0,
+            "peak": 0.0046015,
+            "distal": [
+              0.7714073,
+              1.4088151,
+              -0.0093221
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 322,
+            "outside": 0,
+            "peak": 0.0198847,
+            "distal": [
+              0.7679373,
+              1.403109,
+              -0.0110117
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "thumb_02_l",
+        "loaded": "thumb_02_l",
+        "parent": "thumb_01_l",
+        "role": null,
+        "local": [
+          -4.7041969741812295e-7,
+          0.03951998884881258,
+          -8.579793542295988e-10
+        ],
+        "bindWorld": [
+          0.771407241583199,
+          1.4088151370588753,
+          -0.009322003387857028
+        ],
+        "direct": 126,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 213,
+            "outside": 0,
+            "peak": 0.0130173,
+            "distal": [
+              0.8016026,
+              1.3918426,
+              -0.0015904
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 213,
+            "outside": 0,
+            "peak": 0.0027535,
+            "distal": [
+              0.7993427,
+              1.3915701,
+              0.0041621
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 213,
+            "outside": 0,
+            "peak": 0.012996,
+            "distal": [
+              0.7962267,
+              1.3864456,
+              0.0026446
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "thumb_03_l",
+        "loaded": "thumb_03_l",
+        "parent": "thumb_02_l",
+        "role": null,
+        "local": [
+          2.843951862896432e-7,
+          0.03549086496992867,
+          -6.474316222027099e-8
+        ],
+        "bindWorld": [
+          0.7993426940758386,
+          1.3915701077528373,
+          0.004162086063302015
+        ],
+        "direct": 140,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 139,
+            "outside": 0,
+            "peak": 0.0068501,
+            "distal": [
+              0.8287443,
+              1.3750432,
+              0.0116901
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 139,
+            "outside": 0,
+            "peak": 0.0023168,
+            "distal": [
+              0.826544,
+              1.3747781,
+              0.0172915
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 139,
+            "outside": 0,
+            "peak": 0.0068096,
+            "distal": [
+              0.8235097,
+              1.3697883,
+              0.0158142
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "thumb_04_leaf_l",
+        "loaded": "thumb_04_leaf_l",
+        "parent": "thumb_03_l",
+        "role": null,
+        "local": [
+          1.5414868670404758e-7,
+          0.03455811127588373,
+          2.6448120243882656e-7
+        ],
+        "bindWorld": [
+          0.826543984324062,
+          1.3747780676052206,
+          0.017291445706170264
+        ],
+        "direct": 79,
+        "helper": true,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 79,
+            "outside": 0,
+            "peak": 0.0013914,
+            "distal": null
+          },
+          {
+            "axis": "Y",
+            "moved": 79,
+            "outside": 0,
+            "peak": 0.0013811,
+            "distal": null
+          },
+          {
+            "axis": "Z",
+            "moved": 79,
+            "outside": 0,
+            "peak": 0.0012994,
+            "distal": null
+          }
+        ]
+      },
+      {
+        "raw": "clavicle_r",
+        "loaded": "clavicle_r",
+        "parent": "spine_03",
+        "role": "r.shoulder",
+        "local": [
+          -0.031399999143557886,
+          0.17371736827432072,
+          0.06732846177154506
+        ],
+        "bindWorld": [
+          -0.03140000926029056,
+          1.4952998523617425,
+          0.033500012927824965
+        ],
+        "direct": 454,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 1818,
+            "outside": 0,
+            "peak": 0.1478517,
+            "distal": [
+              -0.2154091,
+              1.4918264,
+              -0.0670704
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 1819,
+            "outside": 0,
+            "peak": 0.0635031,
+            "distal": [
+              -0.2151096,
+              1.4545163,
+              -0.0590921
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 1819,
+            "outside": 0,
+            "peak": 0.1571971,
+            "distal": [
+              -0.2264433,
+              1.4555019,
+              -0.0325308
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "upperarm_r",
+        "loaded": "upperarm_r",
+        "parent": "clavicle_r",
+        "role": "r.upperArm",
+        "local": [
+          0.009135771854715279,
+          0.2057390464714987,
+          -0.03967124975315417
+        ],
+        "bindWorld": [
+          -0.2120115792352666,
+          1.4554998269244688,
+          -0.06540009268502472
+        ],
+        "direct": 353,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 1527,
+            "outside": 0,
+            "peak": 0.1250883,
+            "distal": [
+              -0.4605181,
+              1.4555035,
+              -0.029299
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 1527,
+            "outside": 0,
+            "peak": 0.0240083,
+            "distal": [
+              -0.4630116,
+              1.4554999,
+              -0.0730002
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 1527,
+            "outside": 0,
+            "peak": 0.1249103,
+            "distal": [
+              -0.4591985,
+              1.4118942,
+              -0.0728811
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "lowerarm_r",
+        "loaded": "lowerarm_r",
+        "parent": "upperarm_r",
+        "role": "r.elbow",
+        "local": [
+          4.487369809069719e-8,
+          0.25111515536723,
+          -1.1961243891189799e-8
+        ],
+        "bindWorld": [
+          -0.4630116283577365,
+          1.455499887213365,
+          -0.0730001898297416
+        ],
+        "direct": 300,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 1304,
+            "outside": 0,
+            "peak": 0.0814121,
+            "distal": [
+              -0.7014685,
+              1.4555003,
+              -0.0232366
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 1304,
+            "outside": 0,
+            "peak": 0.0211408,
+            "distal": [
+              -0.7064872,
+              1.4555004,
+              -0.0654003
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 1304,
+            "outside": 0,
+            "peak": 0.0813956,
+            "distal": [
+              -0.7027883,
+              1.4132008,
+              -0.0655158
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "hand_r",
+        "loaded": "hand_r",
+        "parent": "lowerarm_r",
+        "role": "r.hand",
+        "local": [
+          1.8376948296427997e-7,
+          0.24359421584911922,
+          1.201064149525255e-8
+        ],
+        "bindWorld": [
+          -0.7064871834064572,
+          1.4555004389277035,
+          -0.06540027507389429
+        ],
+        "direct": 282,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 1115,
+            "outside": 0,
+            "peak": 0.0389698,
+            "distal": [
+              -0.8150488,
+              1.4483409,
+              -0.0049876
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 1115,
+            "outside": 0,
+            "peak": 0.0215951,
+            "distal": [
+              -0.8238901,
+              1.4555073,
+              -0.0241312
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 1115,
+            "outside": 0,
+            "peak": 0.0388638,
+            "distal": [
+              -0.8208632,
+              1.4280629,
+              -0.0247569
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "index_01_r",
+        "loaded": "index_01_r",
+        "parent": "hand_r",
+        "role": null,
+        "local": [
+          -0.007159378131405658,
+          0.1174029018370486,
+          0.0406433469284704
+        ],
+        "bindWorld": [
+          -0.8238900416955974,
+          1.4483408833999378,
+          -0.024756975857892057
+        ],
+        "direct": 141,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 241,
+            "outside": 0,
+            "peak": 0.016978,
+            "distal": [
+              -0.8557636,
+              1.4414542,
+              -0.0252078
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 240,
+            "outside": 0,
+            "peak": 0.0024893,
+            "distal": [
+              -0.8564751,
+              1.4470942,
+              -0.0252187
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 241,
+            "outside": 0,
+            "peak": 0.0169835,
+            "distal": [
+              -0.8558998,
+              1.4471123,
+              -0.0308742
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "index_02_r",
+        "loaded": "index_02_r",
+        "parent": "index_01_r",
+        "role": null,
+        "local": [
+          -3.663085385366416e-9,
+          0.03261221888226917,
+          2.3335676813118766e-7
+        ],
+        "bindWorld": [
+          -0.8564751332999985,
+          1.4470942005093492,
+          -0.025218718043170715
+        ],
+        "direct": 78,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 140,
+            "outside": 0,
+            "peak": 0.0112931,
+            "distal": [
+              -0.8837539,
+              1.4412001,
+              -0.0256343
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 140,
+            "outside": 0,
+            "peak": 0.0020988,
+            "distal": [
+              -0.8843628,
+              1.4460271,
+              -0.0256437
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 140,
+            "outside": 0,
+            "peak": 0.011302,
+            "distal": [
+              -0.8838653,
+              1.4460433,
+              -0.0304834
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "index_03_r",
+        "loaded": "index_03_r",
+        "parent": "index_02_r",
+        "role": null,
+        "local": [
+          2.8977647607841828e-9,
+          0.027911372325412076,
+          -1.0966373009679842e-7
+        ],
+        "bindWorld": [
+          -0.88436284885763,
+          1.4460271496214718,
+          -0.0256436567818529
+        ],
+        "direct": 101,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 103,
+            "outside": 0,
+            "peak": 0.0064285,
+            "distal": [
+              -0.9079263,
+              1.440936,
+              -0.0260114
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 103,
+            "outside": 0,
+            "peak": 0.0020755,
+            "distal": [
+              -0.9084523,
+              1.4451056,
+              -0.0260197
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 103,
+            "outside": 0,
+            "peak": 0.0064442,
+            "distal": [
+              -0.9080209,
+              1.4451195,
+              -0.0302001
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "index_04_leaf_r",
+        "loaded": "index_04_leaf_r",
+        "parent": "index_03_r",
+        "role": null,
+        "local": [
+          -5.582121593086797e-9,
+          0.02410997642843682,
+          -3.4059231879268737e-8
+        ],
+        "bindWorld": [
+          -0.9084522579142463,
+          1.4451055818631933,
+          -0.026019676412009442
+        ],
+        "direct": 68,
+        "helper": true,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 68,
+            "outside": 0,
+            "peak": 0.0022305,
+            "distal": null
+          },
+          {
+            "axis": "Y",
+            "moved": 68,
+            "outside": 0,
+            "peak": 0.001404,
+            "distal": null
+          },
+          {
+            "axis": "Z",
+            "moved": 68,
+            "outside": 0,
+            "peak": 0.0022729,
+            "distal": null
+          }
+        ]
+      },
+      {
+        "raw": "middle_01_r",
+        "loaded": "middle_01_r",
+        "parent": "hand_r",
+        "role": null,
+        "local": [
+          -0.004682607049794285,
+          0.1154390634184429,
+          0.015113376924727258
+        ],
+        "bindWorld": [
+          -0.8219261960335532,
+          1.4508176037423888,
+          -0.05028694369096988
+        ],
+        "direct": 160,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 259,
+            "outside": 0,
+            "peak": 0.018733,
+            "distal": [
+              -0.8585955,
+              1.4428937,
+              -0.0511632
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 259,
+            "outside": 0,
+            "peak": 0.0026068,
+            "distal": [
+              -0.859414,
+              1.4493835,
+              -0.0511828
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 258,
+            "outside": 0,
+            "peak": 0.0187111,
+            "distal": [
+              -0.8586888,
+              1.4494052,
+              -0.0576836
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "middle_02_r",
+        "loaded": "middle_02_r",
+        "parent": "middle_01_r",
+        "role": null,
+        "local": [
+          3.308706190974231e-10,
+          0.037525933922666566,
+          1.6559290827444784e-8
+        ],
+        "bindWorld": [
+          -0.8594140063326843,
+          1.4493834988448353,
+          -0.05118278641567549
+        ],
+        "direct": 76,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 137,
+            "outside": 0,
+            "peak": 0.0122136,
+            "distal": [
+              -0.8888455,
+              1.4430239,
+              -0.051765
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 137,
+            "outside": 0,
+            "peak": 0.0023828,
+            "distal": [
+              -0.8895025,
+              1.4482323,
+              -0.0517781
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 137,
+            "outside": 0,
+            "peak": 0.0121772,
+            "distal": [
+              -0.8889419,
+              1.4482496,
+              -0.0569977
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "middle_03_r",
+        "loaded": "middle_03_r",
+        "parent": "middle_02_r",
+        "role": null,
+        "local": [
+          2.9520458161291785e-9,
+          0.03011641019434974,
+          -7.65318550755012e-8
+        ],
+        "bindWorld": [
+          -0.8895025101091657,
+          1.448232254984233,
+          -0.05177812519413734
+        ],
+        "direct": 101,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 101,
+            "outside": 0,
+            "peak": 0.0070029,
+            "distal": [
+              -0.9193265,
+              1.441788,
+              -0.052453
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 101,
+            "outside": 0,
+            "peak": 0.001849,
+            "distal": [
+              -0.9199921,
+              1.4470661,
+              -0.0524681
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 101,
+            "outside": 0,
+            "peak": 0.0069412,
+            "distal": [
+              -0.919409,
+              1.4470839,
+              -0.0577559
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "middle_04_leaf_r",
+        "loaded": "middle_04_leaf_r",
+        "parent": "middle_03_r",
+        "role": null,
+        "local": [
+          9.608708412267575e-9,
+          0.030519734081842054,
+          1.2962473849853495e-7
+        ],
+        "bindWorld": [
+          -0.9199921474132493,
+          1.4470661445788502,
+          -0.0524680745293705
+        ],
+        "direct": 60,
+        "helper": true,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 60,
+            "outside": 0,
+            "peak": 0.0016877,
+            "distal": null
+          },
+          {
+            "axis": "Y",
+            "moved": 60,
+            "outside": 0,
+            "peak": 0.0012076,
+            "distal": null
+          },
+          {
+            "axis": "Z",
+            "moved": 60,
+            "outside": 0,
+            "peak": 0.0015136,
+            "distal": null
+          }
+        ]
+      },
+      {
+        "raw": "pinky_01_r",
+        "loaded": "pinky_01_r",
+        "parent": "hand_r",
+        "role": null,
+        "local": [
+          -0.006037672966672236,
+          0.09854156991361696,
+          -0.0346174173719274
+        ],
+        "bindWorld": [
+          -0.8050286797481095,
+          1.449462469972879,
+          -0.10001771490754219
+        ],
+        "direct": 130,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 231,
+            "outside": 0,
+            "peak": 0.0150904,
+            "distal": [
+              -0.8359318,
+              1.4427837,
+              -0.1009715
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 225,
+            "outside": 0,
+            "peak": 0.0028129,
+            "distal": [
+              -0.8366215,
+              1.448254,
+              -0.1009929
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 231,
+            "outside": 0,
+            "peak": 0.0151001,
+            "distal": [
+              -0.8359721,
+              1.4482723,
+              -0.1064681
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "pinky_02_r",
+        "loaded": "pinky_02_r",
+        "parent": "pinky_01_r",
+        "role": null,
+        "local": [
+          3.65838263849394e-9,
+          0.03163095827383622,
+          2.6464560765049328e-8
+        ],
+        "bindWorld": [
+          -0.8366214989371625,
+          1.4482540188019823,
+          -0.1009928557395159
+        ],
+        "direct": 109,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 155,
+            "outside": 0,
+            "peak": 0.0095765,
+            "distal": [
+              -0.8634182,
+              1.4424621,
+              -0.1019055
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 155,
+            "outside": 0,
+            "peak": 0.0023059,
+            "distal": [
+              -0.8640163,
+              1.447206,
+              -0.1019245
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 155,
+            "outside": 0,
+            "peak": 0.0095938,
+            "distal": [
+              -0.8634383,
+              1.4472233,
+              -0.1066708
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "pinky_03_r",
+        "loaded": "pinky_03_r",
+        "parent": "pinky_02_r",
+        "role": null,
+        "local": [
+          4.969369415963598e-9,
+          0.027430673321321986,
+          -4.008254173015757e-8
+        ],
+        "bindWorld": [
+          -0.8640163072358522,
+          1.4472059752233728,
+          -0.10192445649332695
+        ],
+        "direct": 102,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 102,
+            "outside": 0,
+            "peak": 0.0048068,
+            "distal": [
+              -0.8850431,
+              1.4426611,
+              -0.1026198
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 102,
+            "outside": 0,
+            "peak": 0.0019185,
+            "distal": [
+              -0.8855124,
+              1.4463834,
+              -0.1026354
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 102,
+            "outside": 0,
+            "peak": 0.0048342,
+            "distal": [
+              -0.8850623,
+              1.4463958,
+              -0.1063601
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "pinky_04_leaf_r",
+        "loaded": "pinky_04_leaf_r",
+        "parent": "pinky_03_r",
+        "role": null,
+        "local": [
+          -1.1565687518810819e-8,
+          0.021523580302610812,
+          4.2317610082776014e-8
+        ],
+        "bindWorld": [
+          -0.8855124093971074,
+          1.4463833881940107,
+          -0.10263540443327308
+        ],
+        "direct": 54,
+        "helper": true,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 54,
+            "outside": 0,
+            "peak": 0.0010407,
+            "distal": null
+          },
+          {
+            "axis": "Y",
+            "moved": 54,
+            "outside": 0,
+            "peak": 0.0008604,
+            "distal": null
+          },
+          {
+            "axis": "Z",
+            "moved": 54,
+            "outside": 0,
+            "peak": 0.0009164,
+            "distal": null
+          }
+        ]
+      },
+      {
+        "raw": "ring_01_r",
+        "loaded": "ring_01_r",
+        "parent": "hand_r",
+        "role": null,
+        "local": [
+          -0.004751756446202293,
+          0.10940084842622788,
+          -0.012370189315732708
+        ],
+        "bindWorld": [
+          -0.8158879686276989,
+          1.4507484092204987,
+          -0.07777050008147984
+        ],
+        "direct": 136,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 235,
+            "outside": 0,
+            "peak": 0.0181501,
+            "distal": [
+              -0.8510767,
+              1.4431459,
+              -0.077589
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 236,
+            "outside": 0,
+            "peak": 0.0027192,
+            "distal": [
+              -0.8518622,
+              1.449372,
+              -0.0775866
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 235,
+            "outside": 0,
+            "peak": 0.0181185,
+            "distal": [
+              -0.8513476,
+              1.4493912,
+              -0.0838408
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "ring_02_r",
+        "loaded": "ring_02_r",
+        "parent": "ring_01_r",
+        "role": null,
+        "local": [
+          1.0620602328148543e-8,
+          0.036001042733186495,
+          1.7682484232395268e-7
+        ],
+        "bindWorld": [
+          -0.8518622164575245,
+          1.4493719608526887,
+          -0.07758659966718674
+        ],
+        "direct": 79,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 144,
+            "outside": 0,
+            "peak": 0.0118998,
+            "distal": [
+              -0.879523,
+              1.4433962,
+              -0.0773123
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 144,
+            "outside": 0,
+            "peak": 0.002346,
+            "distal": [
+              -0.8801404,
+              1.4482904,
+              -0.0773063
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 144,
+            "outside": 0,
+            "peak": 0.011847,
+            "distal": [
+              -0.8797595,
+              1.4483068,
+              -0.0822245
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "ring_03_r",
+        "loaded": "ring_03_r",
+        "parent": "ring_02_r",
+        "role": null,
+        "local": [
+          -7.905627541493487e-9,
+          0.028300243663816005,
+          -2.8800998252975774e-7
+        ],
+        "bindWorld": [
+          -0.8801403939801767,
+          1.4482904257265865,
+          -0.0773062379153954
+        ],
+        "direct": 106,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 106,
+            "outside": 0,
+            "peak": 0.007014,
+            "distal": [
+              -0.9085855,
+              1.442145,
+              -0.0772158
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 106,
+            "outside": 0,
+            "peak": 0.0017928,
+            "distal": [
+              -0.9092205,
+              1.4471778,
+              -0.077215
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 106,
+            "outside": 0,
+            "peak": 0.0069204,
+            "distal": [
+              -0.9087945,
+              1.4471934,
+              -0.0822699
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "ring_04_leaf_r",
+        "loaded": "ring_04_leaf_r",
+        "parent": "ring_03_r",
+        "role": null,
+        "local": [
+          6.528721438470164e-9,
+          0.02910155219508026,
+          1.461242806755081e-7
+        ],
+        "bindWorld": [
+          -0.9092205235418837,
+          1.447177822536993,
+          -0.07721506235342937
+        ],
+        "direct": 63,
+        "helper": true,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 63,
+            "outside": 0,
+            "peak": 0.0020659,
+            "distal": null
+          },
+          {
+            "axis": "Y",
+            "moved": 63,
+            "outside": 0,
+            "peak": 0.0012176,
+            "distal": null
+          },
+          {
+            "axis": "Z",
+            "moved": 63,
+            "outside": 0,
+            "peak": 0.0018198,
+            "distal": null
+          }
+        ]
+      },
+      {
+        "raw": "thumb_01_r",
+        "loaded": "thumb_01_r",
+        "parent": "hand_r",
+        "role": "r.thumb",
+        "local": [
+          -0.027481574581062596,
+          0.033813796537735086,
+          0.04106314698557839
+        ],
+        "bindWorld": [
+          -0.7403009250633774,
+          1.4280188817202542,
+          -0.024337095782220937
+        ],
+        "direct": 178,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 322,
+            "outside": 0,
+            "peak": 0.0198987,
+            "distal": [
+              -0.7739238,
+              1.4091186,
+              -0.015728
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 324,
+            "outside": 0,
+            "peak": 0.0046015,
+            "distal": [
+              -0.7714074,
+              1.4088152,
+              -0.0093224
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 322,
+            "outside": 0,
+            "peak": 0.0198847,
+            "distal": [
+              -0.7739322,
+              1.4151048,
+              -0.008089
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "thumb_02_r",
+        "loaded": "thumb_02_r",
+        "parent": "thumb_01_r",
+        "role": null,
+        "local": [
+          4.2835757962933485e-7,
+          0.03952008605092691,
+          5.451960150004709e-8
+        ],
+        "bindWorld": [
+          -0.7714074464177758,
+          1.408815181760249,
+          -0.009322466641311056
+        ],
+        "direct": 126,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 213,
+            "outside": 0,
+            "peak": 0.0130172,
+            "distal": [
+              -0.8016025,
+              1.3918425,
+              -0.0015909
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 213,
+            "outside": 0,
+            "peak": 0.0027535,
+            "distal": [
+              -0.7993427,
+              1.39157,
+              0.0041616
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 213,
+            "outside": 0,
+            "peak": 0.0129959,
+            "distal": [
+              -0.8016099,
+              1.3972184,
+              0.0052693
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "thumb_03_r",
+        "loaded": "thumb_03_r",
+        "parent": "thumb_02_r",
+        "role": null,
+        "local": [
+          -1.0260000005146708e-7,
+          0.035490714202185525,
+          -1.381531354316401e-7
+        ],
+        "bindWorld": [
+          -0.7993426503599462,
+          1.39157000824078,
+          0.0041615686149307895
+        ],
+        "direct": 140,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 139,
+            "outside": 0,
+            "peak": 0.0068501,
+            "distal": [
+              -0.8287441,
+              1.3750428,
+              0.0116897
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 139,
+            "outside": 0,
+            "peak": 0.0023168,
+            "distal": [
+              -0.8265438,
+              1.3747777,
+              0.0172911
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 139,
+            "outside": 0,
+            "peak": 0.0068096,
+            "distal": [
+              -0.8287516,
+              1.3802777,
+              0.0183694
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "thumb_04_leaf_r",
+        "loaded": "thumb_04_leaf_r",
+        "parent": "thumb_03_r",
+        "role": null,
+        "local": [
+          1.2973722562925616e-7,
+          0.034558195497638,
+          4.9406472357738096e-8
+        ],
+        "bindWorld": [
+          -0.8265438054581343,
+          1.3747777054003596,
+          0.017291097866661394
+        ],
+        "direct": 79,
+        "helper": true,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 79,
+            "outside": 0,
+            "peak": 0.0013913,
+            "distal": null
+          },
+          {
+            "axis": "Y",
+            "moved": 79,
+            "outside": 0,
+            "peak": 0.0013811,
+            "distal": null
+          },
+          {
+            "axis": "Z",
+            "moved": 79,
+            "outside": 0,
+            "peak": 0.0012994,
+            "distal": null
+          }
+        ]
+      },
+      {
+        "raw": "thigh_l",
+        "loaded": "thigh_l",
+        "parent": "pelvis",
+        "role": "l.hip",
+        "local": [
+          0.11430515348911388,
+          0.02317695402015918,
+          0.00048780438445999996
+        ],
+        "bindWorld": [
+          0.1143051643608046,
+          0.9712000078304917,
+          -0.0359999805423616
+        ],
+        "direct": 585,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 1175,
+            "outside": 0,
+            "peak": 0.1724156,
+            "distal": [
+              0.1143052,
+              0.5489318,
+              -0.110559
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 1175,
+            "outside": 0,
+            "peak": 0.0288302,
+            "distal": [
+              0.1143051,
+              0.5424,
+              -0.0361001
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 1175,
+            "outside": 0,
+            "peak": 0.1709646,
+            "distal": [
+              0.0398448,
+              0.5489144,
+              -0.0360986
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "calf_l",
+        "loaded": "calf_l",
+        "parent": "thigh_l",
+        "role": "l.knee",
+        "local": [
+          -2.2683163847236898e-8,
+          0.42880010320059236,
+          -1.2222628048563777e-9
+        ],
+        "bindWorld": [
+          0.11430514170788603,
+          0.5423999626018461,
+          -0.036100128550742135
+        ],
+        "direct": 500,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 750,
+            "outside": 0,
+            "peak": 0.0990675,
+            "distal": [
+              0.1143052,
+              0.1023516,
+              -0.1658857
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 750,
+            "outside": 0,
+            "peak": 0.0387649,
+            "distal": [
+              0.1143051,
+              0.0864999,
+              -0.0875002
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 750,
+            "outside": 0,
+            "peak": 0.0965916,
+            "distal": [
+              0.0346374,
+              0.0934261,
+              -0.0867193
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "foot_l",
+        "loaded": "foot_l",
+        "parent": "calf_l",
+        "role": "l.foot",
+        "local": [
+          8.27393645264074e-9,
+          0.45878838251672616,
+          -9.703127940019485e-9
+        ],
+        "bindWorld": [
+          0.11430515060304018,
+          0.08649993624598856,
+          -0.0875001651308584
+        ],
+        "direct": 413,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 448,
+            "outside": 0,
+            "peak": 0.0395383,
+            "distal": [
+              0.1143051,
+              -0.0084095,
+              0.0401581
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 448,
+            "outside": 0,
+            "peak": 0.0128139,
+            "distal": [
+              0.1143051,
+              0.0152,
+              0.0546996
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 448,
+            "outside": 0,
+            "peak": 0.0393448,
+            "distal": [
+              0.0866823,
+              0.0162832,
+              0.0525392
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "ball_l",
+        "loaded": "ball_l",
+        "parent": "foot_l",
+        "role": "l.toe",
+        "local": [
+          -8.376840679447106e-9,
+          0.15907339039423643,
+          4.7424906807203016e-8
+        ],
+        "bindWorld": [
+          0.11430511418427539,
+          0.015199978070727913,
+          0.054699573218556174
+        ],
+        "direct": 236,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 236,
+            "outside": 0,
+            "peak": 0.0128202,
+            "distal": [
+              0.1143051,
+              0.0289008,
+              0.1324008
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 236,
+            "outside": 0,
+            "peak": 0.0069618,
+            "distal": [
+              0.1143051,
+              0.0152,
+              0.1335994
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 236,
+            "outside": 0,
+            "peak": 0.013242,
+            "distal": [
+              0.1280059,
+              0.0152,
+              0.1324008
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "ball_leaf_l",
+        "loaded": "ball_leaf_l",
+        "parent": "ball_l",
+        "role": null,
+        "local": [
+          -5.599647634468852e-9,
+          0.07889963741708277,
+          -1.0797068274170929e-10
+        ],
+        "bindWorld": [
+          0.11430509595682141,
+          0.015199997679295786,
+          0.1335994271449605
+        ],
+        "direct": 0,
+        "helper": true,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 0,
+            "outside": 0,
+            "peak": 0,
+            "distal": null
+          },
+          {
+            "axis": "Y",
+            "moved": 0,
+            "outside": 0,
+            "peak": 0,
+            "distal": null
+          },
+          {
+            "axis": "Z",
+            "moved": 0,
+            "outside": 0,
+            "peak": 0,
+            "distal": null
+          }
+        ]
+      },
+      {
+        "raw": "thigh_r",
+        "loaded": "thigh_r",
+        "parent": "pelvis",
+        "role": "r.hip",
+        "local": [
+          -0.11430515348911184,
+          0.023176954020160512,
+          0.00048780438446249796
+        ],
+        "bindWorld": [
+          -0.11430514261740028,
+          0.9712000078304905,
+          -0.03600004958074525
+        ],
+        "direct": 573,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 1163,
+            "outside": 0,
+            "peak": 0.1724156,
+            "distal": [
+              -0.1143051,
+              0.5489317,
+              -0.110559
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 1163,
+            "outside": 0,
+            "peak": 0.0288302,
+            "distal": [
+              -0.1143051,
+              0.5423999,
+              -0.0361002
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 1163,
+            "outside": 0,
+            "peak": 0.1709646,
+            "distal": [
+              -0.1887655,
+              0.5489143,
+              -0.0360987
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "calf_r",
+        "loaded": "calf_r",
+        "parent": "thigh_r",
+        "role": "r.knee",
+        "local": [
+          1.5232583333579797e-8,
+          0.4288001624315524,
+          5.441661225791261e-9
+        ],
+        "bindWorld": [
+          -0.11430512735456966,
+          0.5423999033724491,
+          -0.03610020426688862
+        ],
+        "direct": 500,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 750,
+            "outside": 0,
+            "peak": 0.0990675,
+            "distal": [
+              -0.1143051,
+              0.1023516,
+              -0.1658858
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 750,
+            "outside": 0,
+            "peak": 0.0387649,
+            "distal": [
+              -0.1143051,
+              0.0864999,
+              -0.0875002
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 750,
+            "outside": 0,
+            "peak": 0.0965916,
+            "distal": [
+              -0.1939729,
+              0.0934261,
+              -0.0867194
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "foot_r",
+        "loaded": "foot_r",
+        "parent": "calf_r",
+        "role": "r.foot",
+        "local": [
+          6.627197263187057e-9,
+          0.458788323836058,
+          -1.4245183227457048e-9
+        ],
+        "bindWorld": [
+          -0.11430509030383569,
+          0.08649993625531638,
+          -0.08750024249926339
+        ],
+        "direct": 413,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 448,
+            "outside": 0,
+            "peak": 0.0395383,
+            "distal": [
+              -0.1143052,
+              -0.0084095,
+              0.040158
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 448,
+            "outside": 0,
+            "peak": 0.0128139,
+            "distal": [
+              -0.1143051,
+              0.0152,
+              0.0546995
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 448,
+            "outside": 0,
+            "peak": 0.0393448,
+            "distal": [
+              -0.141928,
+              0.0162832,
+              0.0525392
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "ball_r",
+        "loaded": "ball_r",
+        "parent": "foot_r",
+        "role": "r.toe",
+        "local": [
+          9.262813432941996e-10,
+          0.15907339784481556,
+          4.369964760886358e-8
+        ],
+        "bindWorld": [
+          -0.11430514722187599,
+          0.015199978070695466,
+          0.05469950418016026
+        ],
+        "direct": 236,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 236,
+            "outside": 0,
+            "peak": 0.0128202,
+            "distal": [
+              -0.1143052,
+              0.0289008,
+              0.1324007
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 236,
+            "outside": 0,
+            "peak": 0.0069618,
+            "distal": [
+              -0.1143052,
+              0.0152,
+              0.1335994
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 236,
+            "outside": 0,
+            "peak": 0.013242,
+            "distal": [
+              -0.1006044,
+              0.0152,
+              0.1324007
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "ball_leaf_r",
+        "loaded": "ball_leaf_r",
+        "parent": "ball_r",
+        "role": null,
+        "local": [
+          -1.8509362098573234e-9,
+          0.07889965231823545,
+          -1.0797109560589657e-10
+        ],
+        "bindWorld": [
+          -0.11430516919802604,
+          0.015199997679275858,
+          0.13359937300774227
+        ],
+        "direct": 0,
+        "helper": true,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 0,
+            "outside": 0,
+            "peak": 0,
+            "distal": null
+          },
+          {
+            "axis": "Y",
+            "moved": 0,
+            "outside": 0,
+            "peak": 0,
+            "distal": null
+          },
+          {
+            "axis": "Z",
+            "moved": 0,
+            "outside": 0,
+            "peak": 0,
+            "distal": null
+          }
+        ]
+      }
+    ],
+    "twist": 0,
+    "helper": 13,
+    "eligibility": {
+      "l.elbow": "probe-only",
+      "r.elbow": "probe-only",
+      "l.knee": "probe-only",
+      "l.thumb": "probe-only",
+      "r.thumb": "probe-only",
+      "unknown": "reject"
+    }
+  },
+  "accad": {
+    "file": "../../resources-v01/models/studio-accad.glb",
+    "sha256": "d8ef5c1760e05f2158b9f8ae20e59b25ead66e48ae478d756695fb06e10291ce",
+    "vertexCount": 36960,
+    "badWeights": 0,
+    "face": 0,
+    "record": [
+      {
+        "raw": "Hips",
+        "loaded": "Hips",
+        "parent": "StudioMannequin",
+        "role": "pelvis",
+        "local": [
+          0,
+          1,
+          0
+        ],
+        "bindWorld": [
+          0,
+          1,
+          0
+        ],
+        "direct": 1056,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 36960,
+            "outside": 0,
+            "peak": 0.1674444,
+            "distal": [
+              -0.0001051,
+              1.0260774,
+              -0.0678988
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 36960,
+            "outside": 0,
+            "peak": 0.1269744,
+            "distal": [
+              -0.0125012,
+              1.0138907,
+              -0.0702927
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 36960,
+            "outside": 0,
+            "peak": 0.1674901,
+            "distal": [
+              -0.0025156,
+              1.0136615,
+              -0.0713956
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "ToSpine",
+        "loaded": "ToSpine",
+        "parent": "Hips",
+        "role": null,
+        "local": [
+          -0.00010505499813007191,
+          0.013890743255615234,
+          -0.07139559835195541
+        ],
+        "bindWorld": [
+          -0.00010505499813007191,
+          1.0138907432556152,
+          -0.07139559835195541
+        ],
+        "direct": 0,
+        "helper": true,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 23232,
+            "outside": 0,
+            "peak": 0.1321322,
+            "distal": [
+              0,
+              1.1106349,
+              -0.0441827
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 23232,
+            "outside": 0,
+            "peak": 0.127173,
+            "distal": [
+              0.0017349,
+              1.1138906,
+              -0.0615658
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 23232,
+            "outside": 0,
+            "peak": 0.1476658,
+            "distal": [
+              -0.0173664,
+              1.1123897,
+              -0.0613956
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "Spine",
+        "loaded": "Spine",
+        "parent": "ToSpine",
+        "role": null,
+        "local": [
+          0.00010505499813007191,
+          0.09999990463256836,
+          0.009999997913837433
+        ],
+        "bindWorld": [
+          0,
+          1.1138906478881836,
+          -0.06139560043811798
+        ],
+        "direct": 1056,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 23232,
+            "outside": 0,
+            "peak": 0.1146143,
+            "distal": [
+              0,
+              1.2292782,
+              -0.0247382
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 23200,
+            "outside": 0,
+            "peak": 0.1270561,
+            "distal": [
+              0.0027894,
+              1.2338907,
+              -0.0455759
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 23232,
+            "outside": 0,
+            "peak": 0.1394701,
+            "distal": [
+              -0.0208378,
+              1.2320676,
+              -0.0453319
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "Spine1",
+        "loaded": "Spine1",
+        "parent": "Spine",
+        "role": null,
+        "local": [
+          0,
+          0.12000000476837158,
+          0.01606370136141777
+        ],
+        "bindWorld": [
+          0,
+          1.2338906526565552,
+          -0.04533189907670021
+        ],
+        "direct": 1056,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 22176,
+            "outside": 0,
+            "peak": 0.0935216,
+            "distal": [
+              0,
+              1.495853,
+              0.0238746
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 22176,
+            "outside": 0,
+            "peak": 0.1269476,
+            "distal": [
+              0.0039359,
+              1.5038908,
+              -0.0230104
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 22176,
+            "outside": 0,
+            "peak": 0.1320522,
+            "distal": [
+              -0.046885,
+              1.4997888,
+              -0.0226661
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "Neck",
+        "loaded": "Neck",
+        "parent": "Spine1",
+        "role": null,
+        "local": [
+          0,
+          0.2700001001358032,
+          0.022665798664093018
+        ],
+        "bindWorld": [
+          0,
+          1.5038907527923584,
+          -0.022666100412607193
+        ],
+        "direct": 2112,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 4212,
+            "outside": 0,
+            "peak": 0.0463019,
+            "distal": [
+              0,
+              1.5888298,
+              0.0139096
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 4192,
+            "outside": 0,
+            "peak": 0.0237563,
+            "distal": [
+              0.0036936,
+              1.5938907,
+              -0.0017187
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 4212,
+            "outside": 0,
+            "peak": 0.0460182,
+            "distal": [
+              -0.0156283,
+              1.5925234,
+              -0.0013956
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "Head",
+        "loaded": "Head",
+        "parent": "Neck",
+        "role": "head",
+        "local": [
+          0,
+          0.08999991416931152,
+          0.021270500379614532
+        ],
+        "bindWorld": [
+          0,
+          1.59389066696167,
+          -0.001395600032992661
+        ],
+        "direct": 2112,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 2112,
+            "outside": 0,
+            "peak": 0.0303622,
+            "distal": null
+          },
+          {
+            "axis": "Y",
+            "moved": 2112,
+            "outside": 0,
+            "peak": 0.0204718,
+            "distal": null
+          },
+          {
+            "axis": "Z",
+            "moved": 2112,
+            "outside": 0,
+            "peak": 0.0303302,
+            "distal": null
+          }
+        ]
+      },
+      {
+        "raw": "LeftShoulder",
+        "loaded": "LeftShoulder",
+        "parent": "Spine1",
+        "role": "l.shoulder",
+        "local": [
+          0.07999999821186066,
+          0.19610905647277832,
+          0.028645198792219162
+        ],
+        "bindWorld": [
+          0.07999999821186066,
+          1.4299997091293335,
+          -0.01668670028448105
+        ],
+        "direct": 2112,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 8436,
+            "outside": 0,
+            "peak": 0.0103477,
+            "distal": [
+              0.2,
+              1.4386651,
+              -0.0082431
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 8416,
+            "outside": 0,
+            "peak": 0.1129634,
+            "distal": [
+              0.1993596,
+              1.4399997,
+              -0.0308174
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 8436,
+            "outside": 0,
+            "peak": 0.1129673,
+            "distal": [
+              0.1964405,
+              1.4606856,
+              -0.0098761
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "LeftArm",
+        "loaded": "LeftArm",
+        "parent": "LeftShoulder",
+        "role": "l.upperArm",
+        "local": [
+          0.12000000476837158,
+          0.009999990463256836,
+          0.006810550577938557
+        ],
+        "bindWorld": [
+          0.20000000298023224,
+          1.4399996995925903,
+          -0.009876149706542492
+        ],
+        "direct": 2112,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 6324,
+            "outside": 0,
+            "peak": 0.0100335,
+            "distal": [
+              0.39,
+              1.4426497,
+              -0.0249051
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 6304,
+            "outside": 0,
+            "peak": 0.0920749,
+            "distal": [
+              0.3844634,
+              1.4399997,
+              -0.0578983
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 6324,
+            "outside": 0,
+            "peak": 0.0920365,
+            "distal": [
+              0.3871135,
+              1.4729929,
+              -0.0251369
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "LeftForeArm",
+        "loaded": "LeftForeArm",
+        "parent": "LeftArm",
+        "role": "l.elbow",
+        "local": [
+          0.18999998271465302,
+          0,
+          -0.015260799787938595
+        ],
+        "bindWorld": [
+          0.38999998569488525,
+          1.4399996995925903,
+          -0.025136949494481087
+        ],
+        "direct": 2112,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 4136,
+            "outside": 0,
+            "peak": 0.007844,
+            "distal": [
+              0.62,
+              1.4399997,
+              -0.0251369
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 4192,
+            "outside": 0,
+            "peak": 0.0589173,
+            "distal": [
+              0.6165058,
+              1.4399997,
+              -0.065076
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 4212,
+            "outside": 0,
+            "peak": 0.0589173,
+            "distal": [
+              0.6165058,
+              1.4799388,
+              -0.0251369
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "LeftHand",
+        "loaded": "LeftHand",
+        "parent": "LeftForeArm",
+        "role": "l.hand",
+        "local": [
+          0.23000001907348633,
+          0,
+          0
+        ],
+        "bindWorld": [
+          0.6200000047683716,
+          1.4399996995925903,
+          -0.025136949494481087
+        ],
+        "direct": 2112,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 2068,
+            "outside": 0,
+            "peak": 0.0067982,
+            "distal": null
+          },
+          {
+            "axis": "Y",
+            "moved": 2080,
+            "outside": 0,
+            "peak": 0.0188256,
+            "distal": null
+          },
+          {
+            "axis": "Z",
+            "moved": 2100,
+            "outside": 0,
+            "peak": 0.0188256,
+            "distal": null
+          }
+        ]
+      },
+      {
+        "raw": "RightShoulder",
+        "loaded": "RightShoulder",
+        "parent": "Spine1",
+        "role": "r.shoulder",
+        "local": [
+          -0.07999999821186066,
+          0.19610905647277832,
+          0.028645198792219162
+        ],
+        "bindWorld": [
+          -0.07999999821186066,
+          1.4299997091293335,
+          -0.01668670028448105
+        ],
+        "direct": 2112,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 8436,
+            "outside": 0,
+            "peak": 0.0103477,
+            "distal": [
+              -0.2,
+              1.4386651,
+              -0.0082431
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 8416,
+            "outside": 0,
+            "peak": 0.1129634,
+            "distal": [
+              -0.1969943,
+              1.4399997,
+              0.0108582
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 8436,
+            "outside": 0,
+            "peak": 0.1129673,
+            "distal": [
+              -0.1999134,
+              1.41901,
+              -0.0098761
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "RightArm",
+        "loaded": "RightArm",
+        "parent": "RightShoulder",
+        "role": "r.upperArm",
+        "local": [
+          -0.12000000476837158,
+          0.009999990463256836,
+          0.006810550577938557
+        ],
+        "bindWorld": [
+          -0.20000000298023224,
+          1.4399996995925903,
+          -0.009876149706542492
+        ],
+        "direct": 2112,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 6324,
+            "outside": 0,
+            "peak": 0.0100335,
+            "distal": [
+              -0.39,
+              1.4426497,
+              -0.0249051
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 6304,
+            "outside": 0,
+            "peak": 0.0920749,
+            "distal": [
+              -0.3897635,
+              1.4399997,
+              0.008088
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 6324,
+            "outside": 0,
+            "peak": 0.0920365,
+            "distal": [
+              -0.3871135,
+              1.4070065,
+              -0.0251369
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "RightForeArm",
+        "loaded": "RightForeArm",
+        "parent": "RightArm",
+        "role": "r.elbow",
+        "local": [
+          -0.18999998271465302,
+          0,
+          -0.015260799787938595
+        ],
+        "bindWorld": [
+          -0.38999998569488525,
+          1.4399996995925903,
+          -0.025136949494481087
+        ],
+        "direct": 2112,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 4136,
+            "outside": 0,
+            "peak": 0.007844,
+            "distal": [
+              -0.62,
+              1.4399997,
+              -0.0251369
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 4192,
+            "outside": 0,
+            "peak": 0.0589173,
+            "distal": [
+              -0.6165058,
+              1.4399997,
+              0.0148021
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 4212,
+            "outside": 0,
+            "peak": 0.0589173,
+            "distal": [
+              -0.6165058,
+              1.4000606,
+              -0.0251369
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "RightHand",
+        "loaded": "RightHand",
+        "parent": "RightForeArm",
+        "role": "r.hand",
+        "local": [
+          -0.23000001907348633,
+          0,
+          0
+        ],
+        "bindWorld": [
+          -0.6200000047683716,
+          1.4399996995925903,
+          -0.025136949494481087
+        ],
+        "direct": 2112,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 2068,
+            "outside": 0,
+            "peak": 0.0067982,
+            "distal": null
+          },
+          {
+            "axis": "Y",
+            "moved": 2080,
+            "outside": 0,
+            "peak": 0.0188256,
+            "distal": null
+          },
+          {
+            "axis": "Z",
+            "moved": 2100,
+            "outside": 0,
+            "peak": 0.0188256,
+            "distal": null
+          }
+        ]
+      },
+      {
+        "raw": "LeftUpLeg",
+        "loaded": "LeftUpLeg",
+        "parent": "Hips",
+        "role": "l.hip",
+        "local": [
+          0.09000000357627869,
+          -0.07172447443008423,
+          0
+        ],
+        "bindWorld": [
+          0.09000000357627869,
+          0.9282755255699158,
+          0
+        ],
+        "direct": 2112,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 6324,
+            "outside": 0,
+            "peak": 0.1549977,
+            "distal": [
+              0.09,
+              0.493864,
+              -0.0765985
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 6176,
+            "outside": 0,
+            "peak": 0.0248769,
+            "distal": [
+              0.09,
+              0.4871625,
+              0
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 6324,
+            "outside": 0,
+            "peak": 0.1542514,
+            "distal": [
+              0.1665985,
+              0.493864,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "LeftLeg",
+        "loaded": "LeftLeg",
+        "parent": "LeftUpLeg",
+        "role": "l.knee",
+        "local": [
+          0,
+          -0.44111302495002747,
+          0
+        ],
+        "bindWorld": [
+          0.09000000357627869,
+          0.4871625006198883,
+          0
+        ],
+        "direct": 2112,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 4212,
+            "outside": 0,
+            "peak": 0.0791312,
+            "distal": [
+              0.09,
+              0.1308305,
+              -0.0628309
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 4128,
+            "outside": 0,
+            "peak": 0.0248769,
+            "distal": [
+              0.09,
+              0.1253335,
+              0
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 4212,
+            "outside": 0,
+            "peak": 0.0773603,
+            "distal": [
+              0.1528309,
+              0.1308305,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "LeftFoot",
+        "loaded": "LeftFoot",
+        "parent": "LeftLeg",
+        "role": "l.foot",
+        "local": [
+          0,
+          -0.3618289977312088,
+          0
+        ],
+        "bindWorld": [
+          0.09000000357627869,
+          0.1253335028886795,
+          0
+        ],
+        "direct": 2112,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 2100,
+            "outside": 0,
+            "peak": 0.0261157,
+            "distal": [
+              0.09,
+              0.0550764,
+              0.1196172
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 2080,
+            "outside": 0,
+            "peak": 0.0248769,
+            "distal": [
+              0.1125743,
+              0.0769151,
+              0.128025
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 2100,
+            "outside": 0,
+            "peak": 0.0142894,
+            "distal": [
+              0.0984078,
+              0.0776507,
+              0.13
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "LeftToeBase",
+        "loaded": "LeftToeBase",
+        "parent": "LeftFoot",
+        "role": "l.toe",
+        "local": [
+          0,
+          -0.048418402671813965,
+          0.12999999523162842
+        ],
+        "bindWorld": [
+          0.09000000357627869,
+          0.07691510021686554,
+          0.12999999523162842
+        ],
+        "direct": 0,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 0,
+            "outside": 0,
+            "peak": 0,
+            "distal": null
+          },
+          {
+            "axis": "Y",
+            "moved": 0,
+            "outside": 0,
+            "peak": 0,
+            "distal": null
+          },
+          {
+            "axis": "Z",
+            "moved": 0,
+            "outside": 0,
+            "peak": 0,
+            "distal": null
+          }
+        ]
+      },
+      {
+        "raw": "RightUpLeg",
+        "loaded": "RightUpLeg",
+        "parent": "Hips",
+        "role": "r.hip",
+        "local": [
+          -0.09000000357627869,
+          -0.07172447443008423,
+          0
+        ],
+        "bindWorld": [
+          -0.09000000357627869,
+          0.9282755255699158,
+          0
+        ],
+        "direct": 2112,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 6324,
+            "outside": 0,
+            "peak": 0.1549297,
+            "distal": [
+              -0.09,
+              0.4944175,
+              -0.0765009
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 6176,
+            "outside": 0,
+            "peak": 0.0248892,
+            "distal": [
+              -0.09,
+              0.4877245,
+              0
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 6324,
+            "outside": 0,
+            "peak": 0.1541871,
+            "distal": [
+              -0.0134991,
+              0.4944175,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "RightLeg",
+        "loaded": "RightLeg",
+        "parent": "RightUpLeg",
+        "role": "r.knee",
+        "local": [
+          0,
+          -0.4405510127544403,
+          0
+        ],
+        "bindWorld": [
+          -0.09000000357627869,
+          0.48772451281547546,
+          0
+        ],
+        "direct": 2112,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 4212,
+            "outside": 0,
+            "peak": 0.079175,
+            "distal": [
+              -0.09,
+              0.131747,
+              -0.0627684
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 4128,
+            "outside": 0,
+            "peak": 0.0248892,
+            "distal": [
+              -0.09,
+              0.1262555,
+              0
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 4212,
+            "outside": 0,
+            "peak": 0.077394,
+            "distal": [
+              -0.0272316,
+              0.131747,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "RightFoot",
+        "loaded": "RightFoot",
+        "parent": "RightLeg",
+        "role": "r.foot",
+        "local": [
+          0,
+          -0.36146901547908783,
+          0
+        ],
+        "bindWorld": [
+          -0.09000000357627869,
+          0.12625549733638763,
+          0
+        ],
+        "direct": 2112,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 2100,
+            "outside": 0,
+            "peak": 0.0261691,
+            "distal": [
+              -0.09,
+              0.0552035,
+              0.1194771
+            ]
+          },
+          {
+            "axis": "Y",
+            "moved": 2080,
+            "outside": 0,
+            "peak": 0.0248892,
+            "distal": [
+              -0.0674257,
+              0.0770299,
+              0.128025
+            ]
+          },
+          {
+            "axis": "Z",
+            "moved": 2100,
+            "outside": 0,
+            "peak": 0.0143858,
+            "distal": [
+              -0.0814521,
+              0.0777777,
+              0.13
+            ]
+          }
+        ]
+      },
+      {
+        "raw": "RightToeBase",
+        "loaded": "RightToeBase",
+        "parent": "RightFoot",
+        "role": "r.toe",
+        "local": [
+          0,
+          -0.04922559857368469,
+          0.12999999523162842
+        ],
+        "bindWorld": [
+          -0.09000000357627869,
+          0.07702989876270294,
+          0.12999999523162842
+        ],
+        "direct": 0,
+        "helper": false,
+        "twist": false,
+        "axes": [
+          {
+            "axis": "X",
+            "moved": 0,
+            "outside": 0,
+            "peak": 0,
+            "distal": null
+          },
+          {
+            "axis": "Y",
+            "moved": 0,
+            "outside": 0,
+            "peak": 0,
+            "distal": null
+          },
+          {
+            "axis": "Z",
+            "moved": 0,
+            "outside": 0,
+            "peak": 0,
+            "distal": null
+          }
+        ]
+      }
+    ],
+    "twist": 0,
+    "helper": 1,
+    "eligibility": {
+      "l.elbow": "probe-only",
+      "r.elbow": "probe-only",
+      "l.knee": "probe-only",
+      "l.thumb": "reject",
+      "r.thumb": "reject",
+      "unknown": "reject"
+    }
+  }
+}

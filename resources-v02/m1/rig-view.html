@@ -1,0 +1,65 @@
+<!doctype html><html lang="id"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Redscale · Gerak dan bobot</title>
+<style>body{background:#10151a;color:#eef4fa;font:14px system-ui;margin:20px auto;width:min(95%,1024px)}header,section{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:12px 0}b{color:#feb574;letter-spacing:2px}button,select,a{font:inherit;padding:9px;color:inherit;background:#20313e;border:1px solid #3b5263;border-radius:7px;cursor:pointer;text-decoration:none}canvas{background:#16222d;width:100%;border-radius:12px}input{accent-color:#ffad65;width:100%}output{font:13px monospace;color:#bbd2df}a{margin-left:auto}</style>
+<header><b>REDSCALE / M1</b><select id="source" aria-label="Gerak atau rig"></select><select id="axis" aria-label="Rotasi lokal"><option>X</option><option>Y</option><option>Z</option></select><button id="go">Putar</button><a href="index.html">Adegan ↗</a></header><canvas width="1024" height="500"></canvas><input type="range" min="0" value="0" aria-label="Frame"><section><output></output></section>
+<script>
+const data=/*data*/,g=document.querySelector('canvas').getContext('2d'),menu=document.querySelector('select'),bar=document.querySelector('input'),go=document.querySelector('button'),out=document.querySelector('output')
+const axis=document.querySelector('#axis');axis.onchange=()=>paint()
+const sources=[...Object.keys(data.motion),...Object.keys(data.rigs)]
+for(const k of sources)menu.add(new Option(data.motion[k]?k.slice(8,-4):'Bobot / '+k,k))
+const line=(a,b,c,w=2)=>{g.beginPath();g.moveTo(...a);g.lineTo(...b);g.lineWidth=w;g.strokeStyle=c;g.stroke()}
+function text(t,x,y,c='#d8e8f3'){g.fillStyle=c;g.font='14px monospace';g.fillText(t,x,y)}
+let playing=false,anchor=0
+function paint(){
+ const key=menu.value,m=data.motion[key],i=+bar.value
+ g.clearRect(0,0,1024,500)
+ if(!m){
+ const r=data.rigs[key]
+ for(const [j,role] of ['l.elbow','l.knee','l.thumb'].entries()){
+ const x=175+j*337,pivot=r.record.find(o=>o.role===role),cloud=r.cloud.clouds.find(o=>o.role===role&&o.axis===axis.value)
+ const mid=r.record.find(o=>o.role==='pelvis').bindWorld
+ const xy=([a,b,c])=>[x+142*(a-mid[0]+.43*(c-mid[2])),233-142*(b-mid[1]-.2*(c-mid[2]))]
+ text(role+'  /  +10° '+axis.value,x-125,32)
+ if(!pivot||!cloud){text('Tidak didukung',x-88,244,'#ffad65');continue}
+ for(const [color,pts] of [['#6e869a',r.cloud.base],['#ffae65',cloud.points]]){
+ g.fillStyle=color;for(const p of pts)g.fillRect(...xy(p),2,2)
+ }
+ const [cx,cy]=xy(pivot.bindWorld);g.strokeStyle='#7ef6ff';g.beginPath();g.arc(cx,cy,7,0,Math.PI*2);g.stroke()
+ if(cloud.rest&&cloud.distal){
+ const mid=cloud.rest.map((a,i)=>Math.round((cloud.distal[i]-a)*1000))
+ text('Δ XYZ '+mid.join(' / ')+' mm',x-128,415,'#78e0fd')
+ }
+ text(pivot.loaded,x-128,438);text(pivot.axes[axis.selectedIndex].moved+' vertex berubah',x-128,464,'#ffae65')
+ }
+ out.textContent='Abu = bind pose · oranye = permukaan bergerak · biru = pivot · proyeksi miring · 1 dari 4 vertex ditampilkan'
+ return
+ }
+ const r=m.rows[i],p=r.p
+ const xs=m.rows.map(o=>o.p.Hips[0]),zs=m.rows.map(o=>o.p.Hips[2])
+ const cx=(Math.max(...xs)+Math.min(...xs))/2,cz=(Math.max(...zs)+Math.min(...zs))/2
+ const scale=324/Math.max(1,Math.max(...xs)-Math.min(...xs),Math.max(...zs)-Math.min(...zs))
+ const map=([x,y,z])=>[821+(x-cx)*scale,240+(z-cz)*scale]
+ text('Lintasan XZ / dunia',668,30)
+ for(let n=1;n<m.count;n++)line(map(m.rows[n-1].p.Hips),map(m.rows[n].p.Hips),n<=i?'#ffad65':'#537080',3)
+ for(const [k,c] of [['body','#66dffc'],['head','#f6e875']]){
+ const pt=map(p.Hips);line(pt,[pt[0]+r[k][0]*42,pt[1]+r[k][2]*42],c,3)
+ }
+ for(const v of [0,1]){
+ const xy=([x,y,z])=>[157+v*312+174*(v?z-p.Hips[2]:x-p.Hips[0]),395-174*y]
+ text(v?'Samping / ZY':'Depan / XY',32+312*v,30)
+ line([15+v*312,395],[295+v*312,395],'#416071')
+ for(const [a,b] of m.links)line(xy(p[a]),xy(p[b]),b.startsWith('Left')?'#ffa85b':b.startsWith('Right')?'#68d6ff':'#edf0f5',4)
+ for(const side of r.support){const a=xy(p[side+'ToeBase']);line([a[0]-12,a[1]],[a[0]+12,a[1]],'#63ef9d',6)}
+ line(xy(p.Head),xy(p.Head.map((n,k)=>n+r.head[k]*.4)),'#f6e875',3)
+ }
+ text('Kiri oranye   /   kanan biru   /   tumpuan dugaan hijau   /   sumbu kepala kuning',24,452)
+ text('Kepala vs panggul '+r.angle.toFixed(1)+'°    •    lintasan '+m.total.toFixed(2)+' m    •    '+(r.support.join(' + ')||'tanpa label'),24,479)
+ out.textContent=key+' · f'+i+' / '+(m.count-1)+' · '+r.t.toFixed(3)+' s · skala 0,01 m per unit'
+}
+function stop(){playing=false;go.textContent='Putar'}
+menu.onchange=()=>{stop();const m=data.motion[menu.value];axis.hidden=!!m;bar.hidden=go.hidden=!m;bar.max=m?m.count-1:0;bar.value=m?m.peak:0;paint()}
+bar.oninput=()=>{stop();paint()}
+go.onclick=()=>{if(playing)return stop();playing=true;go.textContent='Jeda';if(+bar.value===+bar.max)bar.value=0;anchor=performance.now()-bar.value*1000*data.motion[menu.value].dt}
+function tick(t){if(playing){bar.value=Math.floor((t-anchor)/1000/data.motion[menu.value].dt);paint();if(+bar.value>=+bar.max)stop()}requestAnimationFrame(tick)}
+menu.onchange();tick(0)
+</script></html>
+
