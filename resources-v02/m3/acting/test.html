@@ -1,0 +1,65 @@
+<!doctype html><html lang="id"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Redscale · Ruang tonton</title>
+<style>
+*{box-sizing:border-box}body{background:#0d171b;color:#f6eedf;font:17px/1.5 system-ui;margin:0}main{width:min(91%,900px);margin:30px auto 72px}header{display:flex;justify-content:space-between;color:#90d1c7;border-bottom:1px solid #42565b;font:600 13px monospace;padding:14px 0}h1{font:normal clamp(29px,5vw,46px) Georgia}video{width:100%;max-height:58vh;background:#050509;border-radius:10px;display:block}p{color:#c5d6d8}label{display:block;margin:18px 0}textarea,input,select{padding:12px;background:#192a30;border:1px solid #516268;border-radius:7px;color:white;font:inherit;display:block;width:100%;margin-top:6px}a,button{display:inline-block;font:600 16px system-ui;background:#f8c682;border-radius:24px;padding:12px 24px;color:#11232e;text-decoration:none;border:0;cursor:pointer}button:disabled{opacity:.45}video[hidden]{display:none}
+</style>
+<main><header>REDSCALE / RUANG TONTON <span id="count"></span></header><section id="begin"><h1>Bandingkan akting karakter</h1>
+<p>Ada dua kelompok adegan, total lima cuplikan pendek. Tonton tiap cuplikan sekali dan catat kesanmu sebelum melihat yang berikutnya. Pilihan “tidak yakin” boleh. Tanpa nama dan tanpa unggahan.</p>
+<label>Apakah kamu pernah melihat salah satu adegan ini?<select id="prior"><option value="">Pilih</option><option>Belum</option><option>Sudah</option><option>Tidak yakin</option></select></label>
+<label>Suara untuk seluruh sesi<select id="mode"><option value="normal">Dengan suara</option><option value="silent">Tanpa suara</option></select></label>
+<button id="start" disabled>Mulai</button></section>
+<section hidden id="screen"><h1 id="title"></h1>
+<video playsinline preload="metadata" disablepictureinpicture></video>
+<button id="watch" style="margin-top:16px">Putar cuplikan</button>
+<p id="message"></p>
+<form hidden id="item">
+<label>Apa yang terjadi dan siapa yang bereaksi?<textarea name="event" required></textarea></label>
+<label>Menurutmu, apa yang dirasakan tokoh di awal dan akhir? Gerakan apa yang membuatmu berpikir begitu?<textarea required name="emotion"></textarea></label>
+<label>Seberapa alami gerak tokohnya?<select name="rating" required><option value="">Pilih</option><option>1 · Sangat kaku</option><option>2 · Agak kaku</option><option>3 · Di tengah</option><option>4 · Cukup alami</option><option>5 · Sangat alami</option><option>Tidak bisa menilai</option></select></label>
+<label>Gerakan atau bagian cerita yang membingungkan, jika ada<input name="unclear"></label>
+<label>Suara yang terdengar<select name="sound" required><option value="">Pilih</option><option>Jelas</option><option>Kurang jelas</option><option>Tidak terdengar</option></select></label>
+<button>Catat dan lanjut</button></form>
+<form id="pick" hidden><label>Versi mana yang gerakannya paling meyakinkan?<select name="choice" required></select></label><label>Apa alasannya? Sebutkan momen atau detik jika ingat.<textarea name="why" required></textarea></label><button>Lanjut</button></form></section>
+<section hidden id="done"><h1>Terima kasih.</h1><p>Simpan satu berkas jawaban di perangkat ini. Berikan izin terpisah jika hasil boleh dibaca untuk evaluasi.</p><a download>Unduh jawaban</a></section></main>
+<script>
+const $=s=>document.querySelector(s),v=$('video'),random=()=>crypto.getRandomValues(new Uint32Array(1))[0]/4294967296
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+const groups=shuffle([shuffle(['../direction/media/giant.mp4','media/giant.mp4','media/fear.mp4']),shuffle(['../direction/media/gate.mp4','media/gate.mp4'])])
+let g=0,n=0
+const session={test:'acting-01',answers:[],preferences:[]}
+const code=()=>String.fromCharCode(65+n),fields=f=>Object.fromEntries(new FormData(f))
+$('#prior').onchange=()=>$('#start').disabled=!$('#prior').value
+$('#start').onclick=()=>{
+ session.prior=$('#prior').value;session.mode=$('#mode').value
+ $('#begin').hidden=true;$('#screen').hidden=false;show()
+}
+function show(){
+ $('#count').textContent='Kelompok '+(g+1)+' / 2'
+ $('#title').textContent='Cuplikan '+code()+' · '+(n+1)+' dari '+groups[g].length
+ v.muted=session.mode==='silent';v.src=groups[g][n];v.hidden=false
+ $('#watch').hidden=false;$('#watch').disabled=false;$('#message').textContent='Tekan putar saat siap.'
+ window.scrollTo(0,0)
+}
+$('#watch').onclick=async()=>{
+ $('#watch').disabled=true
+ try{await v.play();$('#watch').hidden=true;$('#message').textContent=''}catch{$('#watch').disabled=false;$('#message').textContent='Gagal memutar. Cek folder media dan coba lagi.'}
+}
+v.onended=()=>{$('#item').hidden=false;$('#message').textContent='Tuliskan kesan pertama. Tidak ada jawaban wajib benar.'}
+$('#item').onsubmit=e=>{
+ e.preventDefault();if(!v.ended||e.target.hidden)return
+ session.answers.push({group:g+1,code:code(),clip:groups[g][n],...fields(e.target)})
+ e.target.reset();e.target.hidden=true;v.hidden=true
+ if(++n<groups[g].length)return show()
+ $('#pick').hidden=false;$('#message').textContent='';$('#title').textContent='Bandingkan kelompok ini'
+ $('#pick select').replaceChildren(new Option('Pilih',''),...['A','B','C'].slice(0,n).concat(['Seri','Semua kurang meyakinkan','Tidak bisa menilai']).map(x=>new Option(x,x)))
+ window.scrollTo(0,0)
+}
+$('#pick').onsubmit=e=>{
+ e.preventDefault();if(e.target.hidden)return
+ session.preferences.push({group:g+1,...fields(e.target)})
+ e.target.reset();e.target.hidden=true;n=0
+ if(++g<groups.length)return show()
+ $('#screen').hidden=true;$('#done').hidden=false
+ $('a').download='Akting-'+crypto.randomUUID()+'.json'
+ $('a').href=URL.createObjectURL(new Blob([JSON.stringify(session,null,2)],{type:'application/json'}))
+}
+</script></html>

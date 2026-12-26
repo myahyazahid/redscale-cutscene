@@ -1,0 +1,2274 @@
+{
+  "version": "159.0.4402.78",
+  "build": "97e7de933c08468d95ed1c0a8decb260c7ec990bd70ce08da807966c4fd6f4d9",
+  "spans": [
+    {
+      "frame": 102,
+      "t": 1515.3999999985099,
+      "draws": 24,
+      "tris": 5358,
+      "shot": "listen"
+    },
+    {
+      "frame": 103,
+      "t": 1551.2999999970198,
+      "draws": 24,
+      "tris": 5358,
+      "shot": "listen"
+    },
+    {
+      "frame": 104,
+      "t": 1579.5,
+      "draws": 24,
+      "tris": 5358,
+      "shot": "listen"
+    },
+    {
+      "frame": 105,
+      "t": 1614.7999999970198,
+      "draws": 24,
+      "tris": 5358,
+      "shot": "listen"
+    },
+    {
+      "frame": 106,
+      "t": 1648.0999999940395,
+      "draws": 24,
+      "tris": 5358,
+      "shot": "listen"
+    },
+    {
+      "frame": 107,
+      "t": 1683.5,
+      "draws": 24,
+      "tris": 5358,
+      "shot": "listen"
+    },
+    {
+      "frame": 108,
+      "t": 1711.5999999940395,
+      "draws": 24,
+      "tris": 5358,
+      "shot": "listen"
+    },
+    {
+      "frame": 109,
+      "t": 1745.7999999970198,
+      "draws": 24,
+      "tris": 5358,
+      "shot": "listen"
+    },
+    {
+      "frame": 110,
+      "t": 1780.0999999940395,
+      "draws": 24,
+      "tris": 5358,
+      "shot": "listen"
+    },
+    {
+      "frame": 111,
+      "t": 1814,
+      "draws": 24,
+      "tris": 5358,
+      "shot": "listen"
+    },
+    {
+      "frame": 112,
+      "t": 1849.2999999970198,
+      "draws": 24,
+      "tris": 5358,
+      "shot": "listen"
+    },
+    {
+      "frame": 113,
+      "t": 1885.1999999955297,
+      "draws": 24,
+      "tris": 5358,
+      "shot": "listen"
+    },
+    {
+      "frame": 114,
+      "t": 1912.2999999970198,
+      "draws": 24,
+      "tris": 5358,
+      "shot": "listen"
+    },
+    {
+      "frame": 115,
+      "t": 1947.3999999985099,
+      "draws": 24,
+      "tris": 5358,
+      "shot": "listen"
+    },
+    {
+      "frame": 116,
+      "t": 1981.2999999970198,
+      "draws": 24,
+      "tris": 5358,
+      "shot": "listen"
+    },
+    {
+      "frame": 117,
+      "t": 2015.6999999955297,
+      "draws": 24,
+      "tris": 5358,
+      "shot": "listen"
+    },
+    {
+      "frame": 118,
+      "t": 2044.7999999970198,
+      "draws": 24,
+      "tris": 5358,
+      "shot": "listen"
+    },
+    {
+      "frame": 119,
+      "t": 2078.2999999970198,
+      "draws": 24,
+      "tris": 5358,
+      "shot": "listen"
+    },
+    {
+      "frame": 120,
+      "t": 2113.7999999970198,
+      "draws": 24,
+      "tris": 5358,
+      "shot": "listen"
+    },
+    {
+      "frame": 121,
+      "t": 2150.1999999955297,
+      "draws": 24,
+      "tris": 5358,
+      "shot": "listen"
+    },
+    {
+      "frame": 122,
+      "t": 2182.89999999851,
+      "draws": 24,
+      "tris": 5358,
+      "shot": "listen"
+    },
+    {
+      "frame": 123,
+      "t": 2217,
+      "draws": 24,
+      "tris": 5358,
+      "shot": "listen"
+    },
+    {
+      "frame": 124,
+      "t": 2245,
+      "draws": 24,
+      "tris": 5358,
+      "shot": "listen"
+    },
+    {
+      "frame": 125,
+      "t": 2279.2999999970198,
+      "draws": 24,
+      "tris": 5358,
+      "shot": "listen"
+    },
+    {
+      "frame": 126,
+      "t": 2313.89999999851,
+      "draws": 24,
+      "tris": 5358,
+      "shot": "listen"
+    },
+    {
+      "frame": 127,
+      "t": 2349,
+      "draws": 24,
+      "tris": 5358,
+      "shot": "listen"
+    },
+    {
+      "frame": 128,
+      "t": 2384.89999999851,
+      "draws": 24,
+      "tris": 5358,
+      "shot": "listen"
+    },
+    {
+      "frame": 129,
+      "t": 2411.0999999940395,
+      "draws": 24,
+      "tris": 5358,
+      "shot": "listen"
+    },
+    {
+      "frame": 130,
+      "t": 2446.39999999851,
+      "draws": 24,
+      "tris": 5358,
+      "shot": "listen"
+    },
+    {
+      "frame": 131,
+      "t": 2481.39999999851,
+      "draws": 24,
+      "tris": 5358,
+      "shot": "listen"
+    },
+    {
+      "frame": 132,
+      "t": 2516,
+      "draws": 24,
+      "tris": 5358,
+      "shot": "listen"
+    },
+    {
+      "frame": 133,
+      "t": 2550.89999999851,
+      "draws": 24,
+      "tris": 5358,
+      "shot": "listen"
+    },
+    {
+      "frame": 134,
+      "t": 2578.2999999970198,
+      "draws": 24,
+      "tris": 5358,
+      "shot": "listen"
+    },
+    {
+      "frame": 135,
+      "t": 2612.6999999955297,
+      "draws": 24,
+      "tris": 5358,
+      "shot": "listen"
+    },
+    {
+      "frame": 136,
+      "t": 2648.0999999940395,
+      "draws": 24,
+      "tris": 5358,
+      "shot": "listen"
+    },
+    {
+      "frame": 137,
+      "t": 2681.6999999955297,
+      "draws": 24,
+      "tris": 5358,
+      "shot": "listen"
+    },
+    {
+      "frame": 138,
+      "t": 2717,
+      "draws": 24,
+      "tris": 5358,
+      "shot": "listen"
+    },
+    {
+      "frame": 139,
+      "t": 2744.5,
+      "draws": 24,
+      "tris": 5358,
+      "shot": "listen"
+    },
+    {
+      "frame": 140,
+      "t": 2779.0999999940395,
+      "draws": 24,
+      "tris": 5358,
+      "shot": "listen"
+    },
+    {
+      "frame": 141,
+      "t": 2814.5999999940395,
+      "draws": 24,
+      "tris": 5358,
+      "shot": "listen"
+    },
+    {
+      "frame": 142,
+      "t": 2851.89999999851,
+      "draws": 24,
+      "tris": 5358,
+      "shot": "listen"
+    },
+    {
+      "frame": 143,
+      "t": 2884.5,
+      "draws": 24,
+      "tris": 5358,
+      "shot": "listen"
+    },
+    {
+      "frame": 144,
+      "t": 2911.2999999970198,
+      "draws": 24,
+      "tris": 5358,
+      "shot": "listen"
+    },
+    {
+      "frame": 145,
+      "t": 2947,
+      "draws": 24,
+      "tris": 5358,
+      "shot": "listen"
+    },
+    {
+      "frame": 146,
+      "t": 2980.7999999970198,
+      "draws": 24,
+      "tris": 5358,
+      "shot": "listen"
+    },
+    {
+      "frame": 147,
+      "t": 3016,
+      "draws": 24,
+      "tris": 5358,
+      "shot": "listen"
+    },
+    {
+      "frame": 148,
+      "t": 3050.5999999940395,
+      "draws": 24,
+      "tris": 5358,
+      "shot": "listen"
+    },
+    {
+      "frame": 149,
+      "t": 3078.1999999955297,
+      "draws": 24,
+      "tris": 5358,
+      "shot": "listen"
+    },
+    {
+      "frame": 150,
+      "t": 3113.1999999955297,
+      "draws": 24,
+      "tris": 5358,
+      "shot": "listen"
+    },
+    {
+      "frame": 151,
+      "t": 3148.5,
+      "draws": 24,
+      "tris": 5358,
+      "shot": "listen"
+    },
+    {
+      "frame": 152,
+      "t": 3183,
+      "draws": 24,
+      "tris": 5358,
+      "shot": "listen"
+    },
+    {
+      "frame": 153,
+      "t": 3217.7999999970198,
+      "draws": 24,
+      "tris": 5358,
+      "shot": "listen"
+    },
+    {
+      "frame": 154,
+      "t": 3244.7999999970198,
+      "draws": 24,
+      "tris": 5358,
+      "shot": "listen"
+    },
+    {
+      "frame": 155,
+      "t": 3279.1999999955297,
+      "draws": 24,
+      "tris": 5358,
+      "shot": "listen"
+    },
+    {
+      "frame": 156,
+      "t": 3314,
+      "draws": 24,
+      "tris": 5358,
+      "shot": "listen"
+    },
+    {
+      "frame": 157,
+      "t": 3350.0999999940395,
+      "draws": 24,
+      "tris": 5358,
+      "shot": "listen"
+    },
+    {
+      "frame": 158,
+      "t": 3383.5999999940395,
+      "draws": 24,
+      "tris": 5358,
+      "shot": "listen"
+    },
+    {
+      "frame": 159,
+      "t": 3411.5,
+      "draws": 24,
+      "tris": 5358,
+      "shot": "listen"
+    },
+    {
+      "frame": 160,
+      "t": 3445.5,
+      "draws": 24,
+      "tris": 5358,
+      "shot": "listen"
+    },
+    {
+      "frame": 161,
+      "t": 3480.7999999970198,
+      "draws": 24,
+      "tris": 5358,
+      "shot": "listen"
+    },
+    {
+      "frame": 162,
+      "t": 3515.5,
+      "draws": 24,
+      "tris": 5358,
+      "shot": "listen"
+    },
+    {
+      "frame": 163,
+      "t": 3550,
+      "draws": 24,
+      "tris": 5358,
+      "shot": "listen"
+    },
+    {
+      "frame": 164,
+      "t": 3578.5,
+      "draws": 24,
+      "tris": 5358,
+      "shot": "listen"
+    },
+    {
+      "frame": 165,
+      "t": 3612.39999999851,
+      "draws": 24,
+      "tris": 5358,
+      "shot": "listen"
+    }
+  ],
+  "stalls": [],
+  "tally": {
+    "DirectRenderer::DrawFrame": 64,
+    "DirectRenderer::DrawFrame ProcessForOverlays": 64,
+    "SkiaRenderer::SwapBuffers": 64,
+    "SkiaOutputSurfaceImplOnGpu::SwapBuffers": 64,
+    "PipelineReporter": 640,
+    "EndActivateToSubmitCompositorFrame": 130,
+    "SubmitCompositorFrameToPresentationCompositorFrame": 130,
+    "SwapEndToPresentationCompositorFrame": 130,
+    "WaitForPresentation": 64
+  },
+  "marks": [
+    [
+      "door-102",
+      0
+    ],
+    [
+      "door-103",
+      35.846
+    ],
+    [
+      "door-104",
+      64.075
+    ],
+    [
+      "door-105",
+      99.466
+    ],
+    [
+      "door-106",
+      132.629
+    ],
+    [
+      "door-107",
+      168.123
+    ],
+    [
+      "door-108",
+      196.242
+    ],
+    [
+      "door-109",
+      230.379
+    ],
+    [
+      "door-110",
+      264.721
+    ],
+    [
+      "door-111",
+      298.688
+    ],
+    [
+      "door-112",
+      333.945
+    ],
+    [
+      "door-113",
+      369.782
+    ],
+    [
+      "door-114",
+      396.938
+    ],
+    [
+      "door-115",
+      431.958
+    ],
+    [
+      "door-116",
+      465.848
+    ],
+    [
+      "door-117",
+      500.26
+    ],
+    [
+      "door-118",
+      529.439
+    ],
+    [
+      "door-119",
+      562.904
+    ],
+    [
+      "door-120",
+      598.373
+    ],
+    [
+      "door-121",
+      634.777
+    ],
+    [
+      "door-122",
+      667.399
+    ],
+    [
+      "door-123",
+      701.548
+    ],
+    [
+      "door-124",
+      729.548
+    ],
+    [
+      "door-125",
+      763.872
+    ],
+    [
+      "door-126",
+      798.463
+    ],
+    [
+      "door-127",
+      833.556
+    ],
+    [
+      "door-128",
+      869.465
+    ],
+    [
+      "door-129",
+      895.736
+    ],
+    [
+      "door-130",
+      931.024
+    ],
+    [
+      "door-131",
+      966.015
+    ],
+    [
+      "door-132",
+      1000.531
+    ],
+    [
+      "door-133",
+      1035.394
+    ],
+    [
+      "door-134",
+      1062.818
+    ],
+    [
+      "door-135",
+      1097.307
+    ],
+    [
+      "door-136",
+      1132.608
+    ],
+    [
+      "door-137",
+      1166.336
+    ],
+    [
+      "door-138",
+      1201.645
+    ],
+    [
+      "door-139",
+      1229.128
+    ],
+    [
+      "door-140",
+      1263.727
+    ],
+    [
+      "door-141",
+      1299.162
+    ],
+    [
+      "door-142",
+      1336.434
+    ],
+    [
+      "door-143",
+      1369.128
+    ],
+    [
+      "door-144",
+      1395.848
+    ],
+    [
+      "door-145",
+      1431.598
+    ],
+    [
+      "door-146",
+      1465.392
+    ],
+    [
+      "door-147",
+      1500.614
+    ],
+    [
+      "door-148",
+      1535.185
+    ],
+    [
+      "door-149",
+      1562.756
+    ],
+    [
+      "door-150",
+      1597.799
+    ],
+    [
+      "door-151",
+      1633.096
+    ],
+    [
+      "door-152",
+      1667.58
+    ],
+    [
+      "door-153",
+      1702.391
+    ],
+    [
+      "door-154",
+      1729.392
+    ],
+    [
+      "door-155",
+      1763.704
+    ],
+    [
+      "door-156",
+      1798.588
+    ],
+    [
+      "door-157",
+      1834.633
+    ],
+    [
+      "door-158",
+      1868.229
+    ],
+    [
+      "door-159",
+      1896.081
+    ],
+    [
+      "door-160",
+      1930.186
+    ],
+    [
+      "door-161",
+      1965.468
+    ],
+    [
+      "door-162",
+      2000.139
+    ],
+    [
+      "door-163",
+      2034.652
+    ],
+    [
+      "door-164",
+      2062.992
+    ],
+    [
+      "door-165",
+      2097.02
+    ]
+  ],
+  "trace": [
+    [
+      "Display::DrawAndSwap",
+      "X",
+      1.716,
+      0.258
+    ],
+    [
+      "Display::DrawAndSwap",
+      "X",
+      37.266,
+      0.215
+    ],
+    [
+      "Display::DrawAndSwap",
+      "X",
+      65.48,
+      0.195
+    ],
+    [
+      "Display::DrawAndSwap",
+      "X",
+      101.952,
+      0.315
+    ],
+    [
+      "Display::DrawAndSwap",
+      "X",
+      133.717,
+      0.207
+    ],
+    [
+      "Display::DrawAndSwap",
+      "X",
+      169.281,
+      0.127
+    ],
+    [
+      "Display::DrawAndSwap",
+      "X",
+      197.849,
+      0.381
+    ],
+    [
+      "Display::DrawAndSwap",
+      "X",
+      231.835,
+      0.29
+    ],
+    [
+      "Display::DrawAndSwap",
+      "X",
+      266.027,
+      0.249
+    ],
+    [
+      "Display::DrawAndSwap",
+      "X",
+      299.708,
+      0.156
+    ],
+    [
+      "Display::DrawAndSwap",
+      "X",
+      334.855,
+      0.18
+    ],
+    [
+      "Display::DrawAndSwap",
+      "X",
+      371.958,
+      0.206
+    ],
+    [
+      "Display::DrawAndSwap",
+      "X",
+      398.017,
+      0.15
+    ],
+    [
+      "Display::DrawAndSwap",
+      "X",
+      434.221,
+      0.509
+    ],
+    [
+      "Display::DrawAndSwap",
+      "X",
+      467.215,
+      0.239
+    ],
+    [
+      "Display::DrawAndSwap",
+      "X",
+      501.652,
+      0.145
+    ],
+    [
+      "Display::DrawAndSwap",
+      "X",
+      530.75,
+      0.212
+    ],
+    [
+      "Display::DrawAndSwap",
+      "X",
+      564.579,
+      0.464
+    ],
+    [
+      "Display::DrawAndSwap",
+      "X",
+      599.304,
+      0.127
+    ],
+    [
+      "Display::DrawAndSwap",
+      "X",
+      635.715,
+      0.147
+    ],
+    [
+      "Display::DrawAndSwap",
+      "X",
+      669.01,
+      0.142
+    ],
+    [
+      "Display::DrawAndSwap",
+      "X",
+      702.709,
+      0.197
+    ],
+    [
+      "Display::DrawAndSwap",
+      "X",
+      730.797,
+      0.157
+    ],
+    [
+      "Display::DrawAndSwap",
+      "X",
+      765.474,
+      0.166
+    ],
+    [
+      "Display::DrawAndSwap",
+      "X",
+      799.779,
+      0.194
+    ],
+    [
+      "Display::DrawAndSwap",
+      "X",
+      834.904,
+      0.176
+    ],
+    [
+      "Display::DrawAndSwap",
+      "X",
+      871.333,
+      0.314
+    ],
+    [
+      "Display::DrawAndSwap",
+      "X",
+      896.781,
+      0.214
+    ],
+    [
+      "Display::DrawAndSwap",
+      "X",
+      932.332,
+      0.19
+    ],
+    [
+      "Display::DrawAndSwap",
+      "X",
+      967.557,
+      0.174
+    ],
+    [
+      "Display::DrawAndSwap",
+      "X",
+      1001.962,
+      0.406
+    ],
+    [
+      "Display::DrawAndSwap",
+      "X",
+      1037.163,
+      0.307
+    ],
+    [
+      "Display::DrawAndSwap",
+      "X",
+      1064.419,
+      0.34
+    ],
+    [
+      "Display::DrawAndSwap",
+      "X",
+      1098.784,
+      0.176
+    ],
+    [
+      "Display::DrawAndSwap",
+      "X",
+      1134.137,
+      0.131
+    ],
+    [
+      "Display::DrawAndSwap",
+      "X",
+      1167.542,
+      0.159
+    ],
+    [
+      "Display::DrawAndSwap",
+      "X",
+      1203.26,
+      0.281
+    ],
+    [
+      "Display::DrawAndSwap",
+      "X",
+      1230.028,
+      0.121
+    ],
+    [
+      "Display::DrawAndSwap",
+      "X",
+      1265.025,
+      0.331
+    ],
+    [
+      "Display::DrawAndSwap",
+      "X",
+      1300.944,
+      0.215
+    ],
+    [
+      "Display::DrawAndSwap",
+      "X",
+      1338.638,
+      0.268
+    ],
+    [
+      "Display::DrawAndSwap",
+      "X",
+      1371.511,
+      0.488
+    ],
+    [
+      "Display::DrawAndSwap",
+      "X",
+      1397.155,
+      0.399
+    ],
+    [
+      "Display::DrawAndSwap",
+      "X",
+      1433.018,
+      0.13
+    ],
+    [
+      "Display::DrawAndSwap",
+      "X",
+      1466.54,
+      0.331
+    ],
+    [
+      "Display::DrawAndSwap",
+      "X",
+      1502.508,
+      0.366
+    ],
+    [
+      "Display::DrawAndSwap",
+      "X",
+      1536.741,
+      0.185
+    ],
+    [
+      "Display::DrawAndSwap",
+      "X",
+      1564.262,
+      0.354
+    ],
+    [
+      "Display::DrawAndSwap",
+      "X",
+      1599.322,
+      0.203
+    ],
+    [
+      "Display::DrawAndSwap",
+      "X",
+      1635.019,
+      0.222
+    ],
+    [
+      "Display::DrawAndSwap",
+      "X",
+      1668.844,
+      0.305
+    ],
+    [
+      "Display::DrawAndSwap",
+      "X",
+      1704.957,
+      0.437
+    ],
+    [
+      "Display::DrawAndSwap",
+      "X",
+      1730.997,
+      0.125
+    ],
+    [
+      "Display::DrawAndSwap",
+      "X",
+      1765.58,
+      0.166
+    ],
+    [
+      "Display::DrawAndSwap",
+      "X",
+      1799.657,
+      0.258
+    ],
+    [
+      "Display::DrawAndSwap",
+      "X",
+      1835.953,
+      0.159
+    ],
+    [
+      "Display::DrawAndSwap",
+      "X",
+      1869.516,
+      0.203
+    ],
+    [
+      "Display::DrawAndSwap",
+      "X",
+      1897.581,
+      0.348
+    ],
+    [
+      "Display::DrawAndSwap",
+      "X",
+      1931.126,
+      0.174
+    ],
+    [
+      "Display::DrawAndSwap",
+      "X",
+      1966.967,
+      0.277
+    ],
+    [
+      "Display::DrawAndSwap",
+      "X",
+      2001.542,
+      0.192
+    ],
+    [
+      "Display::DrawAndSwap",
+      "X",
+      2036.22,
+      0.375
+    ],
+    [
+      "Display::DrawAndSwap",
+      "X",
+      2064.906,
+      0.199
+    ],
+    [
+      "Display::DrawAndSwap",
+      "X",
+      2100.116,
+      0.189
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "b",
+      -20.61,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "b",
+      -20.61,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "e",
+      -14.765,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "e",
+      -14.765,
+      null
+    ],
+    [
+      "WaitForPresentation",
+      "n",
+      2.725,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "b",
+      2.725,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "e",
+      6.61,
+      null
+    ],
+    [
+      "WaitForPresentation",
+      "n",
+      38.347,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "b",
+      38.347,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "e",
+      40.863,
+      null
+    ],
+    [
+      "WaitForPresentation",
+      "n",
+      66.302,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "b",
+      66.302,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "e",
+      68.645,
+      null
+    ],
+    [
+      "WaitForPresentation",
+      "n",
+      103.629,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "b",
+      103.629,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "e",
+      103.641,
+      null
+    ],
+    [
+      "WaitForPresentation",
+      "n",
+      134.59,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "b",
+      134.59,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "e",
+      138.118,
+      null
+    ],
+    [
+      "WaitForPresentation",
+      "n",
+      169.677,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "b",
+      169.677,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "e",
+      173.05,
+      null
+    ],
+    [
+      "WaitForPresentation",
+      "n",
+      198.717,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "b",
+      198.717,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "e",
+      200.513,
+      null
+    ],
+    [
+      "WaitForPresentation",
+      "n",
+      232.693,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "b",
+      232.693,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "e",
+      235.226,
+      null
+    ],
+    [
+      "WaitForPresentation",
+      "n",
+      266.86,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "b",
+      266.86,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "e",
+      269.934,
+      null
+    ],
+    [
+      "WaitForPresentation",
+      "n",
+      300.647,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "b",
+      300.647,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "e",
+      304.674,
+      null
+    ],
+    [
+      "WaitForPresentation",
+      "n",
+      335.574,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "b",
+      335.574,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "e",
+      339.799,
+      null
+    ],
+    [
+      "WaitForPresentation",
+      "n",
+      372.986,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "b",
+      372.986,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "e",
+      374.108,
+      null
+    ],
+    [
+      "WaitForPresentation",
+      "n",
+      398.577,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "b",
+      398.577,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "e",
+      402.032,
+      null
+    ],
+    [
+      "WaitForPresentation",
+      "n",
+      435.314,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "b",
+      435.314,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "e",
+      436.756,
+      null
+    ],
+    [
+      "WaitForPresentation",
+      "n",
+      468.572,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "b",
+      468.572,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "e",
+      471.392,
+      null
+    ],
+    [
+      "WaitForPresentation",
+      "n",
+      502.201,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "b",
+      502.201,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "e",
+      506.205,
+      null
+    ],
+    [
+      "WaitForPresentation",
+      "n",
+      532.13,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "b",
+      532.13,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "e",
+      533.875,
+      null
+    ],
+    [
+      "WaitForPresentation",
+      "n",
+      565.502,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "b",
+      565.502,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "e",
+      568.644,
+      null
+    ],
+    [
+      "WaitForPresentation",
+      "n",
+      599.751,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "b",
+      599.751,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "e",
+      603.234,
+      null
+    ],
+    [
+      "WaitForPresentation",
+      "n",
+      636.469,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "b",
+      636.469,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "e",
+      637.887,
+      null
+    ],
+    [
+      "WaitForPresentation",
+      "n",
+      669.783,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "b",
+      669.783,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "e",
+      673.186,
+      null
+    ],
+    [
+      "WaitForPresentation",
+      "n",
+      703.742,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "b",
+      703.742,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "e",
+      707.335,
+      null
+    ],
+    [
+      "WaitForPresentation",
+      "n",
+      731.544,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "b",
+      731.544,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "e",
+      735.096,
+      null
+    ],
+    [
+      "WaitForPresentation",
+      "n",
+      766.117,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "b",
+      766.117,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "e",
+      769.936,
+      null
+    ],
+    [
+      "WaitForPresentation",
+      "n",
+      800.948,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "b",
+      800.948,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "e",
+      804.687,
+      null
+    ],
+    [
+      "WaitForPresentation",
+      "n",
+      836.321,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "b",
+      836.321,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "e",
+      839.284,
+      null
+    ],
+    [
+      "WaitForPresentation",
+      "n",
+      872.397,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "b",
+      872.397,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "e",
+      874.108,
+      null
+    ],
+    [
+      "WaitForPresentation",
+      "n",
+      897.466,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "b",
+      897.466,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "e",
+      901.901,
+      null
+    ],
+    [
+      "WaitForPresentation",
+      "n",
+      933.447,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "b",
+      933.447,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "e",
+      936.752,
+      null
+    ],
+    [
+      "WaitForPresentation",
+      "n",
+      968.494,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "b",
+      968.494,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "e",
+      971.224,
+      null
+    ],
+    [
+      "WaitForPresentation",
+      "n",
+      1003.657,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "b",
+      1003.657,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "e",
+      1006.011,
+      null
+    ],
+    [
+      "WaitForPresentation",
+      "n",
+      1038.161,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "b",
+      1038.161,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "e",
+      1040.817,
+      null
+    ],
+    [
+      "WaitForPresentation",
+      "n",
+      1065.611,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "b",
+      1065.611,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "e",
+      1068.529,
+      null
+    ],
+    [
+      "WaitForPresentation",
+      "n",
+      1099.372,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "b",
+      1099.372,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "e",
+      1103.477,
+      null
+    ],
+    [
+      "WaitForPresentation",
+      "n",
+      1134.867,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "b",
+      1134.867,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "e",
+      1138.005,
+      null
+    ],
+    [
+      "WaitForPresentation",
+      "n",
+      1168.32,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "b",
+      1168.32,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "e",
+      1172.679,
+      null
+    ],
+    [
+      "WaitForPresentation",
+      "n",
+      1204.22,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "b",
+      1204.22,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "e",
+      1207.253,
+      null
+    ],
+    [
+      "WaitForPresentation",
+      "n",
+      1230.668,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "b",
+      1230.668,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "e",
+      1235.103,
+      null
+    ],
+    [
+      "WaitForPresentation",
+      "n",
+      1266.005,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "b",
+      1266.005,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "e",
+      1269.864,
+      null
+    ],
+    [
+      "WaitForPresentation",
+      "n",
+      1302.117,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "b",
+      1302.117,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "e",
+      1304.469,
+      null
+    ],
+    [
+      "WaitForPresentation",
+      "n",
+      1339.434,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "b",
+      1339.434,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "e",
+      1346.402,
+      null
+    ],
+    [
+      "WaitForPresentation",
+      "n",
+      1372.39,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "b",
+      1372.39,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "e",
+      1373.944,
+      null
+    ],
+    [
+      "WaitForPresentation",
+      "n",
+      1398.177,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "b",
+      1398.177,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "e",
+      1401.794,
+      null
+    ],
+    [
+      "WaitForPresentation",
+      "n",
+      1433.471,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "b",
+      1433.471,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "e",
+      1436.772,
+      null
+    ],
+    [
+      "WaitForPresentation",
+      "n",
+      1467.899,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "b",
+      1467.899,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "e",
+      1471.25,
+      null
+    ],
+    [
+      "WaitForPresentation",
+      "n",
+      1503.627,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "b",
+      1503.627,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "e",
+      1506.038,
+      null
+    ],
+    [
+      "WaitForPresentation",
+      "n",
+      1537.913,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "b",
+      1537.913,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "e",
+      1540.681,
+      null
+    ],
+    [
+      "WaitForPresentation",
+      "n",
+      1565.002,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "b",
+      1565.002,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "e",
+      1568.511,
+      null
+    ],
+    [
+      "WaitForPresentation",
+      "n",
+      1600.025,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "b",
+      1600.025,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "e",
+      1603.273,
+      null
+    ],
+    [
+      "WaitForPresentation",
+      "n",
+      1635.765,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "b",
+      1635.765,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "e",
+      1637.768,
+      null
+    ],
+    [
+      "WaitForPresentation",
+      "n",
+      1670.274,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "b",
+      1670.274,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "e",
+      1672.648,
+      null
+    ],
+    [
+      "WaitForPresentation",
+      "n",
+      1706.302,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "b",
+      1706.302,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "e",
+      1707.266,
+      null
+    ],
+    [
+      "WaitForPresentation",
+      "n",
+      1732.303,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "b",
+      1732.303,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "e",
+      1735.092,
+      null
+    ],
+    [
+      "WaitForPresentation",
+      "n",
+      1766.652,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "b",
+      1766.652,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "e",
+      1769.685,
+      null
+    ],
+    [
+      "WaitForPresentation",
+      "n",
+      1800.282,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "b",
+      1800.282,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "e",
+      1804.409,
+      null
+    ],
+    [
+      "WaitForPresentation",
+      "n",
+      1836.517,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "b",
+      1836.517,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "e",
+      1839.291,
+      null
+    ],
+    [
+      "WaitForPresentation",
+      "n",
+      1870.101,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "b",
+      1870.101,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "e",
+      1873.986,
+      null
+    ],
+    [
+      "WaitForPresentation",
+      "n",
+      1898.314,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "b",
+      1898.314,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "e",
+      1901.882,
+      null
+    ],
+    [
+      "WaitForPresentation",
+      "n",
+      1932.543,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "b",
+      1932.543,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "e",
+      1936.331,
+      null
+    ],
+    [
+      "WaitForPresentation",
+      "n",
+      1967.816,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "b",
+      1967.816,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "e",
+      1971.074,
+      null
+    ],
+    [
+      "WaitForPresentation",
+      "n",
+      2002.642,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "b",
+      2002.642,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "e",
+      2005.829,
+      null
+    ],
+    [
+      "WaitForPresentation",
+      "n",
+      2037.164,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "b",
+      2037.164,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "e",
+      2040.583,
+      null
+    ],
+    [
+      "WaitForPresentation",
+      "n",
+      2065.89,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "b",
+      2065.89,
+      null
+    ],
+    [
+      "SwapEndToPresentationCompositorFrame",
+      "e",
+      2068.462,
+      null
+    ],
+    [
+      "WaitForPresentation",
+      "n",
+      2100.622,
+      null
+    ]
+  ]
+}

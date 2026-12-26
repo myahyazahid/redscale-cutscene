@@ -1,0 +1,122 @@
+{
+  "reports": [
+    {
+      "file": "media/table.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 540,
+      "r_frame_rate": "30/1",
+      "duration": "6.000000",
+      "nb_frames": "180",
+      "side_data_list": [
+        {}
+      ],
+      "sha256": "a24ba2f004064252a8f9e78dd2eccdf258fcc951309387d68a65c8ce1aca60df"
+    },
+    {
+      "file": "media/close.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 540,
+      "r_frame_rate": "30/1",
+      "duration": "6.000000",
+      "nb_frames": "180",
+      "side_data_list": [
+        {}
+      ],
+      "sha256": "3cd1465bd891ad92c3e151f228708fc33e873ad93bc6e4bcc86ac6d0d53078d6"
+    },
+    {
+      "file": "media/zones.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 540,
+      "r_frame_rate": "30/1",
+      "duration": "6.000000",
+      "nb_frames": "180",
+      "side_data_list": [
+        {}
+      ],
+      "sha256": "be8f6a9308f9fd04edff90f28df18c65a8a0588094df8ee4a4221750a8b80919"
+    },
+    {
+      "file": "media/cup.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 540,
+      "r_frame_rate": "30/1",
+      "duration": "16.000000",
+      "nb_frames": "480",
+      "side_data_list": [
+        {}
+      ],
+      "sha256": "486337e18ae41c02f1d7dce34db896a586d183ce9bb828569ba959a061280aa1"
+    },
+    {
+      "file": "media/tool-a.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 540,
+      "r_frame_rate": "30/1",
+      "duration": "7.000000",
+      "nb_frames": "210",
+      "side_data_list": [
+        {}
+      ],
+      "sha256": "ec79c4ea74dbad86e4e36c33fd19b4007b430f8bd1f63e4cd187088f5b81b128"
+    },
+    {
+      "file": "media/tool-b.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 540,
+      "r_frame_rate": "30/1",
+      "duration": "7.000000",
+      "nb_frames": "210",
+      "side_data_list": [
+        {}
+      ],
+      "sha256": "f9f24c006959c06be5e706e141b6a285fbafefe061b20d819e106cf1252cf021"
+    },
+    {
+      "file": "media/take-51.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 540,
+      "r_frame_rate": "30/1",
+      "duration": "7.000000",
+      "nb_frames": "210",
+      "side_data_list": [
+        {}
+      ],
+      "sha256": "6e0d5b87e7e5cd0b36c776439f2548732b668c26474e8c2b6dcdd133bf22c3e0"
+    },
+    {
+      "file": "media/take-26.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 540,
+      "r_frame_rate": "30/1",
+      "duration": "7.000000",
+      "nb_frames": "210",
+      "side_data_list": [
+        {}
+      ],
+      "sha256": "c02381d632e575229fd396524e0257da42e7658baa740910149bf2333d0a0897"
+    },
+    {
+      "file": "media/take-92.mp4",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 540,
+      "r_frame_rate": "30/1",
+      "duration": "7.000000",
+      "nb_frames": "210",
+      "side_data_list": [
+        {}
+      ],
+      "sha256": "66985cc6e1ad48a120c63570cb8c85887e7a798cc7cdb418f42509ffba71619c"
+    }
+  ],
+  "uiSmokeTest": "passed, automated answers discarded"
+}

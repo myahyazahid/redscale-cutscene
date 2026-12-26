@@ -1,0 +1,14 @@
+[
+  {
+    "Name": "Intel(R) UHD Graphics",
+    "CurrentRefreshRate": 144,
+    "CurrentHorizontalResolution": 1920,
+    "CurrentVerticalResolution": 1080
+  },
+  {
+    "Name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+    "CurrentRefreshRate": 144,
+    "CurrentHorizontalResolution": 1920,
+    "CurrentVerticalResolution": 1080
+  }
+]

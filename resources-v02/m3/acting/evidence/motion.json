@@ -1,0 +1,55 @@
+{
+  "onset": 3.5549375,
+  "threshold": 0.04,
+  "dialogue": [
+    {
+      "actor": "jati",
+      "take": "original",
+      "r": 0.6613356120495602
+    },
+    {
+      "actor": "nara",
+      "take": "original",
+      "r": 0.8026047778969287
+    },
+    {
+      "actor": "jati",
+      "take": "candidate",
+      "r": 0.950395063789101
+    },
+    {
+      "actor": "nara",
+      "take": "candidate",
+      "r": 0.9631578726658129
+    }
+  ],
+  "reaction": [
+    {
+      "take": "original",
+      "step": 6.245004513516506e-16,
+      "dip": 0.03400000000000003,
+      "elbowDifferenceDeg": 5.2235181687725865,
+      "firstDip": 3.6,
+      "peakDip": 4,
+      "peakFlex": 4
+    },
+    {
+      "take": "candidate",
+      "step": 0.1609999999999995,
+      "dip": 0.1196014954271094,
+      "elbowDifferenceDeg": 26.82165243153278,
+      "firstDip": 3.7,
+      "peakDip": 4.033333333333333,
+      "peakFlex": 4.733333333333333
+    },
+    {
+      "take": "fear",
+      "step": 0.25299999999999995,
+      "dip": 0.1196014954271094,
+      "elbowDifferenceDeg": 42.113343021297496,
+      "firstDip": 3.7,
+      "peakDip": 4.033333333333333,
+      "peakFlex": 4.966666666666667
+    }
+  ]
+}

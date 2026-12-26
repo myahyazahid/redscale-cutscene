@@ -1,0 +1,47 @@
+{
+  "parent": "8522ad267fad172fffc81b78dec599254eec59e6dbd8c192f73101d26ba17334",
+  "host": "a",
+  "clip": "tool",
+  "params": {
+    "offset": 0,
+    "curl": 1,
+    "drift": 0,
+    "fingers": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "range": [
+    0.6,
+    6.4
+  ],
+  "seed": 903,
+  "bounds": {
+    "offset": [
+      -0.008,
+      0.008
+    ],
+    "drift": [
+      0,
+      0.016
+    ],
+    "curl": [
+      0.64,
+      1
+    ],
+    "fingers": [
+      0.92,
+      1
+    ]
+  },
+  "passes": [
+    {
+      "before": 3.786268344255648e-15,
+      "after": 3.786268344255648e-15
+    }
+  ],
+  "maxPasses": 3
+}

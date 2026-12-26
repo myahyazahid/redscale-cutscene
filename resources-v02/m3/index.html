@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="id"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Redscale · Ruang tinjau M3</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#10191d;color:#f5ead9;font:16px/1.6 system-ui}main{width:min(1120px,90%);margin:24px auto 80px}header,footer,nav{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}header,footer{border-block:1px solid #465357;padding:15px 0}small,header{font:600 13px/1.4 monospace;color:#91cdc1;letter-spacing:.12em}h1,h2,h3{font:400 clamp(32px,5vw,62px)/1.09 Georgia;margin:18px 0}h2{font-size:34px}h3{font-size:25px;margin:8px 0}p{color:#bbc7cb;margin:8px 0 20px;max-width:72ch}a{color:#f2bf80;text-underline-offset:4px}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #8cd7c7;outline-offset:4px}.btn{display:inline-block;text-decoration:none;color:#132128;background:#f9c484;padding:10px 22px;border-radius:30px;font-weight:650}.pair{display:grid;grid-template-columns:1fr 1fr;gap:24px}article{padding:24px;background:#19282d;border-radius:14px}section{padding:32px 0}summary{cursor:pointer;border-block:1px solid #485a5e;padding:20px 0;font-weight:600;color:#96e1d3}video{width:100%;display:block;aspect-ratio:16/9;background:#050709;border-radius:10px;object-fit:cover}button{background:none;color:#e1dfda;border:1px solid #51656b;border-radius:25px;cursor:pointer;padding:9px 14px;font:inherit}button[aria-pressed=true]{background:#9dd7cc;color:#132128}nav{justify-content:flex-start;margin:18px 0}article p{font-size:15px}footer{margin-top:28px} @media(max-width:690px){.pair{grid-template-columns:1fr}article{padding:19px}button{font-size:14px}section{padding:22px 0}}
+</style>
+<main>
+<header><span>REDSCALE &nbsp; / &nbsp; CUTSCENE</span><span>M3 &nbsp; · &nbsp; PILOT LOKAL</span></header>
+<section><h1>Ruang tinjau</h1><p>Untuk penonton baru, pilih salah satu tes dulu. Setiap tes berjalan di perangkat ini. Jawaban hanya tersimpan saat kamu mengunduhnya.</p>
+<div class="pair">
+<article><small>01 &nbsp; / &nbsp; CERITA</small><h2>Dua cuplikan</h2><p>Tonton dengan suara, lalu ceritakan apa yang kamu lihat. Total video 24 detik.</p><a class="btn" href="direction/test.html">Mulai tes cerita →</a></article>
+<article><small>02 &nbsp; / &nbsp; GERAK</small><h2>Tiga pasangan</h2><p>Bandingkan dua gerakan tiap putaran. Kamu boleh memilih seri atau tidak bisa menilai.</p><a class="btn" href="demos/review.html">Mulai tes gerak →</a></article>
+</div></section>
+<details><summary>Untuk tim produksi · Buka video, demo interaktif dan laporan setelah tes</summary>
+<section><small>T09 &nbsp; / &nbsp; T10</small><h2 id="name">Isyarat di gerbang</h2>
+<video controls playsinline preload="metadata" poster="direction/evidence/gate-final.jpg" src="direction/media/gate.mp4"></video>
+<nav aria-label="Pilih rekaman"></nav>
+<p>Dua film pertama memakai suara dan teks Indonesia. Rekaman inspeksi tangan tanpa suara. Pilih video, lalu tekan putar.</p>
+<a href="demos/index.html">Buka studio kontak, kamera dan overlay</a></section>
+<section><small>T11 &nbsp; / &nbsp; WEBGL 2</small><h2>Uji pengembalian kontrol</h2>
+<div class="pair"><article><h3>Dermaga senja</h3><p>Gerakkan karakter dengan A dan D. Capai tiga lentera, dari kiri ke kanan.</p><a href="integration/a/index.html" class="btn">Mainkan host A</a></article>
+<article><h3>Tidal rover</h3><p>Gunakan panah kiri dan kanan. Capai tiga penanda. Teks Inggris, dialog Indonesia.</p><a href="integration/b/index.html" class="btn">Mainkan host B</a></article></div>
+<p>Pilih adegan dan tekan Putar atau Play. Coba jeda, lanjut, lewati atau batal. Sesudah keluar, cek apakah posisi dan progres permainan tetap benar.</p></section>
+<footer><a href="README.md">Laporan M3</a><a href="contact/README.md">Kontak</a><a href="direction/README.md">Storyboard</a><a href="integration/README.md">Kinerja</a></footer></details></main>
+<script>
+const list=[['Isyarat di gerbang','gate'],['Penjaga teluk','giant'],['Meja','table'],['Detail','close'],['Zona','zones'],['Cangkir','cup'],['Gagang A','tool-a'],['Gagang B','tool-b']]
+const clip=document.querySelector('video'),nav=document.querySelector('nav')
+list.forEach(([name,id],i)=>{
+ const b=document.createElement('button')
+ b.textContent=name;b.setAttribute('aria-pressed',i===0);nav.append(b)
+ b.onclick=()=>{
+  for(const el of nav.children)el.setAttribute('aria-pressed',el===b)
+  const dir=i<2?'direction':'demos'
+  clip.pause();clip.poster=dir+'/evidence/'+id+(i<2?'-final':'')+'.jpg'
+  clip.src=dir+'/media/'+id+'.mp4'
+  document.querySelector('#name').textContent=name
+ }
+})
+document.querySelector('details').ontoggle=e=>{if(!e.target.open)clip.pause()}
+</script></html>
+

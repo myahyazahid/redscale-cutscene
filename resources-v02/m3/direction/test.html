@@ -1,0 +1,47 @@
+<!doctype html><html lang="id"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ruang tonton · T10</title>
+<style>
+*{box-sizing:border-box}body{background:#0d171d;color:#f3ece0;margin:0;font:17px/1.45 system-ui}main{width:min(88vw,940px);margin:3vh auto 10vh}header{display:flex;justify-content:space-between;color:#87dacd;font:600 13px/2 monospace;letter-spacing:.15em;border-bottom:1px solid #49726e;padding-bottom:10px}
+h1{font:normal clamp(28px,4vw,45px) Georgia;margin:22px 0 12px}p{color:#c2cfd3;margin:7px 0 16px}video{display:block;width:100%;max-height:60vh;aspect-ratio:16/9;background:#05080d;border-radius:8px}label{display:block;margin:1em 0}input,textarea{border:1px solid #466166;border-radius:7px;background:#16262e;color:#fff;font:inherit;padding:.55em;width:100%;margin-top:.32em}button,a{display:inline-block;padding:.7em 1.25em;border-radius:30px;font:bold 16px system-ui;border:0;background:#ffcc82;color:#16262e;cursor:pointer;text-decoration:none}button:focus-visible,a:focus-visible{outline:4px solid #87dacd}
+</style>
+<main><header>REDSCALE / T10 <span id="count"></span></header>
+<div id="watch"><h1>Tonton dua cuplikan singkat</h1>
+<p>Tekan putar dengan suara yang nyaman. Setelah tiap cuplikan selesai, ceritakan yang kamu lihat. Jawaban “tidak tahu” boleh. Tanpa nama dan tanpa unggahan.</p>
+<video controls playsinline preload="metadata"></video>
+<form hidden>
+<label>Apa yang berubah dari awal sampai akhir?<textarea required name="change" rows="2"></textarea></label>
+<label>Siapa yang bereaksi dan apa yang dilakukannya?<textarea required name="reaction" rows="2"></textarea></label>
+<label>Menurutmu, objek apa yang paling penting? Kenapa?<textarea required name="object" rows="2"></textarea></label>
+<label>Bagian yang membingungkan atau tafsiran lain, kalau ada<input name="unsure"></label>
+<label>Bagaimana suaranya?<select required name="sound"><option value="">Pilih</option><option>Jelas</option><option>Sulit terdengar</option><option>Tanpa suara</option></select></label>
+<button>Lanjut</button>
+</form></div>
+<section hidden><h1>Terima kasih.</h1><p>Unduh satu berkas untuk kedua jawaban. Berkas tetap di perangkat ini. Berikan izin secara terpisah bila jawaban boleh dibaca untuk evaluasi.</p><a download>Unduh jawaban</a></section>
+</main>
+<script>
+const $=s=>document.querySelector(s),v=$('video'),f=$('form'),order=['gate','giant']
+if(crypto.getRandomValues(new Uint8Array(1))[0]%2)order.reverse()
+const record={test:'T10-r1',session:crypto.randomUUID(),answers:[]}
+let plays=0
+function show(){
+ const i=record.answers.length
+ plays=0
+ $('#count').textContent=(i+1)+' / 2'
+ $('h1').textContent=i?'Cuplikan kedua':'Tonton dua cuplikan singkat'
+ $('button').textContent=i?'Selesai':'Lanjut'
+ f.hidden=true;f.reset()
+ v.src='media/'+order[i]+'.mp4'
+ window.scrollTo(0,0)
+}
+v.onended=()=>{plays++;f.hidden=false}
+f.onsubmit=e=>{
+ e.preventDefault()
+ if(!plays)return
+ record.answers.push({id:order[record.answers.length],plays,...Object.fromEntries(new FormData(f))})
+ if(record.answers.length<2)return show()
+ v.pause();$('#watch').hidden=true;$('section').hidden=false
+ $('a').download='T10-'+record.session+'.json'
+ $('a').href=URL.createObjectURL(new Blob([JSON.stringify(record,null,2)],{type:'application/json'}))
+ window.scrollTo(0,0)
+}
+show()
+</script></html>

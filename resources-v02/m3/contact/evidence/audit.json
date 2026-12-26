@@ -1,0 +1,2418 @@
+{
+  "run": "58163e64-e825-40df-8db6-d3a7d6244532",
+  "seed": 903,
+  "three": "180",
+  "node": "v24.13.1",
+  "clockHz": 60,
+  "unit": "m",
+  "limits": {
+    "gap": 0.002,
+    "penetration": 0.002,
+    "drift": 0.003,
+    "slip": 0.004,
+    "root": 0.028,
+    "pole": 80,
+    "flexion": 154,
+    "early": 0.002,
+    "span": 0.004,
+    "angle": 6,
+    "torso": 0.025
+  },
+  "files": {
+    "geometry.js": "f8623ee76e6cc8bae86534ec23da1b441f8ea7ceb65dc7d542719c7e66dabe0e",
+    "solve.js": "a03ff547f4fdcd2affb797f9f1c241f495dc086bea521998264c76f514974172",
+    "review.js": "f9049afe81013e9d3d2efead274849d94ab3f7c89c388423a44902e7ac620ba8",
+    "rig.js": "b7bf4d4ad662f8f70e00306f50a32841b0d61190e9c9a05e36c1fb40b93cbdcc",
+    "verify.mjs": "84ec1c66f913cf8c54e1a38dcfd3e9a9d31facffa0ec9893d19b77ae4594c41c"
+  },
+  "exact": [
+    {
+      "kind": "table",
+      "xyz": [
+        0.23,
+        0.038,
+        0.31
+      ],
+      "want": -0.007,
+      "got": -0.006999999999999999
+    },
+    {
+      "kind": "table",
+      "xyz": [
+        0,
+        -0.038,
+        0
+      ],
+      "want": -0.007,
+      "got": -0.006999999999999999
+    },
+    {
+      "kind": "table",
+      "xyz": [
+        0.733,
+        0,
+        0.26
+      ],
+      "want": -0.007,
+      "got": -0.007000000000000006
+    },
+    {
+      "kind": "cup",
+      "xyz": [
+        0.031,
+        0.04,
+        0
+      ],
+      "want": -0.007,
+      "got": -0.006999999999999999
+    },
+    {
+      "kind": "cup",
+      "xyz": [
+        0,
+        -0.08099999999999999,
+        0
+      ],
+      "want": -0.007,
+      "got": -0.007000000000000006
+    },
+    {
+      "kind": "table",
+      "xyz": [
+        0.23,
+        0.045,
+        0.31
+      ],
+      "want": 0,
+      "got": 0
+    },
+    {
+      "kind": "table",
+      "xyz": [
+        0,
+        -0.045,
+        0
+      ],
+      "want": 0,
+      "got": 0
+    },
+    {
+      "kind": "table",
+      "xyz": [
+        0.74,
+        0,
+        0.26
+      ],
+      "want": 0,
+      "got": 0
+    },
+    {
+      "kind": "cup",
+      "xyz": [
+        0.038,
+        0.04,
+        0
+      ],
+      "want": 0,
+      "got": 0
+    },
+    {
+      "kind": "cup",
+      "xyz": [
+        0,
+        -0.088,
+        0
+      ],
+      "want": 0,
+      "got": 0
+    },
+    {
+      "kind": "table",
+      "xyz": [
+        0.23,
+        0.054,
+        0.31
+      ],
+      "want": 0.009,
+      "got": 0.009000000000000001
+    },
+    {
+      "kind": "table",
+      "xyz": [
+        0,
+        -0.054,
+        0
+      ],
+      "want": 0.009,
+      "got": 0.009000000000000001
+    },
+    {
+      "kind": "table",
+      "xyz": [
+        0.749,
+        0,
+        0.26
+      ],
+      "want": 0.009,
+      "got": 0.009000000000000008
+    },
+    {
+      "kind": "cup",
+      "xyz": [
+        0.047,
+        0.04,
+        0
+      ],
+      "want": 0.009,
+      "got": 0.009000000000000001
+    },
+    {
+      "kind": "cup",
+      "xyz": [
+        0,
+        -0.09699999999999999,
+        0
+      ],
+      "want": 0.009,
+      "got": 0.008999999999999994
+    },
+    {
+      "kind": "table",
+      "xyz": [
+        0.23,
+        0.08499999999999999,
+        0.31
+      ],
+      "want": 0.04,
+      "got": 0.039999999999999994
+    },
+    {
+      "kind": "table",
+      "xyz": [
+        0,
+        -0.08499999999999999,
+        0
+      ],
+      "want": 0.04,
+      "got": 0.039999999999999994
+    },
+    {
+      "kind": "table",
+      "xyz": [
+        0.78,
+        0,
+        0.26
+      ],
+      "want": 0.04,
+      "got": 0.040000000000000036
+    },
+    {
+      "kind": "cup",
+      "xyz": [
+        0.078,
+        0.04,
+        0
+      ],
+      "want": 0.04,
+      "got": 0.04
+    },
+    {
+      "kind": "cup",
+      "xyz": [
+        0,
+        -0.128,
+        0
+      ],
+      "want": 0.04,
+      "got": 0.04000000000000001
+    },
+    {
+      "kind": "table",
+      "xyz": [
+        0.23,
+        0.038301,
+        0.31
+      ],
+      "want": -0.006699,
+      "got": -0.006698999999999997
+    },
+    {
+      "kind": "table",
+      "xyz": [
+        0,
+        -0.038301,
+        0
+      ],
+      "want": -0.006699,
+      "got": -0.006698999999999997
+    },
+    {
+      "kind": "table",
+      "xyz": [
+        0.733301,
+        0,
+        0.26
+      ],
+      "want": -0.006699,
+      "got": -0.0066990000000000105
+    },
+    {
+      "kind": "cup",
+      "xyz": [
+        0.031300999999999995,
+        0.04,
+        0
+      ],
+      "want": -0.006699,
+      "got": -0.0066990000000000036
+    },
+    {
+      "kind": "cup",
+      "xyz": [
+        0,
+        -0.081301,
+        0
+      ],
+      "want": -0.006699,
+      "got": -0.006698999999999997
+    },
+    {
+      "kind": "table",
+      "xyz": [
+        0.23,
+        0.045,
+        0.31
+      ],
+      "want": 0,
+      "got": 0
+    },
+    {
+      "kind": "table",
+      "xyz": [
+        0,
+        -0.045,
+        0
+      ],
+      "want": 0,
+      "got": 0
+    },
+    {
+      "kind": "table",
+      "xyz": [
+        0.74,
+        0,
+        0.26
+      ],
+      "want": 0,
+      "got": 0
+    },
+    {
+      "kind": "cup",
+      "xyz": [
+        0.038,
+        0.04,
+        0
+      ],
+      "want": 0,
+      "got": 0
+    },
+    {
+      "kind": "cup",
+      "xyz": [
+        0,
+        -0.088,
+        0
+      ],
+      "want": 0,
+      "got": 0
+    },
+    {
+      "kind": "table",
+      "xyz": [
+        0.23,
+        0.053612999999999994,
+        0.31
+      ],
+      "want": 0.008612999999999999,
+      "got": 0.008612999999999996
+    },
+    {
+      "kind": "table",
+      "xyz": [
+        0,
+        -0.053612999999999994,
+        0
+      ],
+      "want": 0.008612999999999999,
+      "got": 0.008612999999999996
+    },
+    {
+      "kind": "table",
+      "xyz": [
+        0.748613,
+        0,
+        0.26
+      ],
+      "want": 0.008612999999999999,
+      "got": 0.008612999999999982
+    },
+    {
+      "kind": "cup",
+      "xyz": [
+        0.046613,
+        0.04,
+        0
+      ],
+      "want": 0.008612999999999999,
+      "got": 0.008613000000000003
+    },
+    {
+      "kind": "cup",
+      "xyz": [
+        0,
+        -0.09661299999999999,
+        0
+      ],
+      "want": 0.008612999999999999,
+      "got": 0.008612999999999996
+    },
+    {
+      "kind": "table",
+      "xyz": [
+        0.23,
+        0.08327999999999999,
+        0.31
+      ],
+      "want": 0.03828,
+      "got": 0.038279999999999995
+    },
+    {
+      "kind": "table",
+      "xyz": [
+        0,
+        -0.08327999999999999,
+        0
+      ],
+      "want": 0.03828,
+      "got": 0.038279999999999995
+    },
+    {
+      "kind": "table",
+      "xyz": [
+        0.77828,
+        0,
+        0.26
+      ],
+      "want": 0.03828,
+      "got": 0.03827999999999998
+    },
+    {
+      "kind": "cup",
+      "xyz": [
+        0.07628,
+        0.04,
+        0
+      ],
+      "want": 0.03828,
+      "got": 0.03828
+    },
+    {
+      "kind": "cup",
+      "xyz": [
+        0,
+        -0.12628,
+        0
+      ],
+      "want": 0.03828,
+      "got": 0.03828000000000001
+    },
+    {
+      "kind": "table",
+      "xyz": [
+        0.77,
+        0.085,
+        0.25
+      ],
+      "want": 0.05,
+      "got": 0.05000000000000003
+    },
+    {
+      "kind": "cup",
+      "xyz": [
+        0.068,
+        0.128,
+        0
+      ],
+      "want": 0.05,
+      "got": 0.05000000000000001
+    }
+  ],
+  "clips": [
+    {
+      "name": "a-table",
+      "c": {
+        "host": "a",
+        "clip": "table",
+        "k": 1,
+        "r": 0,
+        "cup": false,
+        "tool": false,
+        "actorX": 0,
+        "tableY": 0.86,
+        "duration": 6,
+        "half": 0,
+        "anchor": 0.19,
+        "fingers": 4,
+        "contact": [
+          1.8,
+          1.8,
+          1.8,
+          1.8,
+          4.3,
+          4.3,
+          4.3,
+          4.3
+        ]
+      },
+      "parent": "7b4da4abbdab4a9615e4bddde5c914072533a2d3e1aeaf113bde03a91ac809d0",
+      "patch": "a7b3d9e9df65e83b8832ca68656be7ffbe897cab40dfa3a80bcfbf11fe071ad6",
+      "output": "a81c8855234091f39f853a192a52f5127e18cc709d4e67f99cb82bf60c946966",
+      "before": {
+        "peak": {
+          "gap": 0,
+          "penetration": 0.024000000000000028,
+          "drift": 0.02400000000000002,
+          "slip": 0,
+          "root": 0.00030878395187372565,
+          "pole": 2.001774435715112,
+          "flexion": 137.25877032370047,
+          "early": 0,
+          "span": 0,
+          "angle": 0,
+          "torso": 0
+        },
+        "digits": [
+          0.023999999999999994,
+          0.023999999999999994,
+          0.023999999999999994,
+          0.023999999999999994,
+          0.024000000000000028
+        ],
+        "palms": [
+          0.023999999999999962
+        ],
+        "incidents": [
+          {
+            "type": "penetration",
+            "actor": "a",
+            "prop": "table",
+            "first": 108,
+            "last": 258,
+            "peak": 0.024000000000000028,
+            "unit": "m",
+            "threshold": 0.002,
+            "severity": "critical",
+            "id": "a-table-1",
+            "version": "raw",
+            "hypothesis": "hand offset / curl / drift",
+            "test": "compare fixed, same host and camera",
+            "remaining": "proxy geometry",
+            "retest": 5.204170427930421e-18
+          },
+          {
+            "type": "drift",
+            "actor": "a",
+            "prop": "table",
+            "first": 108,
+            "last": 258,
+            "peak": 0.02400000000000002,
+            "unit": "m",
+            "threshold": 0.003,
+            "severity": "major",
+            "id": "a-table-2",
+            "version": "raw",
+            "hypothesis": "hand offset / curl / drift",
+            "test": "compare fixed, same host and camera",
+            "remaining": "proxy geometry",
+            "retest": 0
+          }
+        ]
+      },
+      "after": {
+        "peak": {
+          "gap": 5.898059818321144e-17,
+          "penetration": 5.204170427930421e-18,
+          "drift": 0,
+          "slip": 0,
+          "root": 0.00030878395187372565,
+          "pole": 2.001774435715112,
+          "flexion": 137.25877032370047,
+          "early": 0,
+          "span": 0,
+          "angle": 0,
+          "torso": 0
+        },
+        "digits": [
+          2.7755575615628914e-17,
+          2.7755575615628914e-17,
+          2.7755575615628914e-17,
+          2.7755575615628914e-17,
+          5.204170427930421e-18
+        ],
+        "palms": [
+          5.898059818321144e-17
+        ],
+        "incidents": []
+      },
+      "slip": {
+        "peak": {
+          "gap": 5.898059818321144e-17,
+          "penetration": 5.204170427930421e-18,
+          "drift": 0,
+          "slip": 0.045,
+          "root": 0.00030878395187372565,
+          "pole": 2.001774435715112,
+          "flexion": 137.25877032370047,
+          "early": 0,
+          "span": 0,
+          "angle": 0,
+          "torso": 0
+        },
+        "digits": [
+          2.7755575615628914e-17,
+          2.7755575615628914e-17,
+          2.7755575615628914e-17,
+          2.7755575615628914e-17,
+          5.204170427930421e-18
+        ],
+        "palms": [
+          5.898059818321144e-17
+        ],
+        "incidents": [
+          {
+            "type": "slip",
+            "actor": "a",
+            "prop": "table",
+            "first": 112,
+            "last": 254,
+            "peak": 0.045,
+            "unit": "m",
+            "threshold": 0.004,
+            "severity": "major",
+            "id": "a-table-3",
+            "version": "slip",
+            "hypothesis": "support displaced",
+            "test": "compare fixed, same host and camera",
+            "remaining": "proxy geometry",
+            "retest": 0
+          }
+        ]
+      },
+      "rollback": "7b4da4abbdab4a9615e4bddde5c914072533a2d3e1aeaf113bde03a91ac809d0",
+      "handoff": {
+        "translation": 0,
+        "rotationRad": 0
+      },
+      "dense": {
+        "digitDelta": 0.00007177911914518775,
+        "tableIntrusion": 5.204170427930421e-18,
+        "propIntrusion": 0,
+        "elbowStep": 0.007492744188205748,
+        "handStep": 0.006260788062773368,
+        "shoulderStep": 1.1058597141859494,
+        "propStep": 0,
+        "lipError": 0,
+        "upperError": 2.220446049250313e-16,
+        "lowerError": 3.885780586188048e-16,
+        "spin": 0
+      },
+      "evidence": "../demos/index.html"
+    },
+    {
+      "name": "a-cup",
+      "c": {
+        "host": "a",
+        "clip": "cup",
+        "k": 1,
+        "r": 0.038,
+        "cup": true,
+        "tool": false,
+        "actorX": 0,
+        "tableY": 0.86,
+        "duration": 16,
+        "half": 0.088,
+        "anchor": 0.19,
+        "fingers": 4,
+        "contact": [
+          3.2,
+          4.3,
+          5,
+          7,
+          10,
+          12,
+          12.6,
+          13.3
+        ]
+      },
+      "parent": "31f925ebc753daf864f4821b52547779a5bc50c8132c3cb9d21eb0e750ea0a03",
+      "patch": "fc39723eddf831a16780db1f7757b5ba7b8aacd98f9b85e555828df380e551be",
+      "output": "64ae934ed9da4a092cff3c51081ef0ca6c1006d3fece65f90281e64d46eb98fb",
+      "before": {
+        "peak": {
+          "gap": 0.03496471262044317,
+          "penetration": 0.03427476018470502,
+          "drift": 0.0367151195013717,
+          "slip": 0,
+          "root": 0.010545902825006375,
+          "pole": 2.547482218183854,
+          "flexion": 144.64864767924317,
+          "early": 2.7755575615628914e-17,
+          "span": 0,
+          "angle": 0,
+          "torso": 0
+        },
+        "digits": [
+          0.03436003923490972,
+          0.03496471262044317,
+          0.03406063007385563,
+          0.03288301942359575,
+          0.03427476018470502
+        ],
+        "palms": [
+          0.02384985911070851
+        ],
+        "incidents": [
+          {
+            "type": "gap",
+            "actor": "a",
+            "prop": "cup",
+            "first": 258,
+            "last": 756,
+            "peak": 0.03496471262044317,
+            "unit": "m",
+            "threshold": 0.002,
+            "severity": "major",
+            "id": "a-cup-1",
+            "version": "raw",
+            "hypothesis": "hand offset / curl / drift",
+            "test": "compare fixed, same host and camera",
+            "remaining": "proxy geometry",
+            "retest": 3.642919299551295e-17
+          },
+          {
+            "type": "penetration",
+            "actor": "a",
+            "prop": "cup",
+            "first": 258,
+            "last": 756,
+            "peak": 0.03427476018470502,
+            "unit": "m",
+            "threshold": 0.002,
+            "severity": "critical",
+            "id": "a-cup-2",
+            "version": "raw",
+            "hypothesis": "hand offset / curl / drift",
+            "test": "compare fixed, same host and camera",
+            "remaining": "proxy geometry",
+            "retest": 8.326672684688674e-17
+          },
+          {
+            "type": "drift",
+            "actor": "a",
+            "prop": "cup",
+            "first": 258,
+            "last": 756,
+            "peak": 0.0367151195013717,
+            "unit": "m",
+            "threshold": 0.003,
+            "severity": "major",
+            "id": "a-cup-3",
+            "version": "raw",
+            "hypothesis": "hand offset / curl / drift",
+            "test": "compare fixed, same host and camera",
+            "remaining": "proxy geometry",
+            "retest": 2.7755575615628914e-17
+          }
+        ]
+      },
+      "after": {
+        "peak": {
+          "gap": 3.642919299551295e-17,
+          "penetration": 8.326672684688674e-17,
+          "drift": 2.7755575615628914e-17,
+          "slip": 0,
+          "root": 0.010545902825006375,
+          "pole": 2.547482218183854,
+          "flexion": 148.601120274039,
+          "early": 2.7755575615628914e-17,
+          "span": 0,
+          "angle": 0,
+          "torso": 0
+        },
+        "digits": [
+          8.326672684688674e-17,
+          6.938893903907228e-17,
+          6.938893903907228e-17,
+          7.632783294297951e-17,
+          6.765421556309548e-17
+        ],
+        "palms": [
+          0.00752952069707442
+        ],
+        "incidents": []
+      },
+      "slip": {
+        "peak": {
+          "gap": 3.642919299551295e-17,
+          "penetration": 8.326672684688674e-17,
+          "drift": 2.7755575615628914e-17,
+          "slip": 0.045,
+          "root": 0.010545902825006375,
+          "pole": 2.547482218183854,
+          "flexion": 148.601120274039,
+          "early": 2.7755575615628914e-17,
+          "span": 0,
+          "angle": 0,
+          "torso": 0
+        },
+        "digits": [
+          8.326672684688674e-17,
+          6.938893903907228e-17,
+          6.938893903907228e-17,
+          7.632783294297951e-17,
+          6.765421556309548e-17
+        ],
+        "palms": [
+          0.00752952069707442
+        ],
+        "incidents": [
+          {
+            "type": "slip",
+            "actor": "a",
+            "prop": "cup",
+            "first": 196,
+            "last": 794,
+            "peak": 0.045,
+            "unit": "m",
+            "threshold": 0.004,
+            "severity": "major",
+            "id": "a-cup-4",
+            "version": "slip",
+            "hypothesis": "support displaced",
+            "test": "compare fixed, same host and camera",
+            "remaining": "proxy geometry",
+            "retest": 0
+          }
+        ]
+      },
+      "rollback": "31f925ebc753daf864f4821b52547779a5bc50c8132c3cb9d21eb0e750ea0a03",
+      "handoff": {
+        "translation": 2.7755575615628914e-17,
+        "rotationRad": 0
+      },
+      "dense": {
+        "digitDelta": 0.00020222317832772202,
+        "tableIntrusion": 0,
+        "propIntrusion": 8.326672684688674e-17,
+        "elbowStep": 0.01002210098836296,
+        "handStep": 0.009808375812410454,
+        "shoulderStep": 1.512051421684917,
+        "propStep": 0.0023279347818787478,
+        "lipError": 2.8609792490763984e-17,
+        "upperError": 2.7755575615628914e-16,
+        "lowerError": 3.3306690738754696e-16,
+        "spin": 30.049526463469
+      },
+      "evidence": "../demos/index.html"
+    },
+    {
+      "name": "a-tool",
+      "c": {
+        "host": "a",
+        "clip": "tool",
+        "k": 1,
+        "r": 0.028,
+        "cup": false,
+        "tool": true,
+        "actorX": 0,
+        "tableY": 0.86,
+        "duration": 7,
+        "half": 0.43,
+        "anchor": 0.18,
+        "fingers": 4,
+        "contact": [
+          1,
+          1.5,
+          1.8,
+          3,
+          4,
+          5,
+          5.5,
+          6
+        ]
+      },
+      "parent": "8522ad267fad172fffc81b78dec599254eec59e6dbd8c192f73101d26ba17334",
+      "patch": "c8c8cb78672b16e54320c24729707c9c8abe9551b31156a507526c22266ca26b",
+      "output": "2bd0392ab975686ae2c438626c2b91d072ad48811f5ec2337597678bac1bedf4",
+      "before": {
+        "peak": {
+          "gap": 0.037278453259986674,
+          "penetration": 0.03451817327810507,
+          "drift": 0.03671511950137181,
+          "slip": 0,
+          "root": 0.0005248055555555631,
+          "pole": 5.319172464634985,
+          "flexion": 141.61048452424845,
+          "early": 2.7755575615628914e-17,
+          "span": 0.0017955223603522974,
+          "angle": 0.0000024148365394514667,
+          "torso": 0
+        },
+        "digits": [
+          0.03661083931239384,
+          0.037278453259986674,
+          0.03627986118658649,
+          0.03497541132546475,
+          0.03451817327810507,
+          0.015427369305333952,
+          0.016359686332165998,
+          0.014962151029266495,
+          0.013139866999536433,
+          0.030299390266571746
+        ],
+        "palms": [
+          0.024682388188289207,
+          0.017999997202161458
+        ],
+        "incidents": [
+          {
+            "type": "gap",
+            "actor": "a",
+            "prop": "tool",
+            "first": 90,
+            "last": 330,
+            "peak": 0.037278453259986674,
+            "unit": "m",
+            "threshold": 0.002,
+            "severity": "major",
+            "id": "a-tool-1",
+            "version": "raw",
+            "hypothesis": "hand offset / curl / drift",
+            "test": "compare fixed, same host and camera",
+            "remaining": "proxy geometry",
+            "retest": 7.28583859910259e-17
+          },
+          {
+            "type": "penetration",
+            "actor": "a",
+            "prop": "tool",
+            "first": 90,
+            "last": 330,
+            "peak": 0.03451817327810507,
+            "unit": "m",
+            "threshold": 0.002,
+            "severity": "critical",
+            "id": "a-tool-2",
+            "version": "raw",
+            "hypothesis": "hand offset / curl / drift",
+            "test": "compare fixed, same host and camera",
+            "remaining": "proxy geometry",
+            "retest": 2.1163626406917047e-16
+          },
+          {
+            "type": "drift",
+            "actor": "a",
+            "prop": "tool",
+            "first": 90,
+            "last": 330,
+            "peak": 0.03671511950137181,
+            "unit": "m",
+            "threshold": 0.003,
+            "severity": "major",
+            "id": "a-tool-3",
+            "version": "raw",
+            "hypothesis": "hand offset / curl / drift",
+            "test": "compare fixed, same host and camera",
+            "remaining": "proxy geometry",
+            "retest": 1.2963213753218435e-16
+          }
+        ]
+      },
+      "after": {
+        "peak": {
+          "gap": 7.28583859910259e-17,
+          "penetration": 2.1163626406917047e-16,
+          "drift": 1.2963213753218435e-16,
+          "slip": 0,
+          "root": 0.0005248055555555631,
+          "pole": 5.319172464634985,
+          "flexion": 141.61048452424845,
+          "early": 2.7755575615628914e-17,
+          "span": 1.1102230246251565e-16,
+          "angle": 0.0000024148365394514667,
+          "torso": 0
+        },
+        "digits": [
+          2.1163626406917047e-16,
+          1.9081958235744878e-16,
+          1.8388068845354155e-16,
+          2.1163626406917047e-16,
+          1.196959198423997e-16,
+          1.8388068845354155e-16,
+          1.7694179454963432e-16,
+          1.7694179454963432e-16,
+          1.491862189340054e-16,
+          1.196959198423997e-16
+        ],
+        "palms": [
+          0.00891812087098412,
+          0.00891812087098412
+        ],
+        "incidents": []
+      },
+      "slip": {
+        "peak": {
+          "gap": 7.28583859910259e-17,
+          "penetration": 2.1163626406917047e-16,
+          "drift": 1.2963213753218435e-16,
+          "slip": 0.045,
+          "root": 0.0005248055555555631,
+          "pole": 5.319172464634985,
+          "flexion": 141.61048452424845,
+          "early": 2.7755575615628914e-17,
+          "span": 1.1102230246251565e-16,
+          "angle": 0.0000024148365394514667,
+          "torso": 0
+        },
+        "digits": [
+          2.1163626406917047e-16,
+          1.9081958235744878e-16,
+          1.8388068845354155e-16,
+          2.1163626406917047e-16,
+          1.196959198423997e-16,
+          1.8388068845354155e-16,
+          1.7694179454963432e-16,
+          1.7694179454963432e-16,
+          1.491862189340054e-16,
+          1.196959198423997e-16
+        ],
+        "palms": [
+          0.00891812087098412,
+          0.00891812087098412
+        ],
+        "incidents": [
+          {
+            "type": "slip",
+            "actor": "a",
+            "prop": "tool",
+            "first": 64,
+            "last": 356,
+            "peak": 0.045,
+            "unit": "m",
+            "threshold": 0.004,
+            "severity": "major",
+            "id": "a-tool-4",
+            "version": "slip",
+            "hypothesis": "support displaced",
+            "test": "compare fixed, same host and camera",
+            "remaining": "proxy geometry",
+            "retest": 0
+          }
+        ]
+      },
+      "rollback": "8522ad267fad172fffc81b78dec599254eec59e6dbd8c192f73101d26ba17334",
+      "handoff": {
+        "translation": 2.3714374201337736e-16,
+        "rotationRad": 2.9802322387695312e-8
+      },
+      "dense": {
+        "digitDelta": 0.00023454520562402048,
+        "tableIntrusion": 0,
+        "propIntrusion": 2.1163626406917047e-16,
+        "elbowStep": 0.0175892868705076,
+        "handStep": 0.01278163697456072,
+        "shoulderStep": 2.777575632864286,
+        "propStep": 0.0029709409684012347,
+        "lipError": 0,
+        "upperError": 2.7755575615628914e-16,
+        "lowerError": 2.220446049250313e-16,
+        "spin": 157.8724261784633
+      },
+      "evidence": "../demos/index.html"
+    },
+    {
+      "name": "b-table",
+      "c": {
+        "host": "b",
+        "clip": "table",
+        "k": 0.957,
+        "r": 0,
+        "cup": false,
+        "tool": false,
+        "actorX": 0,
+        "tableY": 0.86,
+        "duration": 6,
+        "half": 0,
+        "anchor": 0.19,
+        "fingers": 4,
+        "contact": [
+          1.8,
+          1.8,
+          1.8,
+          1.8,
+          4.3,
+          4.3,
+          4.3,
+          4.3
+        ]
+      },
+      "parent": "b62c4ab0c5a2996537d5fd02cb3d43d0eccb99901079cf8b7bb47aae8c9bfde0",
+      "patch": "5c68765af6153e754aff94f920226ec33ef41d6fc876336f734de6b5a1c251c0",
+      "output": "47656783a1c3913eb7fe113f03dcbfa1107b727877f9ee60c40993fccfa53b95",
+      "before": {
+        "peak": {
+          "gap": 0,
+          "penetration": 0.024000000000000042,
+          "drift": 0.02400000000000002,
+          "slip": 0,
+          "root": 0.00029550624194318864,
+          "pole": 2.344941811697364,
+          "flexion": 141.3453109295545,
+          "early": 0,
+          "span": 0,
+          "angle": 0,
+          "torso": 0
+        },
+        "digits": [
+          0.02399999999999993,
+          0.02399999999999993,
+          0.02399999999999993,
+          0.024000000000000042,
+          0.023999999999999966
+        ],
+        "palms": [
+          0.024000000000000014
+        ],
+        "incidents": [
+          {
+            "type": "penetration",
+            "actor": "b",
+            "prop": "table",
+            "first": 108,
+            "last": 258,
+            "peak": 0.024000000000000042,
+            "unit": "m",
+            "threshold": 0.001914,
+            "severity": "critical",
+            "id": "b-table-1",
+            "version": "raw",
+            "hypothesis": "hand offset / curl / drift",
+            "test": "compare fixed, same host and camera",
+            "remaining": "proxy geometry",
+            "retest": 2.2551405187698492e-17
+          },
+          {
+            "type": "drift",
+            "actor": "b",
+            "prop": "table",
+            "first": 108,
+            "last": 258,
+            "peak": 0.02400000000000002,
+            "unit": "m",
+            "threshold": 0.002871,
+            "severity": "major",
+            "id": "b-table-2",
+            "version": "raw",
+            "hypothesis": "hand offset / curl / drift",
+            "test": "compare fixed, same host and camera",
+            "remaining": "proxy geometry",
+            "retest": 0
+          }
+        ]
+      },
+      "after": {
+        "peak": {
+          "gap": 8.847089727481716e-17,
+          "penetration": 2.2551405187698492e-17,
+          "drift": 0,
+          "slip": 0,
+          "root": 0.00029550624194318864,
+          "pole": 2.344941811697364,
+          "flexion": 141.3453109295545,
+          "early": 0,
+          "span": 0,
+          "angle": 0,
+          "torso": 0
+        },
+        "digits": [
+          8.847089727481716e-17,
+          8.847089727481716e-17,
+          8.847089727481716e-17,
+          2.2551405187698492e-17,
+          5.724587470723463e-17
+        ],
+        "palms": [
+          6.938893903907228e-18
+        ],
+        "incidents": []
+      },
+      "slip": {
+        "peak": {
+          "gap": 8.847089727481716e-17,
+          "penetration": 2.2551405187698492e-17,
+          "drift": 0,
+          "slip": 0.045,
+          "root": 0.00029550624194318864,
+          "pole": 2.344941811697364,
+          "flexion": 141.3453109295545,
+          "early": 0,
+          "span": 0,
+          "angle": 0,
+          "torso": 0
+        },
+        "digits": [
+          8.847089727481716e-17,
+          8.847089727481716e-17,
+          8.847089727481716e-17,
+          2.2551405187698492e-17,
+          5.724587470723463e-17
+        ],
+        "palms": [
+          6.938893903907228e-18
+        ],
+        "incidents": [
+          {
+            "type": "slip",
+            "actor": "b",
+            "prop": "table",
+            "first": 112,
+            "last": 254,
+            "peak": 0.045,
+            "unit": "m",
+            "threshold": 0.003828,
+            "severity": "major",
+            "id": "b-table-3",
+            "version": "slip",
+            "hypothesis": "support displaced",
+            "test": "compare fixed, same host and camera",
+            "remaining": "proxy geometry",
+            "retest": 0
+          }
+        ]
+      },
+      "rollback": "b62c4ab0c5a2996537d5fd02cb3d43d0eccb99901079cf8b7bb47aae8c9bfde0",
+      "handoff": {
+        "translation": 0,
+        "rotationRad": 0
+      },
+      "dense": {
+        "digitDelta": 0.00006641151982322846,
+        "tableIntrusion": 2.2551405187698492e-17,
+        "propIntrusion": 0,
+        "elbowStep": 0.00809065981902345,
+        "handStep": 0.006247687306776754,
+        "shoulderStep": 1.2668224054037873,
+        "propStep": 0,
+        "lipError": 0,
+        "upperError": 2.220446049250313e-16,
+        "lowerError": 3.3306690738754696e-16,
+        "spin": 0
+      },
+      "evidence": "../demos/index.html"
+    },
+    {
+      "name": "b-cup",
+      "c": {
+        "host": "b",
+        "clip": "cup",
+        "k": 0.957,
+        "r": 0.038,
+        "cup": true,
+        "tool": false,
+        "actorX": 0,
+        "tableY": 0.86,
+        "duration": 16,
+        "half": 0.088,
+        "anchor": 0.19,
+        "fingers": 4,
+        "contact": [
+          3.2,
+          4.3,
+          5,
+          7,
+          10,
+          12,
+          12.6,
+          13.3
+        ]
+      },
+      "parent": "dbc9e1adf8ac5a2f343b51e5560d184cea6274d68201e33c45a3990eadc1aeaf",
+      "patch": "7bc28a274188b25c86f2149324cf7a63bb9fb5c94792c89f61a3b6057c3855ca",
+      "output": "f8c8e995e70b728dc220724fcadf7a575f2523e35e2cddc92fc9b704d12a83c8",
+      "before": {
+        "peak": {
+          "gap": 0.03457624472194856,
+          "penetration": 0.03445128589024939,
+          "drift": 0.03671511950137171,
+          "slip": 0,
+          "root": 0.010485375478789659,
+          "pole": 2.8410390183186083,
+          "flexion": 142.79415937522595,
+          "early": 2.7755575615628914e-17,
+          "span": 0,
+          "angle": 0,
+          "torso": 0
+        },
+        "digits": [
+          0.03400096257179973,
+          0.03457624472194856,
+          0.03371604553782605,
+          0.03259499238816636,
+          0.03445128589024939
+        ],
+        "palms": [
+          0.023427106588360475
+        ],
+        "incidents": [
+          {
+            "type": "gap",
+            "actor": "b",
+            "prop": "cup",
+            "first": 258,
+            "last": 756,
+            "peak": 0.03457624472194856,
+            "unit": "m",
+            "threshold": 0.001914,
+            "severity": "major",
+            "id": "b-cup-1",
+            "version": "raw",
+            "hypothesis": "hand offset / curl / drift",
+            "test": "compare fixed, same host and camera",
+            "remaining": "proxy geometry",
+            "retest": 4.336808689942018e-17
+          },
+          {
+            "type": "penetration",
+            "actor": "b",
+            "prop": "cup",
+            "first": 258,
+            "last": 756,
+            "peak": 0.03445128589024939,
+            "unit": "m",
+            "threshold": 0.001914,
+            "severity": "critical",
+            "id": "b-cup-2",
+            "version": "raw",
+            "hypothesis": "hand offset / curl / drift",
+            "test": "compare fixed, same host and camera",
+            "remaining": "proxy geometry",
+            "retest": 7.112366251504909e-17
+          },
+          {
+            "type": "drift",
+            "actor": "b",
+            "prop": "cup",
+            "first": 258,
+            "last": 756,
+            "peak": 0.03671511950137171,
+            "unit": "m",
+            "threshold": 0.002871,
+            "severity": "major",
+            "id": "b-cup-3",
+            "version": "raw",
+            "hypothesis": "hand offset / curl / drift",
+            "test": "compare fixed, same host and camera",
+            "remaining": "proxy geometry",
+            "retest": 2.7755575615628914e-17
+          }
+        ]
+      },
+      "after": {
+        "peak": {
+          "gap": 4.336808689942018e-17,
+          "penetration": 7.112366251504909e-17,
+          "drift": 2.7755575615628914e-17,
+          "slip": 0,
+          "root": 0.010485375478789659,
+          "pole": 2.8410390183186083,
+          "flexion": 147.22607852087458,
+          "early": 2.7755575615628914e-17,
+          "span": 0,
+          "angle": 0,
+          "torso": 0
+        },
+        "digits": [
+          6.418476861114186e-17,
+          6.418476861114186e-17,
+          6.418476861114186e-17,
+          7.112366251504909e-17,
+          6.071532165918825e-17
+        ],
+        "palms": [
+          0.007016872491555248
+        ],
+        "incidents": []
+      },
+      "slip": {
+        "peak": {
+          "gap": 4.336808689942018e-17,
+          "penetration": 7.112366251504909e-17,
+          "drift": 2.7755575615628914e-17,
+          "slip": 0.045,
+          "root": 0.010485375478789659,
+          "pole": 2.8410390183186083,
+          "flexion": 147.22607852087458,
+          "early": 2.7755575615628914e-17,
+          "span": 0,
+          "angle": 0,
+          "torso": 0
+        },
+        "digits": [
+          6.418476861114186e-17,
+          6.418476861114186e-17,
+          6.418476861114186e-17,
+          7.112366251504909e-17,
+          6.071532165918825e-17
+        ],
+        "palms": [
+          0.007016872491555248
+        ],
+        "incidents": [
+          {
+            "type": "slip",
+            "actor": "b",
+            "prop": "cup",
+            "first": 196,
+            "last": 794,
+            "peak": 0.045,
+            "unit": "m",
+            "threshold": 0.003828,
+            "severity": "major",
+            "id": "b-cup-4",
+            "version": "slip",
+            "hypothesis": "support displaced",
+            "test": "compare fixed, same host and camera",
+            "remaining": "proxy geometry",
+            "retest": 0
+          }
+        ]
+      },
+      "rollback": "dbc9e1adf8ac5a2f343b51e5560d184cea6274d68201e33c45a3990eadc1aeaf",
+      "handoff": {
+        "translation": 2.7755575615628914e-17,
+        "rotationRad": 0
+      },
+      "dense": {
+        "digitDelta": 0.0001864422401969476,
+        "tableIntrusion": 0,
+        "propIntrusion": 7.806255641895632e-17,
+        "elbowStep": 0.010300420550262016,
+        "handStep": 0.009808356830872318,
+        "shoulderStep": 1.6401132908975948,
+        "propStep": 0.0023279347818787478,
+        "lipError": 2.8609792490763984e-17,
+        "upperError": 2.220446049250313e-16,
+        "lowerError": 3.3306690738754696e-16,
+        "spin": 30.049526463469
+      },
+      "evidence": "../demos/index.html"
+    },
+    {
+      "name": "b-tool",
+      "c": {
+        "host": "b",
+        "clip": "tool",
+        "k": 0.957,
+        "r": 0.032,
+        "cup": false,
+        "tool": true,
+        "actorX": 0,
+        "tableY": 0.86,
+        "duration": 7,
+        "half": 0.36,
+        "anchor": 0.157,
+        "fingers": 4,
+        "contact": [
+          1,
+          1.5,
+          1.8,
+          3,
+          4,
+          5,
+          5.5,
+          6
+        ]
+      },
+      "parent": "9b9ed3f01594ba6daac90b9df8d941f6bf68e7118a829d2968f6a644b1dc7c54",
+      "patch": "928b5b879f06d348bdbef61d914e6d604154196a87c13c9b54cd2618c5c0b787",
+      "output": "46d098dba5882e224add918cbccf35e43610a8235cee3504e0272cf3c8ecaef6",
+      "before": {
+        "peak": {
+          "gap": 0.03588429887643169,
+          "penetration": 0.03423522964014448,
+          "drift": 0.03671511950137176,
+          "slip": 0,
+          "root": 0.0005022389166666752,
+          "pole": 6.444575928040527,
+          "flexion": 145.97441107237586,
+          "early": 2.7755575615628914e-17,
+          "span": 0.002056956892266648,
+          "angle": 0.0000024148365394514667,
+          "torso": 0
+        },
+        "digits": [
+          0.03527354568966768,
+          0.03588429887643169,
+          0.03497085552322488,
+          0.03377851165950837,
+          0.03423522964014448,
+          0.01279152759533571,
+          0.01344723348102996,
+          0.013066690115981055,
+          0.014109870380431816,
+          0.03056482318244727
+        ],
+        "palms": [
+          0.023873925964394797,
+          0.01799997687825093
+        ],
+        "incidents": [
+          {
+            "type": "gap",
+            "actor": "b",
+            "prop": "tool",
+            "first": 90,
+            "last": 330,
+            "peak": 0.03588429887643169,
+            "unit": "m",
+            "threshold": 0.001914,
+            "severity": "major",
+            "id": "b-tool-1",
+            "version": "raw",
+            "hypothesis": "hand offset / curl / drift",
+            "test": "compare fixed, same host and camera",
+            "remaining": "proxy geometry",
+            "retest": 6.418476861114186e-17
+          },
+          {
+            "type": "penetration",
+            "actor": "b",
+            "prop": "tool",
+            "first": 90,
+            "last": 330,
+            "peak": 0.03423522964014448,
+            "unit": "m",
+            "threshold": 0.001914,
+            "severity": "critical",
+            "id": "b-tool-2",
+            "version": "raw",
+            "hypothesis": "hand offset / curl / drift",
+            "test": "compare fixed, same host and camera",
+            "remaining": "proxy geometry",
+            "retest": 2.0296264668928643e-16
+          },
+          {
+            "type": "drift",
+            "actor": "b",
+            "prop": "tool",
+            "first": 90,
+            "last": 330,
+            "peak": 0.03671511950137176,
+            "unit": "m",
+            "threshold": 0.002871,
+            "severity": "major",
+            "id": "b-tool-3",
+            "version": "raw",
+            "hypothesis": "hand offset / curl / drift",
+            "test": "compare fixed, same host and camera",
+            "remaining": "proxy geometry",
+            "retest": 1.3643795886305935e-16
+          }
+        ]
+      },
+      "after": {
+        "peak": {
+          "gap": 6.418476861114186e-17,
+          "penetration": 2.0296264668928643e-16,
+          "drift": 1.3643795886305935e-16,
+          "slip": 0,
+          "root": 0.0005022389166666752,
+          "pole": 6.444575928040527,
+          "flexion": 145.97441107237586,
+          "early": 2.7755575615628914e-17,
+          "span": 1.1102230246251565e-16,
+          "angle": 0.0000024148365394514667,
+          "torso": 0
+        },
+        "digits": [
+          1.960237527853792e-16,
+          2.0296264668928643e-16,
+          1.8908485888147197e-16,
+          1.2663481374630692e-16,
+          1.3010426069826053e-16,
+          1.960237527853792e-16,
+          2.0296264668928643e-16,
+          1.682681771697503e-16,
+          1.474514954580286e-16,
+          1.3704315460216776e-16
+        ],
+        "palms": [
+          0.007760517493175752,
+          0.007760517493175738
+        ],
+        "incidents": []
+      },
+      "slip": {
+        "peak": {
+          "gap": 6.418476861114186e-17,
+          "penetration": 2.0296264668928643e-16,
+          "drift": 1.3643795886305935e-16,
+          "slip": 0.045,
+          "root": 0.0005022389166666752,
+          "pole": 6.444575928040527,
+          "flexion": 145.97441107237586,
+          "early": 2.7755575615628914e-17,
+          "span": 1.1102230246251565e-16,
+          "angle": 0.0000024148365394514667,
+          "torso": 0
+        },
+        "digits": [
+          1.960237527853792e-16,
+          2.0296264668928643e-16,
+          1.8908485888147197e-16,
+          1.2663481374630692e-16,
+          1.3010426069826053e-16,
+          1.960237527853792e-16,
+          2.0296264668928643e-16,
+          1.682681771697503e-16,
+          1.474514954580286e-16,
+          1.3704315460216776e-16
+        ],
+        "palms": [
+          0.007760517493175752,
+          0.007760517493175738
+        ],
+        "incidents": [
+          {
+            "type": "slip",
+            "actor": "b",
+            "prop": "tool",
+            "first": 64,
+            "last": 356,
+            "peak": 0.045,
+            "unit": "m",
+            "threshold": 0.003828,
+            "severity": "major",
+            "id": "b-tool-4",
+            "version": "slip",
+            "hypothesis": "support displaced",
+            "test": "compare fixed, same host and camera",
+            "remaining": "proxy geometry",
+            "retest": 0
+          }
+        ]
+      },
+      "rollback": "9b9ed3f01594ba6daac90b9df8d941f6bf68e7118a829d2968f6a644b1dc7c54",
+      "handoff": {
+        "translation": 2.3714374201337736e-16,
+        "rotationRad": 2.9802322387695312e-8
+      },
+      "dense": {
+        "digitDelta": 0.00020321999398630747,
+        "tableIntrusion": 0,
+        "propIntrusion": 2.0296264668928643e-16,
+        "elbowStep": 0.020168411822899163,
+        "handStep": 0.013034685865268245,
+        "shoulderStep": 3.365018740250355,
+        "propStep": 0.0029709409684012347,
+        "lipError": 0,
+        "upperError": 2.220446049250313e-16,
+        "lowerError": 2.220446049250313e-16,
+        "spin": 157.8724261784633
+      },
+      "evidence": "../demos/index.html"
+    }
+  ],
+  "holdout": [
+    {
+      "clip": "cup",
+      "scores": [
+        {
+          "type": "early",
+          "actor": "b",
+          "prop": "cup",
+          "first": 188,
+          "last": 196,
+          "iou": 1,
+          "hit": true
+        },
+        {
+          "type": "slip",
+          "actor": "b",
+          "prop": "cup",
+          "first": 261,
+          "last": 267,
+          "iou": 1,
+          "hit": true
+        },
+        {
+          "type": "root",
+          "actor": "b",
+          "prop": "cup",
+          "first": 274,
+          "last": 274,
+          "iou": 1,
+          "hit": true
+        },
+        {
+          "type": "flexion",
+          "actor": "b",
+          "prop": "cup",
+          "first": 281,
+          "last": 289,
+          "iou": 1,
+          "hit": true
+        },
+        {
+          "type": "pole",
+          "actor": "b",
+          "prop": "cup",
+          "first": 296,
+          "last": 296,
+          "iou": 1,
+          "hit": true
+        },
+        {
+          "type": "penetration",
+          "actor": "b",
+          "prop": "cup",
+          "first": 302,
+          "last": 317,
+          "iou": 1,
+          "hit": true
+        },
+        {
+          "type": "gap",
+          "actor": "b",
+          "prop": "cup",
+          "first": 321,
+          "last": 336,
+          "iou": 1,
+          "hit": true
+        },
+        {
+          "type": "drift",
+          "actor": "b",
+          "prop": "cup",
+          "first": 343,
+          "last": 352,
+          "iou": 1,
+          "hit": true
+        }
+      ],
+      "unmatched": [],
+      "found": [
+        {
+          "type": "early",
+          "actor": "b",
+          "prop": "cup",
+          "first": 188,
+          "last": 196,
+          "peak": 0.022999999999999993,
+          "unit": "m",
+          "threshold": 0.001914,
+          "severity": "major"
+        },
+        {
+          "type": "slip",
+          "actor": "b",
+          "prop": "cup",
+          "first": 261,
+          "last": 267,
+          "peak": 0.013999999999999999,
+          "unit": "m",
+          "threshold": 0.003828,
+          "severity": "major"
+        },
+        {
+          "type": "root",
+          "actor": "b",
+          "prop": "cup",
+          "first": 274,
+          "last": 275,
+          "peak": 0.05500000000000005,
+          "unit": "m",
+          "threshold": 0.026796,
+          "severity": "critical"
+        },
+        {
+          "type": "flexion",
+          "actor": "b",
+          "prop": "cup",
+          "first": 281,
+          "last": 289,
+          "peak": 162.72001381715378,
+          "unit": "deg",
+          "threshold": 154,
+          "severity": "critical"
+        },
+        {
+          "type": "pole",
+          "actor": "b",
+          "prop": "cup",
+          "first": 296,
+          "last": 297,
+          "peak": 179.97775448443733,
+          "unit": "deg",
+          "threshold": 80,
+          "severity": "major"
+        },
+        {
+          "type": "penetration",
+          "actor": "b",
+          "prop": "cup",
+          "first": 302,
+          "last": 317,
+          "peak": 0.00800000000000003,
+          "unit": "m",
+          "threshold": 0.001914,
+          "severity": "critical"
+        },
+        {
+          "type": "gap",
+          "actor": "b",
+          "prop": "cup",
+          "first": 321,
+          "last": 336,
+          "peak": 0.008000000000000005,
+          "unit": "m",
+          "threshold": 0.001914,
+          "severity": "major"
+        },
+        {
+          "type": "drift",
+          "actor": "b",
+          "prop": "cup",
+          "first": 343,
+          "last": 352,
+          "peak": 0.010999999999999899,
+          "unit": "m",
+          "threshold": 0.002871,
+          "severity": "major"
+        }
+      ],
+      "controls": 13,
+      "flagged": 0
+    },
+    {
+      "clip": "table",
+      "scores": [
+        {
+          "type": "early",
+          "actor": "b",
+          "prop": "table",
+          "first": 38,
+          "last": 46,
+          "iou": 1,
+          "hit": true
+        },
+        {
+          "type": "slip",
+          "actor": "b",
+          "prop": "table",
+          "first": 111,
+          "last": 117,
+          "iou": 1,
+          "hit": true
+        },
+        {
+          "type": "root",
+          "actor": "b",
+          "prop": "table",
+          "first": 124,
+          "last": 124,
+          "iou": 1,
+          "hit": true
+        },
+        {
+          "type": "flexion",
+          "actor": "b",
+          "prop": "table",
+          "first": 131,
+          "last": 139,
+          "iou": 1,
+          "hit": true
+        },
+        {
+          "type": "pole",
+          "actor": "b",
+          "prop": "table",
+          "first": 146,
+          "last": 146,
+          "iou": 1,
+          "hit": true
+        },
+        {
+          "type": "penetration",
+          "actor": "b",
+          "prop": "table",
+          "first": 152,
+          "last": 167,
+          "iou": 1,
+          "hit": true
+        },
+        {
+          "type": "gap",
+          "actor": "b",
+          "prop": "table",
+          "first": 171,
+          "last": 186,
+          "iou": 1,
+          "hit": true
+        },
+        {
+          "type": "drift",
+          "actor": "b",
+          "prop": "table",
+          "first": 193,
+          "last": 202,
+          "iou": 1,
+          "hit": true
+        }
+      ],
+      "unmatched": [],
+      "found": [
+        {
+          "type": "early",
+          "actor": "b",
+          "prop": "table",
+          "first": 38,
+          "last": 46,
+          "peak": 0.02300000000000002,
+          "unit": "m",
+          "threshold": 0.001914,
+          "severity": "major"
+        },
+        {
+          "type": "slip",
+          "actor": "b",
+          "prop": "table",
+          "first": 111,
+          "last": 117,
+          "peak": 0.013999999999999999,
+          "unit": "m",
+          "threshold": 0.003828,
+          "severity": "major"
+        },
+        {
+          "type": "root",
+          "actor": "b",
+          "prop": "table",
+          "first": 124,
+          "last": 125,
+          "peak": 0.05500000000000005,
+          "unit": "m",
+          "threshold": 0.026796,
+          "severity": "critical"
+        },
+        {
+          "type": "flexion",
+          "actor": "b",
+          "prop": "table",
+          "first": 131,
+          "last": 139,
+          "peak": 162.72001381715378,
+          "unit": "deg",
+          "threshold": 154,
+          "severity": "critical"
+        },
+        {
+          "type": "pole",
+          "actor": "b",
+          "prop": "table",
+          "first": 146,
+          "last": 147,
+          "peak": 179.9774195136888,
+          "unit": "deg",
+          "threshold": 80,
+          "severity": "major"
+        },
+        {
+          "type": "penetration",
+          "actor": "b",
+          "prop": "table",
+          "first": 152,
+          "last": 167,
+          "peak": 0.007999999999999919,
+          "unit": "m",
+          "threshold": 0.001914,
+          "severity": "critical"
+        },
+        {
+          "type": "gap",
+          "actor": "b",
+          "prop": "table",
+          "first": 171,
+          "last": 186,
+          "peak": 0.008000000000000096,
+          "unit": "m",
+          "threshold": 0.001914,
+          "severity": "major"
+        },
+        {
+          "type": "drift",
+          "actor": "b",
+          "prop": "table",
+          "first": 193,
+          "last": 202,
+          "peak": 0.01100000000000001,
+          "unit": "m",
+          "threshold": 0.002871,
+          "severity": "major"
+        }
+      ],
+      "controls": 2,
+      "flagged": 0
+    },
+    {
+      "clip": "tool",
+      "scores": [
+        {
+          "type": "early",
+          "actor": "b",
+          "prop": "tool",
+          "first": 20,
+          "last": 28,
+          "iou": 1,
+          "hit": true
+        },
+        {
+          "type": "slip",
+          "actor": "b",
+          "prop": "tool",
+          "first": 93,
+          "last": 99,
+          "iou": 1,
+          "hit": true
+        },
+        {
+          "type": "root",
+          "actor": "b",
+          "prop": "tool",
+          "first": 106,
+          "last": 106,
+          "iou": 1,
+          "hit": true
+        },
+        {
+          "type": "flexion",
+          "actor": "b",
+          "prop": "tool",
+          "first": 113,
+          "last": 121,
+          "iou": 1,
+          "hit": true
+        },
+        {
+          "type": "pole",
+          "actor": "b",
+          "prop": "tool",
+          "first": 128,
+          "last": 128,
+          "iou": 1,
+          "hit": true
+        },
+        {
+          "type": "penetration",
+          "actor": "b",
+          "prop": "tool",
+          "first": 134,
+          "last": 149,
+          "iou": 1,
+          "hit": true
+        },
+        {
+          "type": "gap",
+          "actor": "b",
+          "prop": "tool",
+          "first": 153,
+          "last": 168,
+          "iou": 1,
+          "hit": true
+        },
+        {
+          "type": "drift",
+          "actor": "b",
+          "prop": "tool",
+          "first": 175,
+          "last": 184,
+          "iou": 1,
+          "hit": true
+        }
+      ],
+      "unmatched": [],
+      "found": [
+        {
+          "type": "early",
+          "actor": "b",
+          "prop": "tool",
+          "first": 20,
+          "last": 28,
+          "peak": 0.022999999999999937,
+          "unit": "m",
+          "threshold": 0.001914,
+          "severity": "major"
+        },
+        {
+          "type": "slip",
+          "actor": "b",
+          "prop": "tool",
+          "first": 93,
+          "last": 99,
+          "peak": 0.013999999999999999,
+          "unit": "m",
+          "threshold": 0.003828,
+          "severity": "major"
+        },
+        {
+          "type": "root",
+          "actor": "b",
+          "prop": "tool",
+          "first": 106,
+          "last": 107,
+          "peak": 0.05500000000000005,
+          "unit": "m",
+          "threshold": 0.026796,
+          "severity": "critical"
+        },
+        {
+          "type": "flexion",
+          "actor": "b",
+          "prop": "tool",
+          "first": 113,
+          "last": 121,
+          "peak": 162.72001381715378,
+          "unit": "deg",
+          "threshold": 154,
+          "severity": "critical"
+        },
+        {
+          "type": "pole",
+          "actor": "b",
+          "prop": "tool",
+          "first": 128,
+          "last": 129,
+          "peak": 179.43327945931475,
+          "unit": "deg",
+          "threshold": 80,
+          "severity": "major"
+        },
+        {
+          "type": "penetration",
+          "actor": "b",
+          "prop": "tool",
+          "first": 134,
+          "last": 149,
+          "peak": 0.008000000000000161,
+          "unit": "m",
+          "threshold": 0.001914,
+          "severity": "critical"
+        },
+        {
+          "type": "gap",
+          "actor": "b",
+          "prop": "tool",
+          "first": 153,
+          "last": 168,
+          "peak": 0.007999999999999998,
+          "unit": "m",
+          "threshold": 0.001914,
+          "severity": "major"
+        },
+        {
+          "type": "drift",
+          "actor": "b",
+          "prop": "tool",
+          "first": 175,
+          "last": 184,
+          "peak": 0.011000000000000065,
+          "unit": "m",
+          "threshold": 0.002871,
+          "severity": "major"
+        }
+      ],
+      "controls": 3,
+      "flagged": 0
+    }
+  ],
+  "variations": [
+    {
+      "name": "a-table",
+      "actorX": -0.03,
+      "tableY": 0.84,
+      "peak": {
+        "gap": 5.898059818321144e-17,
+        "penetration": 5.204170427930421e-18,
+        "drift": 0,
+        "slip": 0,
+        "root": 0.00030878395187372565,
+        "pole": 1.872797321881864,
+        "flexion": 135.16013083097604,
+        "early": 0,
+        "span": 0,
+        "angle": 0,
+        "torso": 0
+      }
+    },
+    {
+      "name": "a-table",
+      "actorX": 0.03,
+      "tableY": 0.89,
+      "peak": {
+        "gap": 5.898059818321144e-17,
+        "penetration": 5.204170427930421e-18,
+        "drift": 0,
+        "slip": 0,
+        "root": 0.00030878395187372565,
+        "pole": 2.196927943020394,
+        "flexion": 140.0406949110061,
+        "early": 0,
+        "span": 0,
+        "angle": 0,
+        "torso": 0
+      }
+    },
+    {
+      "name": "a-cup",
+      "actorX": -0.03,
+      "tableY": 0.84,
+      "peak": {
+        "gap": 3.642919299551295e-17,
+        "penetration": 8.326672684688674e-17,
+        "drift": 2.7755575615628914e-17,
+        "slip": 0,
+        "root": 0.010545902825006375,
+        "pole": 2.401895822887514,
+        "flexion": 149.47516338447528,
+        "early": 2.7755575615628914e-17,
+        "span": 0,
+        "angle": 0,
+        "torso": 0
+      }
+    },
+    {
+      "name": "a-cup",
+      "actorX": 0.03,
+      "tableY": 0.89,
+      "peak": {
+        "gap": 3.642919299551295e-17,
+        "penetration": 8.326672684688674e-17,
+        "drift": 2.7755575615628914e-17,
+        "slip": 0,
+        "root": 0.010545902825006375,
+        "pole": 2.7569466014523107,
+        "flexion": 147.45543926563263,
+        "early": 2.7755575615628914e-17,
+        "span": 0,
+        "angle": 0,
+        "torso": 0
+      }
+    },
+    {
+      "name": "a-tool",
+      "actorX": -0.03,
+      "tableY": 0.84,
+      "peak": {
+        "gap": 7.28583859910259e-17,
+        "penetration": 2.1163626406917047e-16,
+        "drift": 1.2963213753218435e-16,
+        "slip": 0,
+        "root": 0.0005248055555555631,
+        "pole": 5.206170049341486,
+        "flexion": 140.71689368887053,
+        "early": 2.7755575615628914e-17,
+        "span": 1.1102230246251565e-16,
+        "angle": 0.0000024148365394514667,
+        "torso": 0
+      }
+    },
+    {
+      "name": "a-tool",
+      "actorX": 0.03,
+      "tableY": 0.89,
+      "peak": {
+        "gap": 7.28583859910259e-17,
+        "penetration": 2.1163626406917047e-16,
+        "drift": 1.2963213753218435e-16,
+        "slip": 0,
+        "root": 0.0005248055555555631,
+        "pole": 5.903473601941586,
+        "flexion": 144.36563693499755,
+        "early": 2.7755575615628914e-17,
+        "span": 1.1102230246251565e-16,
+        "angle": 0.0000024148365394514667,
+        "torso": 0
+      }
+    },
+    {
+      "name": "b-table",
+      "actorX": -0.03,
+      "tableY": 0.84,
+      "peak": {
+        "gap": 8.847089727481716e-17,
+        "penetration": 2.2551405187698492e-17,
+        "drift": 0,
+        "slip": 0,
+        "root": 0.00029550624194318864,
+        "pole": 2.177368281541331,
+        "flexion": 139.1374482513328,
+        "early": 0,
+        "span": 0,
+        "angle": 0,
+        "torso": 0
+      }
+    },
+    {
+      "name": "b-table",
+      "actorX": 0.03,
+      "tableY": 0.89,
+      "peak": {
+        "gap": 8.847089727481716e-17,
+        "penetration": 2.2551405187698492e-17,
+        "drift": 0,
+        "slip": 0,
+        "root": 0.00029550624194318864,
+        "pole": 2.599807729542338,
+        "flexion": 144.21577646057128,
+        "early": 0,
+        "span": 0,
+        "angle": 0,
+        "torso": 0
+      }
+    },
+    {
+      "name": "b-cup",
+      "actorX": -0.03,
+      "tableY": 0.84,
+      "peak": {
+        "gap": 4.336808689942018e-17,
+        "penetration": 7.112366251504909e-17,
+        "drift": 2.7755575615628914e-17,
+        "slip": 0,
+        "root": 0.010485375478789659,
+        "pole": 2.6604818692950323,
+        "flexion": 148.25091595547954,
+        "early": 2.7755575615628914e-17,
+        "span": 0,
+        "angle": 0,
+        "torso": 0
+      }
+    },
+    {
+      "name": "b-cup",
+      "actorX": 0.03,
+      "tableY": 0.89,
+      "peak": {
+        "gap": 3.642919299551295e-17,
+        "penetration": 7.112366251504909e-17,
+        "drift": 2.7755575615628914e-17,
+        "slip": 0,
+        "root": 0.010485375478789659,
+        "pole": 3.101099567138695,
+        "flexion": 145.80046814868015,
+        "early": 2.7755575615628914e-17,
+        "span": 0,
+        "angle": 0,
+        "torso": 0
+      }
+    },
+    {
+      "name": "b-tool",
+      "actorX": -0.03,
+      "tableY": 0.84,
+      "peak": {
+        "gap": 6.418476861114186e-17,
+        "penetration": 2.0296264668928643e-16,
+        "drift": 1.3643795886305935e-16,
+        "slip": 0,
+        "root": 0.0005022389166666752,
+        "pole": 6.297908648402282,
+        "flexion": 145.15917577632896,
+        "early": 2.7755575615628914e-17,
+        "span": 1.1102230246251565e-16,
+        "angle": 0.0000024148365394514667,
+        "torso": 0
+      }
+    },
+    {
+      "name": "b-tool",
+      "actorX": 0.03,
+      "tableY": 0.89,
+      "peak": {
+        "gap": 6.418476861114186e-17,
+        "penetration": 1.960237527853792e-16,
+        "drift": 1.2521291248720054e-16,
+        "slip": 0,
+        "root": 0.0005022389166666752,
+        "pole": 7.220659062938885,
+        "flexion": 148.63454736938738,
+        "early": 2.7755575615628914e-17,
+        "span": 1.1102230246251565e-16,
+        "angle": 0.0000024148365394514667,
+        "torso": 0
+      }
+    }
+  ],
+  "rejected": [
+    [
+      "no fingers",
+      "UNWEIGHTED_FINGERS"
+    ],
+    [
+      "no weights",
+      "UNWEIGHTED_FINGERS"
+    ],
+    [
+      "impossible grip",
+      "CONFLICTING_ANCHORS"
+    ],
+    [
+      "no seeds survive",
+      "NO_FEASIBLE_SEED"
+    ],
+    [
+      "all imperfect",
+      "REGRESSION"
+    ],
+    [
+      "reach",
+      "tool a 2 0 UNREACHABLE_TARGET 1.3695000543114957 outside 0,0.688; move stance toward target"
+    ],
+    [
+      "pole",
+      "POLE_UNDEFINED"
+    ]
+  ],
+  "metrics": {
+    "recall": {
+      "x": 24,
+      "n": 24,
+      "rate": 1,
+      "ci95": [
+        0.8620194241710247,
+        1
+      ]
+    },
+    "fpr": {
+      "x": 0,
+      "n": 18,
+      "rate": 0,
+      "ci95": [
+        0,
+        0.1758845505823749
+      ]
+    },
+    "unmatched": 0
+  },
+  "durationMs": 15673
+}

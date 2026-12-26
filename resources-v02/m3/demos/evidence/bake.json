@@ -1,0 +1,488 @@
+[
+  {
+    "id": "a-table-raw",
+    "fps": 30,
+    "last": 180,
+    "sha256": "a3246469952990b196ad5b69bef75faa18550460e9f78965759c1930eaf2d1b6",
+    "bytes": 648565,
+    "roundedBytes": 432026,
+    "gzipBytes": 47222,
+    "peakBefore": {
+      "gap": 0,
+      "penetration": 0.024000000000000028,
+      "drift": 0.02400000000000002,
+      "slip": 0
+    },
+    "peakAfter": {
+      "gap": 0,
+      "penetration": 0.024000000000000028,
+      "drift": 0.02400000000000002,
+      "slip": 0
+    },
+    "maxDelta": {
+      "gap": 0,
+      "penetration": 0,
+      "drift": 0,
+      "slip": 0
+    }
+  },
+  {
+    "id": "a-table-fixed",
+    "fps": 30,
+    "last": 180,
+    "sha256": "255c432bf15ffcd9d4879cadddde45ce743c05480392aa53156e0197322562c0",
+    "bytes": 648522,
+    "roundedBytes": 431955,
+    "gzipBytes": 47228,
+    "peakBefore": {
+      "gap": 5.898059818321144e-17,
+      "penetration": 5.204170427930421e-18,
+      "drift": 0,
+      "slip": 0
+    },
+    "peakAfter": {
+      "gap": 5.898059818321144e-17,
+      "penetration": 5.204170427930421e-18,
+      "drift": 0,
+      "slip": 0
+    },
+    "maxDelta": {
+      "gap": 0,
+      "penetration": 0,
+      "drift": 0,
+      "slip": 0
+    }
+  },
+  {
+    "id": "a-table-slip",
+    "fps": 30,
+    "last": 180,
+    "sha256": "c13c02c291e57d5ddacf94f60f65f848d5703e26adf88cbf8de28e102b360626",
+    "bytes": 649840,
+    "roundedBytes": 432039,
+    "gzipBytes": 47583,
+    "peakBefore": {
+      "gap": 5.898059818321144e-17,
+      "penetration": 5.204170427930421e-18,
+      "drift": 0,
+      "slip": 0.045
+    },
+    "peakAfter": {
+      "gap": 5.898059818321144e-17,
+      "penetration": 5.204170427930421e-18,
+      "drift": 0,
+      "slip": 0.045
+    },
+    "maxDelta": {
+      "gap": 0,
+      "penetration": 0,
+      "drift": 0,
+      "slip": 4.0427599613118703e-7
+    }
+  },
+  {
+    "id": "a-cup-raw",
+    "fps": 30,
+    "last": 480,
+    "sha256": "65b9a3c151573dbf57287ca35d1a37ffd787a6a12bd908154335922c25e04c4c",
+    "bytes": 1845418,
+    "roundedBytes": 1197108,
+    "gzipBytes": 133183,
+    "peakBefore": {
+      "gap": 0.03496471262044317,
+      "penetration": 0.03427476018470502,
+      "drift": 0.0367151195013717,
+      "slip": 0
+    },
+    "peakAfter": {
+      "gap": 0.03496574103944052,
+      "penetration": 0.03427569945994137,
+      "drift": 0.03671619574520213,
+      "slip": 5.551115123125783e-17
+    },
+    "maxDelta": {
+      "gap": 0.0000010284189974341107,
+      "penetration": 0.0000010503816006146582,
+      "drift": 0.0000010762438305070288,
+      "slip": 5.551115123125783e-17
+    }
+  },
+  {
+    "id": "a-cup-fixed",
+    "fps": 30,
+    "last": 480,
+    "sha256": "da45c3ded31162cf2606614d06b1cf7a39d1f9e62a78edabd7c14845456a4cba",
+    "bytes": 1846560,
+    "roundedBytes": 1197714,
+    "gzipBytes": 131753,
+    "peakBefore": {
+      "gap": 3.642919299551295e-17,
+      "penetration": 7.632783294297951e-17,
+      "drift": 2.7755575615628914e-17,
+      "slip": 0
+    },
+    "peakAfter": {
+      "gap": 3.232255252338945e-8,
+      "penetration": 3.873612293980866e-7,
+      "drift": 0,
+      "slip": 5.551115123125783e-17
+    },
+    "maxDelta": {
+      "gap": 3.232255252338945e-8,
+      "penetration": 3.8736122934257544e-7,
+      "drift": 2.7755575615628914e-17,
+      "slip": 5.551115123125783e-17
+    }
+  },
+  {
+    "id": "a-cup-slip",
+    "fps": 30,
+    "last": 480,
+    "sha256": "4ec9ebeefe12ac3e03f7ccaf2dd0d444c994831035496086b100edffa2b38b6f",
+    "bytes": 1846563,
+    "roundedBytes": 1197798,
+    "gzipBytes": 132123,
+    "peakBefore": {
+      "gap": 3.642919299551295e-17,
+      "penetration": 7.632783294297951e-17,
+      "drift": 2.7755575615628914e-17,
+      "slip": 0.045
+    },
+    "peakAfter": {
+      "gap": 3.232255252338945e-8,
+      "penetration": 3.873612293980866e-7,
+      "drift": 0,
+      "slip": 0.04500000000000003
+    },
+    "maxDelta": {
+      "gap": 3.232255252338945e-8,
+      "penetration": 3.8736122934257544e-7,
+      "drift": 2.7755575615628914e-17,
+      "slip": 4.042759961658815e-7
+    }
+  },
+  {
+    "id": "a-tool-raw",
+    "fps": 30,
+    "last": 210,
+    "sha256": "689ba3614f5108115b5955d62bd2030c58e363c4b783dffdb76e3940d7b34d6e",
+    "bytes": 849704,
+    "roundedBytes": 534157,
+    "gzipBytes": 58933,
+    "peakBefore": {
+      "gap": 0.037278453259986674,
+      "penetration": 0.03451817327810507,
+      "drift": 0.036715119501371754,
+      "slip": 0
+    },
+    "peakAfter": {
+      "gap": 0.037279184832588116,
+      "penetration": 0.034518612297348525,
+      "drift": 0.03671577585856147,
+      "slip": 0
+    },
+    "maxDelta": {
+      "gap": 0.0000010063127993537035,
+      "penetration": 9.776741083343532e-7,
+      "drift": 8.695165428021512e-7,
+      "slip": 0
+    }
+  },
+  {
+    "id": "a-tool-fixed",
+    "fps": 30,
+    "last": 210,
+    "sha256": "962e3ad53257a3f23c8ab3b7a178b512ba4c18b6ad262d8f47b175cfe4d2c542",
+    "bytes": 850896,
+    "roundedBytes": 532736,
+    "gzipBytes": 55797,
+    "peakBefore": {
+      "gap": 7.28583859910259e-17,
+      "penetration": 1.9081958235744878e-16,
+      "drift": 1.2963213753218435e-16,
+      "slip": 0
+    },
+    "peakAfter": {
+      "gap": 8.883190924981882e-7,
+      "penetration": 0.0000013683461058712487,
+      "drift": 0.000001204685838988154,
+      "slip": 0
+    },
+    "maxDelta": {
+      "gap": 8.883190924791062e-7,
+      "penetration": 0.000001368346105749818,
+      "drift": 0.0000012046858389535162,
+      "slip": 0
+    }
+  },
+  {
+    "id": "a-tool-slip",
+    "fps": 30,
+    "last": 210,
+    "sha256": "ad8e07f0792d903adc7eeb02653e77b763052749f648b40428e71cf1641dc8b3",
+    "bytes": 853566,
+    "roundedBytes": 532820,
+    "gzipBytes": 56190,
+    "peakBefore": {
+      "gap": 7.28583859910259e-17,
+      "penetration": 1.9081958235744878e-16,
+      "drift": 1.2963213753218435e-16,
+      "slip": 0.045
+    },
+    "peakAfter": {
+      "gap": 8.883190924981882e-7,
+      "penetration": 0.0000013683461058712487,
+      "drift": 0.000001204685838988154,
+      "slip": 0.045
+    },
+    "maxDelta": {
+      "gap": 8.883190924791062e-7,
+      "penetration": 0.000001368346105749818,
+      "drift": 0.0000012046858389535162,
+      "slip": 4.0427599612424814e-7
+    }
+  },
+  {
+    "id": "b-table-raw",
+    "fps": 30,
+    "last": 180,
+    "sha256": "a8a7248f492e667b8228fc894736376411691fc25fd95ffc3834aae5743ca771",
+    "bytes": 847565,
+    "roundedBytes": 519511,
+    "gzipBytes": 48304,
+    "peakBefore": {
+      "gap": 0,
+      "penetration": 0.024000000000000042,
+      "drift": 0.02400000000000002,
+      "slip": 0
+    },
+    "peakAfter": {
+      "gap": 0,
+      "penetration": 0.024000399999999943,
+      "drift": 0.02400000000000002,
+      "slip": 0
+    },
+    "maxDelta": {
+      "gap": 0,
+      "penetration": 3.9999999990047996e-7,
+      "drift": 0,
+      "slip": 0
+    }
+  },
+  {
+    "id": "b-table-fixed",
+    "fps": 30,
+    "last": 180,
+    "sha256": "16862c3bba9243fe6528dab8a991a035fcc7bcb6f752ddaa72337aef25beb676",
+    "bytes": 846716,
+    "roundedBytes": 519453,
+    "gzipBytes": 48287,
+    "peakBefore": {
+      "gap": 8.847089727481716e-17,
+      "penetration": 2.2551405187698492e-17,
+      "drift": 0,
+      "slip": 0
+    },
+    "peakAfter": {
+      "gap": 5.000000000161126e-7,
+      "penetration": 3.9999999992303137e-7,
+      "drift": 0,
+      "slip": 0
+    },
+    "maxDelta": {
+      "gap": 4.999999999276417e-7,
+      "penetration": 3.9999999990047996e-7,
+      "drift": 0,
+      "slip": 0
+    }
+  },
+  {
+    "id": "b-table-slip",
+    "fps": 30,
+    "last": 180,
+    "sha256": "99b6afdb25b9f0342b76804f71f07d63e3c47a373628784e67610ade76a4d1a0",
+    "bytes": 847837,
+    "roundedBytes": 519521,
+    "gzipBytes": 48650,
+    "peakBefore": {
+      "gap": 8.847089727481716e-17,
+      "penetration": 2.2551405187698492e-17,
+      "drift": 0,
+      "slip": 0.045
+    },
+    "peakAfter": {
+      "gap": 5.000000000161126e-7,
+      "penetration": 3.9999999992303137e-7,
+      "drift": 0,
+      "slip": 0.045
+    },
+    "maxDelta": {
+      "gap": 4.999999999276417e-7,
+      "penetration": 3.9999999990047996e-7,
+      "drift": 0,
+      "slip": 4.0427599613118703e-7
+    }
+  },
+  {
+    "id": "b-cup-raw",
+    "fps": 30,
+    "last": 480,
+    "sha256": "3617f1dc2cf3b45789e67385ebe262132a1f020d8608db7842b387b7091eaa6e",
+    "bytes": 2331556,
+    "roundedBytes": 1397649,
+    "gzipBytes": 136088,
+    "peakBefore": {
+      "gap": 0.03457624472194856,
+      "penetration": 0.034451285890249386,
+      "drift": 0.03671511950137171,
+      "slip": 0
+    },
+    "peakAfter": {
+      "gap": 0.0345769100366225,
+      "penetration": 0.03445201388773512,
+      "drift": 0.03671612682459849,
+      "slip": 5.551115123125783e-17
+    },
+    "maxDelta": {
+      "gap": 0.0000012158846995902195,
+      "penetration": 0.0000013117795129580223,
+      "drift": 0.0000010322595512674004,
+      "slip": 5.551115123125783e-17
+    }
+  },
+  {
+    "id": "b-cup-fixed",
+    "fps": 30,
+    "last": 480,
+    "sha256": "8cee4f6cbeed0caa277a327ca40a7e274c8bb9075cc4a093d5f5f307c9e3938e",
+    "bytes": 2335736,
+    "roundedBytes": 1398448,
+    "gzipBytes": 134294,
+    "peakBefore": {
+      "gap": 3.642919299551295e-17,
+      "penetration": 6.418476861114186e-17,
+      "drift": 2.7755575615628914e-17,
+      "slip": 0
+    },
+    "peakAfter": {
+      "gap": 1.8950606254543312e-7,
+      "penetration": 2.672284167021949e-7,
+      "drift": 0,
+      "slip": 5.551115123125783e-17
+    },
+    "maxDelta": {
+      "gap": 1.8950606254543312e-7,
+      "penetration": 2.672284166727046e-7,
+      "drift": 2.7755575615628914e-17,
+      "slip": 5.551115123125783e-17
+    }
+  },
+  {
+    "id": "b-cup-slip",
+    "fps": 30,
+    "last": 480,
+    "sha256": "4eab35fd959c4c5ceaf901efb8576358d9ad38e7a7db0386218a7c6879cd5023",
+    "bytes": 2335160,
+    "roundedBytes": 1398516,
+    "gzipBytes": 134657,
+    "peakBefore": {
+      "gap": 3.642919299551295e-17,
+      "penetration": 6.418476861114186e-17,
+      "drift": 2.7755575615628914e-17,
+      "slip": 0.045
+    },
+    "peakAfter": {
+      "gap": 1.8950606254543312e-7,
+      "penetration": 2.672284167021949e-7,
+      "drift": 0,
+      "slip": 0.04500000000000003
+    },
+    "maxDelta": {
+      "gap": 1.8950606254543312e-7,
+      "penetration": 2.672284166727046e-7,
+      "drift": 2.7755575615628914e-17,
+      "slip": 4.042759961658815e-7
+    }
+  },
+  {
+    "id": "b-tool-raw",
+    "fps": 30,
+    "last": 210,
+    "sha256": "a789a523e5e1967919cd6eb34579fef1d003f2f4f8d0c726f41b5a8302397c15",
+    "bytes": 967057,
+    "roundedBytes": 607823,
+    "gzipBytes": 60208,
+    "peakBefore": {
+      "gap": 0.03588429887643168,
+      "penetration": 0.03423522964014448,
+      "drift": 0.03671511950137176,
+      "slip": 0
+    },
+    "peakAfter": {
+      "gap": 0.0358846883682365,
+      "penetration": 0.03423546922358235,
+      "drift": 0.03671577099790985,
+      "slip": 0
+    },
+    "maxDelta": {
+      "gap": 0.0000014696589398510707,
+      "penetration": 0.0000014310527632344083,
+      "drift": 0.0000010899730454108636,
+      "slip": 0
+    }
+  },
+  {
+    "id": "b-tool-fixed",
+    "fps": 30,
+    "last": 210,
+    "sha256": "6a97b575f309bad02884d447af4374226d86fc888e01ade37f8112f364e787db",
+    "bytes": 970237,
+    "roundedBytes": 608195,
+    "gzipBytes": 56900,
+    "peakBefore": {
+      "gap": 5.377642775528102e-17,
+      "penetration": 2.0296264668928643e-16,
+      "drift": 1.3643795886305935e-16,
+      "slip": 0
+    },
+    "peakAfter": {
+      "gap": 0.0000011730018758902144,
+      "penetration": 0.0000015191556687835922,
+      "drift": 0.0000011854815505747196,
+      "slip": 0
+    },
+    "maxDelta": {
+      "gap": 0.0000011730018758711325,
+      "penetration": 0.000001519155668677774,
+      "drift": 0.0000011854815504879445,
+      "slip": 0
+    }
+  },
+  {
+    "id": "b-tool-slip",
+    "fps": 30,
+    "last": 210,
+    "sha256": "8578a4f85f5f8b9f3e285ad7081e33afbfa0f4cea407380a2ec93af581a8e5cc",
+    "bytes": 972482,
+    "roundedBytes": 608263,
+    "gzipBytes": 57291,
+    "peakBefore": {
+      "gap": 5.377642775528102e-17,
+      "penetration": 2.0296264668928643e-16,
+      "drift": 1.3643795886305935e-16,
+      "slip": 0.045
+    },
+    "peakAfter": {
+      "gap": 0.0000011730018758902144,
+      "penetration": 0.0000015191556687835922,
+      "drift": 0.0000011854815505747196,
+      "slip": 0.045
+    },
+    "maxDelta": {
+      "gap": 0.0000011730018758711325,
+      "penetration": 0.000001519155668677774,
+      "drift": 0.0000011854815504879445,
+      "slip": 4.0427599612424814e-7
+    }
+  }
+]

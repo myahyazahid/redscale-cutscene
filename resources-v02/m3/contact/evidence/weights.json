@@ -1,0 +1,53 @@
+{
+  "rocket": {
+    "sha": "52c777f370ffa82fff0ab5ddebdfd23fd14a57076386a9d273af8304431621d6",
+    "motion": "325d452b39c233d428043fa6ba1b9a17338217e5a92532fdf411c66e390c2a76",
+    "moved": 165,
+    "matchM1": true,
+    "clip": "drink",
+    "sample": 5.354999828338623,
+    "vertices": 1874,
+    "weighted": 30,
+    "invalid": 0,
+    "eligible": true,
+    "zeroedCopy": {
+      "weighted": 0,
+      "invalid": 977,
+      "eligible": false
+    }
+  },
+  "kin": {
+    "sha": "3d1306e089f6374dc48fa6eb1354e94bd2ef4a8b1a90886ae23821cbfda93d3d",
+    "motion": "5fdd3c2a8476c74119b4a5f1e56c74f5b3410338d8103144052a0fa7de41e2c4",
+    "moved": 186,
+    "matchM1": true,
+    "clip": "Action_pick_up_from_a_table",
+    "sample": 0.36000000536441806,
+    "vertices": 2692,
+    "weighted": 30,
+    "invalid": 0,
+    "eligible": true,
+    "zeroedCopy": {
+      "weighted": 0,
+      "invalid": 2078,
+      "eligible": false
+    }
+  },
+  "accad": {
+    "sha": "d8ef5c1760e05f2158b9f8ae20e59b25ead66e48ae478d756695fb06e10291ce",
+    "motion": "d8ef5c1760e05f2158b9f8ae20e59b25ead66e48ae478d756695fb06e10291ce",
+    "moved": 21,
+    "matchM1": true,
+    "clip": "PickUpBox",
+    "sample": 2.8199970960617065,
+    "vertices": 12672,
+    "weighted": 0,
+    "invalid": 0,
+    "eligible": false,
+    "zeroedCopy": {
+      "weighted": 0,
+      "invalid": 0,
+      "eligible": false
+    }
+  }
+}

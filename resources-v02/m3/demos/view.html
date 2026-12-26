@@ -1,0 +1,24 @@
+<!doctype html><html lang="id"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Redscale · Laboratorium kontak</title>
+<style>
+*{box-sizing:border-box}body{background:#10191c;color:#e9f1e9;margin:0;font:15px/1.45 system-ui}main{max-width:1220px;width:94vw;margin:18px auto 36px}header,nav,section,footer,aside{display:flex;flex-wrap:wrap;align-items:center;gap:10px}header{justify-content:space-between;border-bottom:1px solid #374a4c;padding:10px 0 14px}header b{letter-spacing:.17em;color:#ffba76}h1{font-size:clamp(24px,3vw,36px);margin:18px 0;letter-spacing:-.04em}header a{color:#96daca}small,output,footer{font:13px/1.35 ui-monospace,monospace;color:#afc2c2}nav{margin-bottom:14px}select,button{font:inherit;color:inherit;border-radius:8px;border:1px solid #415153;background:#1f2d30;padding:8px 10px;cursor:pointer;max-width:100%}button:hover,select:hover{border-color:#ffba76}#play{background:#ffba76;color:#162122;border-color:transparent;font-weight:700;min-width:82px}label{display:flex;align-items:center;gap:6px}#host{margin-left:auto}input{accent-color:#ffba76}figure{position:relative;margin:0;overflow:hidden;border:1px solid #4c5755;border-radius:12px;background:#152326}canvas{width:100%;aspect-ratio:16/9;display:block}#phase,figcaption{position:absolute;color:white;background:#10191ce0;border-radius:4px;top:12px;left:12px;padding:5px 10px;letter-spacing:.03em;font:13px ui-monospace,monospace}figcaption{left:auto;right:12px}section{margin:15px 0}#seek{flex:1;min-width:100px}#time{color:#e5f7f3}aside{margin-bottom:16px}#world{margin-left:auto;color:#89decb}footer{border-top:1px solid #334b4d;padding:12px 0;justify-content:space-between}#values{color:#eee5ce}#legend{padding:8px 0}#legend span{margin-right:12px}.warn{color:#ff975f!important}p{margin:5px 0;color:#b0c1c2;font-size:13px}button:disabled{cursor:wait;opacity:.5}@media(max-width:740px){#host,#world{margin-left:0}#phase,figcaption{font-size:10px;top:5px}figcaption{right:5px}#phase{left:5px}#values{line-height:1.8}main{margin-top:4px}select,button{font-size:13px}}
+</style>
+<main>
+<header><b>REDSCALE</b><small>M3 / T09 · STUDIO KONTAK</small><a href="review.html" target="_blank" rel="noopener">Penilaian A/B ↗</a></header>
+<h1>Gerak dan tumpuan</h1>
+<nav>
+<select aria-label="Adegan" id="clip"><option value="table">01 · Hand and Table</option><option selected value="cup">02 · The Cup Test</option><option value="tool">03 · Alat dua tangan</option></select>
+<select aria-label="Versi" id="version"><option value="fixed">Koreksi</option><option value="raw">Acuan cacat</option><option value="slip">Kandidat dengan slip</option></select>
+<select aria-label="Kamera" id="view"><option value="movie">Kamera adegan</option><option value="wide">Seluruh tubuh</option><option value="close">Detail kontak</option><option value="top">Atas</option><option value="side">Samping</option><option value="feet">Tumpuan kaki</option></select>
+<label><input type="checkbox" id="overlay">Zona</label>
+<select aria-label="Profil" id="host"><option value="a">Profil A</option><option value="b">Profil B</option></select>
+</nav>
+<figure><canvas id="frame" width="960" height="540"></canvas><output id="phase">Memuat…</output><figcaption id="index">30 fps</figcaption></figure>
+<p id="legend" hidden><span style="color:#55e1ed">● Telapak</span><span style="color:#ffad60">● Jari</span><span style="color:#cf9fff">● Ibu jari</span><span style="color:#89ea92">● Siku</span><span style="color:#68b7ff">● Kaki</span></p>
+<section><button id="play" disabled>Putar</button><input type="range" id="seek" aria-label="Bingkai" min="0" max="480" value="0"><output id="time"></output><select aria-label="Kecepatan" id="rate"><option value="1">1×</option><option value=".5">0,5×</option><option value=".25">0,25×</option></select></section>
+<aside><button id="skip">Lewati</button><button id="cancel">Batal</button><button id="replay">Arsip</button><button id="reset">Reset sesi</button><output id="world"></output></aside>
+<footer><output id="values"></output><span id="mission"></span></footer>
+<p>Panah kiri dan kanan untuk satu frame. Gunakan W/S setelah selesai untuk menguji kendali kamera. Ganti profil atau klip untuk memulai sesi baru.</p>
+<p>Pengukuran zona dalam milimeter. Nilai nol di luar fase wajib tidak berarti permukaan bersentuhan. Klip inspeksi tanpa audio.</p>
+</main>
+<script id="tracks" type="application/json">/*TRACKS*/</script><script>/*PLAYER*/</script></html>

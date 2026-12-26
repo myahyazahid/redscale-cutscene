@@ -1,0 +1,110 @@
+[
+  {
+    "h": "a",
+    "id": "door",
+    "out": [
+      {
+        "hz": 60,
+        "count": 420,
+        "hash": "5d24e7078f663005ae2b3d7b57ce929a086cb9d0877274d33f35a545e8b8fc6a",
+        "maxLag": 0
+      },
+      {
+        "hz": 144,
+        "count": 420,
+        "hash": "5d24e7078f663005ae2b3d7b57ce929a086cb9d0877274d33f35a545e8b8fc6a",
+        "maxLag": 0.005555555555556424
+      }
+    ]
+  },
+  {
+    "h": "a",
+    "id": "gate",
+    "out": [
+      {
+        "hz": 60,
+        "count": 390,
+        "hash": "3291d8185f0f0883bdda4f9a072e19c1d1c4323395c012060e5aa93572506e32",
+        "maxLag": 0
+      },
+      {
+        "hz": 144,
+        "count": 390,
+        "hash": "3291d8185f0f0883bdda4f9a072e19c1d1c4323395c012060e5aa93572506e32",
+        "maxLag": 0.005555555555556424
+      }
+    ]
+  },
+  {
+    "h": "a",
+    "id": "giant",
+    "out": [
+      {
+        "hz": 60,
+        "count": 330,
+        "hash": "bf1fafc7932aca70f006cbe22cfec2bcf3d381cd5e86f2928b674ca381f7b3d3",
+        "maxLag": 0
+      },
+      {
+        "hz": 144,
+        "count": 330,
+        "hash": "bf1fafc7932aca70f006cbe22cfec2bcf3d381cd5e86f2928b674ca381f7b3d3",
+        "maxLag": 0.005555555555556424
+      }
+    ]
+  },
+  {
+    "h": "b",
+    "id": "door",
+    "out": [
+      {
+        "hz": 60,
+        "count": 420,
+        "hash": "eae2841787c20c05b5d5342ab7483dc1c5188db1a8f54ed08f8ed5c850e9df84",
+        "maxLag": 0
+      },
+      {
+        "hz": 144,
+        "count": 420,
+        "hash": "eae2841787c20c05b5d5342ab7483dc1c5188db1a8f54ed08f8ed5c850e9df84",
+        "maxLag": 0.005555555555556424
+      }
+    ]
+  },
+  {
+    "h": "b",
+    "id": "gate",
+    "out": [
+      {
+        "hz": 60,
+        "count": 390,
+        "hash": "fb6273907956304810d699da84296c5a538d75ee8324dd0f83d59e9de53c8113",
+        "maxLag": 0
+      },
+      {
+        "hz": 144,
+        "count": 390,
+        "hash": "fb6273907956304810d699da84296c5a538d75ee8324dd0f83d59e9de53c8113",
+        "maxLag": 0.005555555555556424
+      }
+    ]
+  },
+  {
+    "h": "b",
+    "id": "giant",
+    "out": [
+      {
+        "hz": 60,
+        "count": 330,
+        "hash": "a87af61b108be8a5d7aa341680f192a8eda1c79d29053b31e9f4d5a1ce2a9d0d",
+        "maxLag": 0
+      },
+      {
+        "hz": 144,
+        "count": 330,
+        "hash": "a87af61b108be8a5d7aa341680f192a8eda1c79d29053b31e9f4d5a1ce2a9d0d",
+        "maxLag": 0.005555555555556424
+      }
+    ]
+  }
+]
