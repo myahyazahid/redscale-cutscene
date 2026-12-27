@@ -1,0 +1,36 @@
+{
+  "sha": {
+    "redscale-cutscene-0.4.0-rc.1.zip": "1a4b612924b1f3cbc96ae622052da125a93caff2d585f0861e43a849a5be163d",
+    "redscale-runtime-0.4.0-rc.1.zip": "e8266c040e3cc9923ce95d65b66a00dcd3d23aada3abcc6c0efa51cf32a2411f"
+  },
+  "fixture": {
+    "version": "0.4.0-rc.1",
+    "frames": 1800,
+    "returns": 5,
+    "disposed": 5,
+    "hosts": 2,
+    "schema": 2
+  },
+  "switch": [
+    {
+      "version": "previous",
+      "hash": "8106cfbe37aeb184e3823c3a366464baf6120caa4c968e277db08aa34739aa0e",
+      "neutral": false
+    },
+    {
+      "version": "candidate",
+      "hash": "771dbf1823ff0b7e0ff3af287890f88e1416f4f0b7dc5946304930f0e95f3db1",
+      "neutral": true
+    },
+    {
+      "version": "previous",
+      "hash": "8106cfbe37aeb184e3823c3a366464baf6120caa4c968e277db08aa34739aa0e",
+      "neutral": false
+    },
+    {
+      "version": "candidate",
+      "hash": "771dbf1823ff0b7e0ff3af287890f88e1416f4f0b7dc5946304930f0e95f3db1",
+      "neutral": true
+    }
+  ]
+}

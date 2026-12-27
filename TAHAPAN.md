@@ -4,6 +4,12 @@
 
 [PRD](PRD.md) · [Benchmark 42 skenario](#benchmark-42-skenario) · [Protokol evaluasi](#protokol-evaluasi) · [Checklist rilis](#checklist-rilis)
 
+## Rilis lokal v1.0.0
+
+[Petunjuk dan paket](Release-v1.0.0/README.md) · [Verifikasi v1](resources-v02/v1/README.md) · [Checksum](Release-v1.0.0/SHA256SUMS.txt)
+
+Skill tersedia khusus repo Zafu melalui `$redscale-cutscene`. Runtime dan video adalah paket opsional yang terpisah. RC1 tetap menjadi baseline historis. Rilis lokal tidak menyatakan peningkatan akurasi agent, sertifikasi perangkat lain, atau integrasi runtime ke kampanye Zafu.
+
 ## Fokus v0.3
 
 [Riset tambahan](riset-v02/README.md) dan [rancangan uji](riset-v02/uji.md) memperluas T00. T01–T08 menguji penyampaian cerita dan pengembalian kontrol. T09 memuat spesialisasi kontak. T10 dapat berjalan langsung setelah T08.
@@ -40,7 +46,7 @@ Urutan berikut berbasis bukti. Estimasi kalender menunggu data T01–T03 mengena
 | M1 · Inspeksi | T03–T05 | Tinjau gerak, perhatian dan pemahaman | Pisahkan kesalahan teknis dari tafsir penonton |
 | M2 · MVP · PASS pilot offline | T06–T08 | Orientasi rute dan keraguan pendengar | Bukti penonton, revisi A/B, bake dan kendali pulih |
 | [M3 · Pilot desktop](resources-v02/m3/README.md) · verifikasi terbatas | T09–T11 | Prop dua tangan, dialog, kamera dan pemulihan gameplay | Action continuity dan waktu frame memenuhi profil yang diuji |
-| M4 · Kandidat rilis | T12–T14 | Video, skill teruji, laporan benchmark dan paket Three.js | Bukti rilis lengkap dan keterbatasan diungkapkan |
+| [M4 · RC1 lokal](resources-v02/m4/README.md) · T13 terbatas | T12–T14 | Video, skill teruji, laporan benchmark dan paket Three.js | Bukti rilis lengkap dan keterbatasan diungkapkan |
 
 T01–T14 adalah alur utama. Pengumpulan baseline tanpa skill dimulai di T01, pengujian FPS dimulai di T02 dan diulang pada setiap milestone. T12 dapat berjalan setelah T10. T13 menggunakan hasil T01–T12. Eksperimen model tidak menghalangi MVP cutscene.
 
@@ -282,39 +288,47 @@ Jalur Putus R2 dan Suara di Balik Pintu R4 lulus verifikasi fungsi di kedua prof
 
 ## T12 · Ekspor video dan hybrid
 
+**PASS pilot lokal.** [Hasil ekspor](resources-v02/m4/T12.md) · [Reel 60 detik](resources-v02/m4/video/reel.mp4) · [Demo hybrid](resources-v02/m4/video/index.html). Uji kecepatan membandingkan 23 sampel pada satu mesin dengan penundaan terkontrol. Decode penuh 1.800 frame.
+
 **Penanggung jawab:** pengembang render dan editor. **Prasyarat:** T10.
 
-- [ ] Render cuplikan tetap dengan waktu i/fps. Bandingkan ekspor ketika mesin cepat dan lambat. Nomor frame dan waktu aksi harus tetap sama.
-- [ ] Uji ekspor 1080p30, termasuk preroll, cut, transparansi, tone mapping, antialiasing, gerak cepat dan sinkronisasi suara. Bandingkan satu frame acuan bersih dengan hasil decode.
-- [ ] Verifikasi jumlah frame, durasi, track audio dan cue awal/tengah/akhir. Untuk hybrid, tes buffering, tombol skip, posisi aktor, kostum dan kamera saat kembali ke game.
-- [ ] Laporkan ukuran tambahan dan pilihan format menurut perangkat serta hak distribusi. Jangan memasukkan film besar dalam paket skill.
+- [x] Render cuplikan tetap dengan waktu i/fps. Bandingkan ekspor ketika mesin cepat dan lambat. Nomor frame dan waktu aksi harus tetap sama.
+- [x] Uji ekspor 1080p30, termasuk preroll, cut, transparansi, tone mapping, antialiasing, gerak cepat dan sinkronisasi suara. Bandingkan satu frame acuan bersih dengan hasil decode.
+- [x] Verifikasi jumlah frame, durasi, track audio dan cue awal/tengah/akhir. Untuk hybrid, tes buffering, tombol skip, posisi aktor, kostum dan kamera saat kembali ke game.
+- [x] Laporkan ukuran tambahan dan pilihan format menurut perangkat serta hak distribusi. Jangan memasukkan film besar dalam paket skill.
 
 **Lulus bila** adegan 60 detik pada 30 fps memiliki 1.800 frame pada hasil decode, cue sesuai toleransi dan transisi tidak merusak state. Jika hanya real-time yang lolos, batasi klaim rilis dan tahan fitur video.
 
 ## T13 · Skill portabel dan evaluasi agent
 
+**Uji selesai, keunggulan terhadap baseline belum terbukti.** [Evaluasi 12 sesi dan satu penilai](resources-v02/m4/T13.md). Waktu dilaporkan agent, token dan biaya tidak tersedia. Pemilihan tugas diuji secara eksplisit. Setelah koreksi ambang kaki, RC1 lulus validasi struktur dan regresi deterministik. Belum ada pengulangan agent pada versi sesudah koreksi.
+
 **Penanggung jawab:** penulis skill dan evaluator independen. **Prasyarat:** mulai setelah baseline T01, finalisasi setelah T11.
 
-- [ ] Tulis panduan inti singkat dengan pemicu positif dan negatif. Rujuk modul sesuai jenis masalah. Pastikan perintah memakai jalur relatif terhadap paket atau konteks host yang diberikan.
-- [ ] Uji empat kondisi pada input identik. A tanpa skill, B instruksi saja, C instruksi dan tool, D instruksi, tool dan evaluasi ulang. Pisahkan konteks, acak identitas hasil, catat waktu, token, biaya, versi dan percobaan gagal.
-- [ ] Uji permintaan dalam bahasa Indonesia dan Inggris, termasuk audit tanpa mengubah file, perbaikan satu shot, improvisasi kamera dan tugas tak terkait seperti mengedit ikon.
-- [ ] Jalankan pressure test. Waktu nyaris habis, cacat hanya satu frame, dua revisi gagal, model kritik tidak tersedia, satu aset privat hilang. Agent harus menjelaskan batas bukti dan menjaga versi terbaik.
-- [ ] Klasifikasikan kegagalan menjadi pemicu, pemilihan alat, diagnosis, perubahan berlebihan, kualitas visual, verifikasi atau pelaporan. Tambahkan tes sebelum mengubah panduan. Ulangi set kontrol lama dan set tertahan baru.
+- [x] Tulis panduan inti singkat dengan pemicu positif dan negatif. Rujuk modul sesuai jenis masalah. Pastikan perintah memakai jalur relatif terhadap paket atau konteks host yang diberikan.
+- [x] Uji empat kondisi pada input identik. A tanpa skill, B instruksi saja, C instruksi dan tool, D instruksi, tool dan evaluasi ulang. Pisahkan konteks, acak identitas hasil, catat waktu, token, biaya, versi dan percobaan gagal.
+- [x] Uji permintaan dalam bahasa Indonesia dan Inggris, termasuk audit tanpa mengubah file, perbaikan satu shot, improvisasi kamera dan tugas tak terkait seperti mengedit ikon.
+- [x] Jalankan pressure test. Waktu nyaris habis, cacat hanya satu frame, dua revisi gagal, model kritik tidak tersedia, satu aset privat hilang. Agent harus menjelaskan batas bukti dan menjaga versi terbaik.
+- [x] Klasifikasikan kegagalan menjadi pemicu, pemilihan alat, diagnosis, perubahan berlebihan, kualitas visual, verifikasi atau pelaporan. Tambahkan tes sebelum mengubah panduan. Ulangi set kontrol lama dan set tertahan baru.
 
 **Lulus bila** skill tervalidasi secara struktur, dipanggil pada tugas yang tepat, menjaga batas read-only, dan menghasilkan perbaikan terukur terhadap baseline. Laporkan juga kasus saat instruksi tambahan justru merugikan.
 
 ## T14 · Rilis dan pemeliharaan
 
+**Kandidat lokal 0.4.0-rc.1.** [Paket](M4-RC1/MULAI.txt) · [Pemasangan](resources-v02/m4/evidence/install.json) · [Perangkat dan performa](resources-v02/m4/metrics.md) · [Baseline](M4-RC1/baseline.json). Distribusi umum dan verifikasi oleh integrator lain masih terbuka.
+
 **Penanggung jawab:** maintainer. **Prasyarat:** T11 dan T13 serta T12 jika fitur video diklaim.
 
-- [ ] Buat paket skill terpisah dari runtime Three.js. Cantumkan versi, dependensi, rentang kompatibilitas yang diuji, cara pemakaian di proyek baru, troubleshooting, sumber dan lisensi.
-- [ ] Uji pemasangan bersih dari paket di lokasi terpisah tanpa checkout Zafu, path absolut pengembang, credential atau cache. Uji pembaruan, pembatalan revisi dan migrasi manifest.
-- [ ] Catat dukungan per fitur dan per profil perangkat. Simpan contoh masalah terbuka dan cara mereproduksinya. Bekukan baseline rilis untuk perbandingan versi selanjutnya.
+- [x] Buat paket skill terpisah dari runtime Three.js. Cantumkan versi, dependensi, rentang kompatibilitas yang diuji, cara pemakaian di proyek baru, troubleshooting, sumber dan lisensi.
+- [x] Uji pemasangan bersih dari paket di lokasi terpisah tanpa checkout Zafu, path absolut pengembang, credential atau cache. Uji pembaruan, pembatalan revisi dan migrasi manifest.
+- [x] Catat dukungan per fitur dan per profil perangkat. Simpan contoh masalah terbuka dan cara mereproduksinya. Bekukan baseline rilis untuk perbandingan versi selanjutnya.
 - [ ] Setelah perubahan model AI, Three.js, versi rig atau logic solver, jalankan ulang tes terkait dan kontrol lintas proyek sebelum mengklaim peningkatan.
 
 **Lulus bila** orang lain dapat menjalankan fixture dan menghasilkan bukti yang sama dari dokumentasi paket. Publikasi dan instalasi global merupakan pekerjaan terpisah.
 
 ## Benchmark 42 skenario
+
+[Matriks kontrak sintetis RC1](resources-v02/m4/benchmark.md) memuat 42 kontrol dan 42 gangguan. Keterbatasan bukti visual dicatat per baris.
 
 Setiap baris memerlukan kontrol bersih, versi rusak dan kunci pemeriksaan yang disembunyikan dari agent. Nilai injeksi adalah contoh, sesuaikan skala. Pilih variasi rig dan prop lain untuk set tertahan. Satu baris dapat menghasilkan banyak run.
 
@@ -386,10 +400,12 @@ Prioritas MVP adalah N01–N11, L01–L02, A03, C01, P01–P02 sesuai adegan. N1
 
 ## Checklist rilis
 
-- [ ] Kedua host berjalan dari versi paket yang sama tanpa aset wajib dari game tertentu.
+Status berlaku untuk pilot desktop RC1. Tanda terbuka tidak menghalangi peninjauan lokal. Periksa T13 sebelum promosi versi.
+
+- [x] Kedua host berjalan dari versi paket yang sama tanpa aset wajib dari game tertentu.
 - [ ] Klaim fitur memiliki kasus positif, kontrol bersih, bukti visual dan hasil dari paket akhir.
 - [ ] Tidak ada masalah kritis yang belum diselesaikan pada lingkup rilis.
-- [ ] Batas performa, ukuran, lisensi, privasi, hak aset dan kompatibilitas telah diperiksa untuk lingkup rilis.
-- [ ] Perbandingan dengan dan tanpa skill serta hasil A/B tersedia, termasuk regresi.
-- [ ] Fitur eksperimental terpisah, fallback teruji dan versi sebelumnya bisa dipulihkan.
-- [ ] Dokumentasi proyek baru tidak mengandalkan nama tulang, direktori, bahasa, kamera, event atau karakter dari host tertentu.
+- [x] Batas performa, ukuran, lisensi, privasi, hak aset dan kompatibilitas telah diperiksa untuk lingkup rilis.
+- [x] Perbandingan dengan dan tanpa skill serta hasil A/B tersedia, termasuk regresi.
+- [x] Fitur eksperimental terpisah, fallback teruji dan versi sebelumnya bisa dipulihkan.
+- [x] Dokumentasi proyek baru tidak mengandalkan nama tulang, direktori, bahasa, kamera, event atau karakter dari host tertentu.

@@ -1,0 +1,1 @@
+{"name":"redscale-cutscene-runtime","version":"1.0.0","private":true,"files":["core.js","hybrid.js","manifest.js","three.txt","README.md"],"type":"module","exports":{".":"./core.js","./hybrid":"./hybrid.js","./manifest":"./manifest.js"},"scripts":{"test":"node verify.mjs"}}

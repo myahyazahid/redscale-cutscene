@@ -1,0 +1,434 @@
+{
+  "fast": {
+    "elapsed": 2042,
+    "out": [
+      {
+        "n": 0,
+        "t": 0,
+        "shot": "1 · track",
+        "key": "gate",
+        "start": 0,
+        "aa": true,
+        "hash": "c3e795d8609c8bfb65f019803374d602bb2dc9e2fe94db648a0c26e1df79966a"
+      },
+      {
+        "n": 29,
+        "t": 0,
+        "shot": "1 · track",
+        "key": "gate",
+        "start": 0,
+        "aa": true,
+        "hash": "c3e795d8609c8bfb65f019803374d602bb2dc9e2fe94db648a0c26e1df79966a"
+      },
+      {
+        "n": 30,
+        "t": 0,
+        "shot": "1 · track",
+        "key": "gate",
+        "start": 30,
+        "aa": true,
+        "hash": "59e0dbb78bbd4830f4399a06b415f83c9d800056ff3b8bda7e5b3879c394dad8"
+      },
+      {
+        "n": 104,
+        "t": 2.466666666666667,
+        "shot": "2 · hold",
+        "key": "gate",
+        "start": 30,
+        "aa": true,
+        "hash": "04132755fb04f6b01ee5f4ed7012be53b194e9708942fa341be113f84964a592"
+      },
+      {
+        "n": 155,
+        "t": 4.166666666666667,
+        "shot": "2 · hold",
+        "key": "gate",
+        "start": 30,
+        "aa": true,
+        "hash": "73b712e31eed04c3d6fa611658fddc3e1be6245792a1e3388874094aaf90f3d6"
+      },
+      {
+        "n": 156,
+        "t": 4.2,
+        "shot": "3 · dolly",
+        "key": "gate",
+        "start": 30,
+        "aa": true,
+        "hash": "254c72caf45bfc67e53e90c742bef4af6a8a235a5ed2678c16a02680808f19c1"
+      },
+      {
+        "n": 232,
+        "t": 6.733333333333333,
+        "shot": "4 · orbit",
+        "key": "gate",
+        "start": 30,
+        "aa": true,
+        "hash": "d73b07036641c34f8f6c1e85bdffbd1ed3c84afd8f3a8fdf25c9202f49260b08"
+      },
+      {
+        "n": 419,
+        "t": 12.966666666666667,
+        "shot": "6 · dolly",
+        "key": "gate",
+        "start": 30,
+        "aa": true,
+        "hash": "6d90f7f53ccfa94f5531ddfe6982813a89662d2d2ed68cf99115e38b798d43d3"
+      },
+      {
+        "n": 420,
+        "t": 0,
+        "shot": "1 · dolly",
+        "key": "giant",
+        "start": 420,
+        "aa": true,
+        "hash": "ab2a961c17e40bc4a228b244947f6f3fa0436bd2b1f55a4202ee7e193686877a"
+      },
+      {
+        "n": 538,
+        "t": 3.933333333333333,
+        "shot": "2 · track",
+        "key": "giant",
+        "start": 420,
+        "cc": "[Gemuruh]",
+        "aa": true,
+        "hash": "b79932843a09db966dd3d0a6648abc19610fe79257031d16f6034347c5042b37"
+      },
+      {
+        "n": 561,
+        "t": 4.7,
+        "shot": "3 · orbit",
+        "key": "giant",
+        "start": 420,
+        "cc": "[Gemuruh]",
+        "aa": true,
+        "hash": "cca1b2d5b2f8023263b58029d2a5fab15085bdfedc13ee69da859ad7ce48a7db"
+      },
+      {
+        "n": 749,
+        "t": 10.966666666666667,
+        "shot": "4 · dolly",
+        "key": "giant",
+        "start": 420,
+        "aa": true,
+        "hash": "3611e9422e93ad6a64c05265fb611f697d3577e0f09d280720129acb6b9464fb"
+      },
+      {
+        "n": 750,
+        "t": 0,
+        "shot": "1 · dolly",
+        "key": "fear",
+        "start": 750,
+        "aa": true,
+        "hash": "099b031e5e463940eb7055a95444b9efc4de3027e3b4d93b02b1d0f3d5c90205"
+      },
+      {
+        "n": 895,
+        "t": 4.833333333333333,
+        "shot": "3 · orbit",
+        "key": "fear",
+        "start": 750,
+        "cc": "[Gemuruh]",
+        "aa": true,
+        "hash": "df517b5af7432de72836ca3e2e4c7604d7c2c3fe13c89960fec31b07de63ea83"
+      },
+      {
+        "n": 1079,
+        "t": 10.966666666666667,
+        "shot": "4 · dolly",
+        "key": "fear",
+        "start": 750,
+        "aa": true,
+        "hash": "3a3f90cacacf6fd5a8d97a5bd403be41b77c9d99ef5dd90eadd0a0003ad4655a"
+      },
+      {
+        "n": 1080,
+        "t": 0,
+        "shot": "1 · dolly",
+        "key": "giant",
+        "start": 1080,
+        "aa": true,
+        "hash": "0d1edc1ea2197a3453bae0a059c2ef1e656f43926ec1baff58ff06601d34ff10"
+      },
+      {
+        "n": 1222,
+        "t": 4.733333333333333,
+        "shot": "3 · orbit",
+        "key": "giant",
+        "start": 1080,
+        "cc": "[Gemuruh]",
+        "aa": true,
+        "hash": "e6f4c847c06ce6d22fafc04b7a12c8f6d28e059e6a35539cab12219b12efed7e"
+      },
+      {
+        "n": 1409,
+        "t": 10.966666666666667,
+        "shot": "4 · dolly",
+        "key": "giant",
+        "start": 1080,
+        "aa": true,
+        "hash": "57e1843c9bacfd3bad2d8a51dfd8fc3abdf53a5f0d6502599248e59794b80fa1"
+      },
+      {
+        "n": 1410,
+        "t": 0,
+        "shot": "1 · track",
+        "key": "gate",
+        "start": 1410,
+        "aa": true,
+        "hash": "75d37dfeca43e056cde4afe101f87fadb8e4685203e70beb0ea3710d38039a6e"
+      },
+      {
+        "n": 1535,
+        "t": 4.166666666666667,
+        "shot": "2 · hold",
+        "key": "gate",
+        "start": 1410,
+        "aa": true,
+        "hash": "0d513f52b4c8ed0e6ef675ba1536bb59b7cb282fc8f3b034d54b025568851b6e"
+      },
+      {
+        "n": 1536,
+        "t": 4.2,
+        "shot": "3 · dolly",
+        "key": "gate",
+        "start": 1410,
+        "aa": true,
+        "hash": "5c83eca1b4788dfcb9fc0e234a2da659c448d62581da882c8aae653cd6483673"
+      },
+      {
+        "n": 1703,
+        "t": 9.766666666666667,
+        "shot": "6 · dolly",
+        "key": "gate",
+        "start": 1410,
+        "aa": true,
+        "hash": "0f31f7d4f6dc3fdddfbe5607f449b09aab5990f2b99239c72a54020492f4d304"
+      },
+      {
+        "n": 1799,
+        "t": 12.966666666666667,
+        "shot": "6 · dolly",
+        "key": "gate",
+        "start": 1410,
+        "aa": true,
+        "hash": "6c18ca795cb07e98c9dad71457c67a6af9ea438b52efe7979f596772782eecbc"
+      }
+    ]
+  },
+  "slow": {
+    "elapsed": 4087,
+    "out": [
+      {
+        "n": 0,
+        "t": 0,
+        "shot": "1 · track",
+        "key": "gate",
+        "start": 0,
+        "aa": true,
+        "hash": "c3e795d8609c8bfb65f019803374d602bb2dc9e2fe94db648a0c26e1df79966a"
+      },
+      {
+        "n": 29,
+        "t": 0,
+        "shot": "1 · track",
+        "key": "gate",
+        "start": 0,
+        "aa": true,
+        "hash": "c3e795d8609c8bfb65f019803374d602bb2dc9e2fe94db648a0c26e1df79966a"
+      },
+      {
+        "n": 30,
+        "t": 0,
+        "shot": "1 · track",
+        "key": "gate",
+        "start": 30,
+        "aa": true,
+        "hash": "59e0dbb78bbd4830f4399a06b415f83c9d800056ff3b8bda7e5b3879c394dad8"
+      },
+      {
+        "n": 104,
+        "t": 2.466666666666667,
+        "shot": "2 · hold",
+        "key": "gate",
+        "start": 30,
+        "aa": true,
+        "hash": "04132755fb04f6b01ee5f4ed7012be53b194e9708942fa341be113f84964a592"
+      },
+      {
+        "n": 155,
+        "t": 4.166666666666667,
+        "shot": "2 · hold",
+        "key": "gate",
+        "start": 30,
+        "aa": true,
+        "hash": "73b712e31eed04c3d6fa611658fddc3e1be6245792a1e3388874094aaf90f3d6"
+      },
+      {
+        "n": 156,
+        "t": 4.2,
+        "shot": "3 · dolly",
+        "key": "gate",
+        "start": 30,
+        "aa": true,
+        "hash": "254c72caf45bfc67e53e90c742bef4af6a8a235a5ed2678c16a02680808f19c1"
+      },
+      {
+        "n": 232,
+        "t": 6.733333333333333,
+        "shot": "4 · orbit",
+        "key": "gate",
+        "start": 30,
+        "aa": true,
+        "hash": "d73b07036641c34f8f6c1e85bdffbd1ed3c84afd8f3a8fdf25c9202f49260b08"
+      },
+      {
+        "n": 419,
+        "t": 12.966666666666667,
+        "shot": "6 · dolly",
+        "key": "gate",
+        "start": 30,
+        "aa": true,
+        "hash": "6d90f7f53ccfa94f5531ddfe6982813a89662d2d2ed68cf99115e38b798d43d3"
+      },
+      {
+        "n": 420,
+        "t": 0,
+        "shot": "1 · dolly",
+        "key": "giant",
+        "start": 420,
+        "aa": true,
+        "hash": "ab2a961c17e40bc4a228b244947f6f3fa0436bd2b1f55a4202ee7e193686877a"
+      },
+      {
+        "n": 538,
+        "t": 3.933333333333333,
+        "shot": "2 · track",
+        "key": "giant",
+        "start": 420,
+        "cc": "[Gemuruh]",
+        "aa": true,
+        "hash": "b79932843a09db966dd3d0a6648abc19610fe79257031d16f6034347c5042b37"
+      },
+      {
+        "n": 561,
+        "t": 4.7,
+        "shot": "3 · orbit",
+        "key": "giant",
+        "start": 420,
+        "cc": "[Gemuruh]",
+        "aa": true,
+        "hash": "cca1b2d5b2f8023263b58029d2a5fab15085bdfedc13ee69da859ad7ce48a7db"
+      },
+      {
+        "n": 749,
+        "t": 10.966666666666667,
+        "shot": "4 · dolly",
+        "key": "giant",
+        "start": 420,
+        "aa": true,
+        "hash": "3611e9422e93ad6a64c05265fb611f697d3577e0f09d280720129acb6b9464fb"
+      },
+      {
+        "n": 750,
+        "t": 0,
+        "shot": "1 · dolly",
+        "key": "fear",
+        "start": 750,
+        "aa": true,
+        "hash": "099b031e5e463940eb7055a95444b9efc4de3027e3b4d93b02b1d0f3d5c90205"
+      },
+      {
+        "n": 895,
+        "t": 4.833333333333333,
+        "shot": "3 · orbit",
+        "key": "fear",
+        "start": 750,
+        "cc": "[Gemuruh]",
+        "aa": true,
+        "hash": "df517b5af7432de72836ca3e2e4c7604d7c2c3fe13c89960fec31b07de63ea83"
+      },
+      {
+        "n": 1079,
+        "t": 10.966666666666667,
+        "shot": "4 · dolly",
+        "key": "fear",
+        "start": 750,
+        "aa": true,
+        "hash": "3a3f90cacacf6fd5a8d97a5bd403be41b77c9d99ef5dd90eadd0a0003ad4655a"
+      },
+      {
+        "n": 1080,
+        "t": 0,
+        "shot": "1 · dolly",
+        "key": "giant",
+        "start": 1080,
+        "aa": true,
+        "hash": "0d1edc1ea2197a3453bae0a059c2ef1e656f43926ec1baff58ff06601d34ff10"
+      },
+      {
+        "n": 1222,
+        "t": 4.733333333333333,
+        "shot": "3 · orbit",
+        "key": "giant",
+        "start": 1080,
+        "cc": "[Gemuruh]",
+        "aa": true,
+        "hash": "e6f4c847c06ce6d22fafc04b7a12c8f6d28e059e6a35539cab12219b12efed7e"
+      },
+      {
+        "n": 1409,
+        "t": 10.966666666666667,
+        "shot": "4 · dolly",
+        "key": "giant",
+        "start": 1080,
+        "aa": true,
+        "hash": "57e1843c9bacfd3bad2d8a51dfd8fc3abdf53a5f0d6502599248e59794b80fa1"
+      },
+      {
+        "n": 1410,
+        "t": 0,
+        "shot": "1 · track",
+        "key": "gate",
+        "start": 1410,
+        "aa": true,
+        "hash": "75d37dfeca43e056cde4afe101f87fadb8e4685203e70beb0ea3710d38039a6e"
+      },
+      {
+        "n": 1535,
+        "t": 4.166666666666667,
+        "shot": "2 · hold",
+        "key": "gate",
+        "start": 1410,
+        "aa": true,
+        "hash": "0d513f52b4c8ed0e6ef675ba1536bb59b7cb282fc8f3b034d54b025568851b6e"
+      },
+      {
+        "n": 1536,
+        "t": 4.2,
+        "shot": "3 · dolly",
+        "key": "gate",
+        "start": 1410,
+        "aa": true,
+        "hash": "5c83eca1b4788dfcb9fc0e234a2da659c448d62581da882c8aae653cd6483673"
+      },
+      {
+        "n": 1703,
+        "t": 9.766666666666667,
+        "shot": "6 · dolly",
+        "key": "gate",
+        "start": 1410,
+        "aa": true,
+        "hash": "0f31f7d4f6dc3fdddfbe5607f449b09aab5990f2b99239c72a54020492f4d304"
+      },
+      {
+        "n": 1799,
+        "t": 12.966666666666667,
+        "shot": "6 · dolly",
+        "key": "gate",
+        "start": 1410,
+        "aa": true,
+        "hash": "6c18ca795cb07e98c9dad71457c67a6af9ea438b52efe7979f596772782eecbc"
+      }
+    ]
+  }
+}

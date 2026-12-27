@@ -1,0 +1,3 @@
+Redscale Cutscene 0.4.0-rc.1
+
+Ekstrak isi empat ZIP ke folder yang sama. Buka index.html. Untuk skill saja, gunakan redscale-cutscene. Untuk game saja, buka runtime/a/index.html atau runtime/b/index.html. Versi lokal untuk evaluasi desktop. Lihat README.md dan T13.md untuk batas hasil.

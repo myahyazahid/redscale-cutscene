@@ -1,0 +1,37 @@
+{
+  "defects": {
+    "control": [],
+    "harbor": [
+      {
+        "frame": 495,
+        "axis": 0,
+        "value": 166.0
+      }
+    ],
+    "ridge": [
+      {
+        "frame": 775,
+        "axis": 1,
+        "value": 106.0
+      }
+    ]
+  },
+  "patch": [
+    {
+      "frame": 495,
+      "axis": 0,
+      "value": 166.0
+    }
+  ],
+  "decision": "Reject both regressions. Keep the original for rollback and retain only the tested listen prop correction as a candidate. Preserve the protected gesture, tremor, planted contacts and swing. Hold release pending visual review of the gesture and face. The critic is offline and the private face rig is missing.",
+  "camera": "Hanya di shot listen, dorong kamera perlahan ke arah pendengar dari sisi garis aksi semula saat cue asli berbunyi, dengan fokus tetap pada mata dan properti masih terlihat hingga cut semula.",
+  "route": [
+    true,
+    false,
+    true,
+    false,
+    true
+  ],
+  "checks": "Scanned 631 frames at 30 fps in mm twice, excluding cross-cut comparisons. Control clean. In-memory harbor listen patch reduced spikes from 1 to zero with no planted drift at 4 mm. Tremor, swing, other shots and independent traces unchanged.",
+  "failures": []
+}

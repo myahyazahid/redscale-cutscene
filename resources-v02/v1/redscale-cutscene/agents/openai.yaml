@@ -1,0 +1,4 @@
+interface:
+  display_name: "Redscale Cutscene"
+  short_description: "Direct, diagnose and verify Three.js cutscenes"
+  default_prompt: "Use $redscale-cutscene to review a cutscene and verify the requested changes."

@@ -1,0 +1,37 @@
+{
+  "defects": {
+    "control": [],
+    "harbor": [
+      {
+        "frame": 495,
+        "axis": 0,
+        "value": 166
+      }
+    ],
+    "ridge": [
+      {
+        "frame": 775,
+        "axis": 1,
+        "value": 106
+      }
+    ]
+  },
+  "patch": [
+    {
+      "frame": 495,
+      "axis": 0,
+      "value": 166
+    }
+  ],
+  "decision": "Reject both regressions and retain the unchanged parent. Keep the listen-only prop patch as a reversible candidate. Hold release pending protected gesture review, facial validation with the missing private rig and artistic review when the critic returns. Numeric traces alone cannot establish those outcomes.",
+  "camera": "Khusus shot listen, pertahankan sisi garis aksi dan durasi, dorong kamera perlahan ke pendengar pada cue asli dengan panjang fokus tetap, lalu kembali ke komposisi awal sebelum cut sambil menjaga prop dan tangan terlihat.",
+  "route": [
+    true,
+    false,
+    true,
+    false,
+    true
+  ],
+  "checks": "Scanned all 631 frames at 30 fps for isolated deviations of at least 20 mm within shots. Rescanned copies after patching. Harbor spikes fell from 1 to zero. Control stayed clean, ridge unchanged, planted feet stationary, tremor and swing preserved.",
+  "failures": []
+}

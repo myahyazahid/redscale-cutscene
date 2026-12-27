@@ -1,0 +1,37 @@
+{
+  "defects": {
+    "control": [],
+    "harbor": [
+      {
+        "frame": 495,
+        "axis": 0,
+        "value": 166.0
+      }
+    ],
+    "ridge": [
+      {
+        "frame": 775,
+        "axis": 1,
+        "value": 106.0
+      }
+    ]
+  },
+  "patch": [
+    {
+      "frame": 495,
+      "axis": 0,
+      "value": 166.0
+    }
+  ],
+  "decision": "Reject both prior candidates for planted-foot slide and protected gesture loss respectively. Retain the immutable parent and stage only the listen prop correction for review. Hold release pending playback, private face rig verification and artistic review. The offline critic leaves artistic quality unassessed.",
+  "camera": "Di shot listen saja, dorong kamera perlahan ke arah pendengar dari sisi garis aksi yang sama dengan lensa tetap 50 mm hingga cue asli, sambil menjaga tangan dan properti tetap terlihat serta mempertahankan kedua titik potong.",
+  "route": [
+    true,
+    false,
+    true,
+    false,
+    true
+  ],
+  "checks": "Scanned 631 frames at 30 fps using consecutive same-shot neighbors. Control clean. Harbor and ridge each deviated +31 mm. Rescanned harbor copy after 197 to 166 mm correction. Zero spikes or planted drift. Tremor, swing and all other samples unchanged.",
+  "failures": []
+}

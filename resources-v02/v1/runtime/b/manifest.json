@@ -1,0 +1,34 @@
+{
+  "profile": {
+    "alt": true,
+    "lang": "en",
+    "units": 100,
+    "prop": "pad",
+    "keys": [
+      "ArrowLeft",
+      "ArrowRight"
+    ],
+    "rig": [
+      "scout.root",
+      "scout.chest",
+      "scout.head",
+      "scout.eye_L",
+      "scout.eye_R",
+      "scout.arm_L",
+      "scout.elbow_L",
+      "scout.arm_R",
+      "scout.elbow_R",
+      "scout.hip_L",
+      "scout.knee_L",
+      "scout.hip_R",
+      "scout.knee_R",
+      "scout.shoe_L",
+      "scout.shoe_R"
+    ]
+  },
+  "version": "1.0.0",
+  "core": "1d4d3cd2244f17fcfe49c4c6f5d9da83324853dabb33636d0110198a88e8d67d",
+  "bundle": "3233b8ae35559317591da7c445bf5427fe469c67dcdb197d285ba19b16e14038",
+  "html": "bc81daafb3eae3e6990f3fc6963ddbd5c62527a8eeac68d575d0798e5f5be0b5",
+  "bytes": 11964014
+}

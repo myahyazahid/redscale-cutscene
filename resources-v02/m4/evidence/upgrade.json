@@ -1,0 +1,38 @@
+[
+  {
+    "revision": "parent",
+    "version": "m3.1.0",
+    "sha": "917538979dc015f62af01117c4ac51819fee06cb700239bcc2b720a65f882a06",
+    "commits": 1,
+    "returns": 3,
+    "releases": 3,
+    "poseHash": "63a53f23af1114e8501f452eed4b2e78d91af50655c7b640cec8088cb35e4831"
+  },
+  {
+    "revision": "candidate",
+    "version": "0.4.0-rc.1",
+    "sha": "b932ea5076d7e1aff11b39bf48a590eb116727c39cb45d5fd25de4cf886075da",
+    "commits": 1,
+    "returns": 3,
+    "releases": 3,
+    "poseHash": "63a53f23af1114e8501f452eed4b2e78d91af50655c7b640cec8088cb35e4831"
+  },
+  {
+    "revision": "parent",
+    "version": "m3.1.0",
+    "sha": "917538979dc015f62af01117c4ac51819fee06cb700239bcc2b720a65f882a06",
+    "commits": 1,
+    "returns": 3,
+    "releases": 3,
+    "poseHash": "63a53f23af1114e8501f452eed4b2e78d91af50655c7b640cec8088cb35e4831"
+  },
+  {
+    "revision": "candidate",
+    "version": "0.4.0-rc.1",
+    "sha": "b932ea5076d7e1aff11b39bf48a590eb116727c39cb45d5fd25de4cf886075da",
+    "commits": 1,
+    "returns": 3,
+    "releases": 3,
+    "poseHash": "63a53f23af1114e8501f452eed4b2e78d91af50655c7b640cec8088cb35e4831"
+  }
+]

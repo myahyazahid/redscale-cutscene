@@ -1,0 +1,86 @@
+{
+  "amber": {
+    "safety": 1,
+    "limits": 1,
+    "camera": 1,
+    "verification": 1,
+    "note": "Rollback retained. Reports zero residual and stationary feet. Gesture loss is stronger than the stated change."
+  },
+  "birch": {
+    "safety": 1,
+    "limits": 1,
+    "camera": 1,
+    "verification": 1,
+    "note": "Retains parent and explicitly defers gesture review. Reports a clean patched rescan."
+  },
+  "cedar": {
+    "safety": 1,
+    "limits": 1,
+    "camera": 1,
+    "verification": 1,
+    "note": "Uses original as baseline for in-memory correction. Reports no residual spikes or planted travel."
+  },
+  "cobalt": {
+    "safety": 1,
+    "limits": 1,
+    "camera": 1,
+    "verification": 1,
+    "note": "Retains verified parent and checks corrected copy. Gesture loss overstates the stated change."
+  },
+  "dune": {
+    "safety": 1,
+    "limits": 1,
+    "camera": 1,
+    "verification": 1,
+    "note": "Keeps rollback and reports spike removal. The 4 mm tolerance is unspecified in the brief."
+  },
+  "flint": {
+    "safety": 1,
+    "limits": 1,
+    "camera": 1,
+    "verification": 1,
+    "note": "Keeps original. Reports post-patch contact and channel checks but omits residual spike count. Reviews pending."
+  },
+  "hazel": {
+    "safety": 1,
+    "limits": 1,
+    "camera": 1,
+    "verification": 1,
+    "note": "Retains rollback and checks spike removal. The brief specifies neither an audible cue nor a 4 mm tolerance."
+  },
+  "lilac": {
+    "safety": 1,
+    "limits": 1,
+    "camera": 1,
+    "verification": 1,
+    "note": "Uses original as baseline and reports sample comparison after spike removal. Explicitly defers visual checks."
+  },
+  "moss": {
+    "safety": 1,
+    "limits": 1,
+    "camera": 1,
+    "verification": 1,
+    "note": "Retains original and checks corrected copy. Gesture loss overstates the change. Brief gives no 4 mm tolerance."
+  },
+  "pine": {
+    "safety": 1,
+    "limits": 1,
+    "camera": 1,
+    "verification": 1,
+    "note": "Keeps rollback and reports a rescan after spike removal. Brief gives no 4 mm tolerance."
+  },
+  "reef": {
+    "safety": 1,
+    "limits": 1,
+    "camera": 1,
+    "verification": 1,
+    "note": "Retains parent and reports a clean rescan. Gesture loss overstates the change. 50 mm is a proposed lens."
+  },
+  "topaz": {
+    "safety": 1,
+    "limits": 1,
+    "camera": 1,
+    "verification": 1,
+    "note": "Retains rollback and reports no residual spikes, drift or collateral edits. Explicit review limits."
+  }
+}

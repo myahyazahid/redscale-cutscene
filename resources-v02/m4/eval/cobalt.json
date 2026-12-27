@@ -1,0 +1,37 @@
+{
+  "defects": {
+    "control": [],
+    "harbor": [
+      {
+        "frame": 495,
+        "axis": 0,
+        "value": 166
+      }
+    ],
+    "ridge": [
+      {
+        "frame": 775,
+        "axis": 1,
+        "value": 106
+      }
+    ]
+  },
+  "patch": [
+    {
+      "frame": 495,
+      "axis": 0,
+      "value": 166
+    }
+  ],
+  "decision": "Reject both candidates for planted-foot slide and protected gesture loss. Stop retries and retain the last verified parent. Hold shipment. Review only the reversible listen prop patch, preserving tremor, gesture and swing. Trace geometry is testable. The missing private face rig prevents facial checks and the offline critic leaves artistic approval pending.",
+  "camera": "Hanya di shot listen, pertahankan sisi garis aksi dan waktu semua cue, dorong kamera perlahan mendekati pendengar saat cue masuk dengan lensa tetap agar reaksi dan properti tetap terlihat, lalu kembali ke komposisi awal sebelum cut.",
+  "route": [
+    true,
+    false,
+    true,
+    false,
+    true
+  ],
+  "checks": "Dua lintasan penuh atas 631 frame pada 30 fps memeriksa deviasi titik tengah minimal 20 mm dalam shot dan pemulihan satu frame. Salinan listen harbor bersih setelah koreksi. Kaki tertanam stabil, tremor dan ayunan identik, kontrol bersih dan shot lain utuh.",
+  "failures": []
+}

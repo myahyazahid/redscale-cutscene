@@ -1,0 +1,21 @@
+<!doctype html><html lang="id"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Redscale · Kandidat rilis 01</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#10191d;color:#f8efdd;font:16px/1.55 system-ui}main{width:min(1100px,92%);margin:3vh auto 64px}header,footer,nav{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}header,footer{border-block:1px solid #40575c;padding:15px 0}small,header{font:600 13px monospace;letter-spacing:.08em;color:#89d6c9}h1,h2{font:400 clamp(34px,5vw,62px) Georgia;margin:20px 0 10px}h2{font-size:25px}p{color:#c1d1d4;max-width:78ch}a{color:#ffc178}video{display:block;width:100%;aspect-ratio:16/9;background:#091113;max-height:66vh;border-radius:10px}nav{justify-content:flex-start;margin:14px 0 32px}button,.btn{padding:10px 15px;border:1px solid #46666c;border-radius:30px;color:#ecf0ec;background:#1c3036;cursor:pointer;font:inherit;text-decoration:none}button:hover,.btn:hover{border-color:#ffbf75}button[aria-pressed=true]{color:#1a2324;background:#ffc178}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:14px;margin:24px 0}article{padding:22px;background:#1b2a30;border-radius:12px}a:focus-visible,button:focus-visible{outline:3px solid #9bede4}
+</style>
+<main><header><span>REDSCALE &nbsp; / &nbsp; CUTSCENE</span><span>0.4.0-rc.1 &nbsp; · &nbsp; DESKTOP</span></header>
+<h1>Kandidat rilis 01</h1>
+<p>Film uji berdurasi satu menit. Pilih bab untuk membandingkan akting yang sudah disetujui, lalu periksa tumpuan dan respons lawan bicara dari sudut tambahan.</p>
+<video controls playsinline preload="metadata" poster="evidence/ref-232.png" src="video/reel.mp4"></video>
+<nav aria-label="Bab"><button data-t="1">01 Gerbang</button><button data-t="14">02 Takjub</button><button data-t="25">03 Takut</button><button data-t="36">04 Tumpuan</button><button data-t="47">05 Pendengar</button></nav>
+<div class="grid">
+<article><small>T12 &nbsp; / &nbsp; HYBRID</small><h2>Video ke permainan</h2><p>Coba lewati, batal dan putar ulang. Periksa posisi dan progres setelah kembali.</p><a href="video/index.html">Mainkan Gerbang →</a></article>
+<article><small>T13 &nbsp; / &nbsp; SKILL</small><h2>Audit gerak</h2><p>Dua belas sesi. Semua menemukan cacat yang sama. Peningkatan akurasi belum terbukti.</p><a href="T13.md">Baca evaluasi →</a></article>
+<article><small>T14 &nbsp; / &nbsp; RUNTIME</small><h2>Dua game lokal</h2><p>Gerakkan karakter memakai A/D di dermaga atau panah pada kendaraan.</p><a href="runtime/a/index.html">Dermaga</a> &nbsp; <a href="runtime/b/index.html">Tidal rover</a></article>
+</div>
+<footer><a href="README.md">Laporan RC1</a><a href="benchmark.md">42 skenario</a><a href="metrics.md">Waktu frame</a><a href="runtime/README.md">Integrasi</a><a href="T12.md">Ekspor</a></footer>
+</main><script>
+const v=document.querySelector('video'),all=[...document.querySelectorAll('button')]
+for(const b of all)b.onclick=()=>{v.currentTime=Number(b.dataset.t);v.play().catch(()=>{})}
+v.ontimeupdate=()=>{const active=all.findLast(b=>Number(b.dataset.t)<=v.currentTime);for(const b of all)b.setAttribute('aria-pressed',String(b===active))}
+</script></html>

@@ -1,0 +1,5 @@
+# Playback and export
+
+Use a single host-owned clock, renderer and input lock. Validate the manifest and asset rights. Capture state before load, prewarm, guard async completions with a generation token, and return controls once on every terminal path. Skip and finish may commit once. Cancel, errors and archive replay must preserve progress. Stop audio nodes and release owned resources only. Pause on hidden and resume only automatically paused sessions. Test late load after cancel, repeated skip, resize, silent captions and resource counts across warm cycles.
+
+For fixed output, sample frame i at i/fps independent of rendering speed. Warm up off the output clock. Reset temporal history across cuts, keep audio timestamps aligned and inspect decoded frames, color, counts, duration and waveform lag. For hybrid, define how the host restores camera, costume and transforms on buffering, failure, skip and end. Record actual browser, renderer and dimensions. Separate compositor evidence from JS callbacks.

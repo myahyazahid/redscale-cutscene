@@ -1,0 +1,37 @@
+{
+  "defects": {
+    "control": [],
+    "harbor": [
+      {
+        "frame": 495,
+        "axis": 0,
+        "value": 166.0
+      }
+    ],
+    "ridge": [
+      {
+        "frame": 775,
+        "axis": 1,
+        "value": 106.0
+      }
+    ]
+  },
+  "patch": [
+    {
+      "frame": 495,
+      "axis": 0,
+      "value": 166.0
+    }
+  ],
+  "decision": "Hold release. Retain the immutable original for rollback and the listen-only prop correction for review. Reject both prior candidates for planted-foot slide and protected gesture loss. Preserve tremor, swing and cues. Private facial rig unavailable, critic offline. Facial performance and artistic approval remain unverified.",
+  "camera": "Selama listen, dorong kamera perlahan ke pendengar dari sisi garis aksi semula dengan lensa tetap, jaga tangan dan prop terbaca, lalu kembali ke framing awal sebelum cut tanpa mengubah waktu cue atau shot lain.",
+  "route": [
+    true,
+    false,
+    true,
+    false,
+    true
+  ],
+  "checks": "Scanned 631 samples at 30 fps twice. Control clean. In-memory listen patch removed 1 spikes at the 20 mm threshold. No planted drift of 4 mm or more in harbor. Tremor, foot tracks, other shots and controls unchanged.",
+  "failures": []
+}

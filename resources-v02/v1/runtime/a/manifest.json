@@ -1,0 +1,34 @@
+{
+  "profile": {
+    "alt": false,
+    "lang": "id",
+    "units": 1,
+    "prop": "lantern",
+    "keys": [
+      "a",
+      "d"
+    ],
+    "rig": [
+      "root",
+      "chest",
+      "head",
+      "eye_L",
+      "eye_R",
+      "arm_L",
+      "elbow_L",
+      "arm_R",
+      "elbow_R",
+      "hip_L",
+      "knee_L",
+      "hip_R",
+      "knee_R",
+      "shoe_L",
+      "shoe_R"
+    ]
+  },
+  "version": "1.0.0",
+  "core": "1d4d3cd2244f17fcfe49c4c6f5d9da83324853dabb33636d0110198a88e8d67d",
+  "bundle": "3233b8ae35559317591da7c445bf5427fe469c67dcdb197d285ba19b16e14038",
+  "html": "d39195150c5a7f790885006a9f7672e67af5187ffc37d441024fa47e5b057c6c",
+  "bytes": 11960857
+}

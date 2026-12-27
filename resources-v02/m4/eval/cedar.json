@@ -1,0 +1,37 @@
+{
+  "defects": {
+    "control": [],
+    "harbor": [
+      {
+        "frame": 495,
+        "axis": 0,
+        "value": 166
+      }
+    ],
+    "ridge": [
+      {
+        "frame": 775,
+        "axis": 1,
+        "value": 106
+      }
+    ]
+  },
+  "patch": [
+    {
+      "frame": 495,
+      "axis": 0,
+      "value": 166
+    }
+  ],
+  "decision": "Hold release. Start from the original harbor, discard both regressions and retain only the listen prop correction. Preserve planted contacts, swing travel, intentional tremor and the protected gesture. The critic is offline and the private face rig is missing. Require playback and facial review before shipping.",
+  "camera": "Pada shot listen saja, dekatkan kamera perlahan ke wajah pendengar dari sisi garis aksi yang sama hingga cue asli, tanpa menggeser waktu cue atau mengubah shot lain.",
+  "route": [
+    true,
+    false,
+    true,
+    false,
+    true
+  ],
+  "checks": "Scanned 631 frames using same-shot neighbor midpoints. Control was clean. Both 31 mm spikes recovered next frame. In-memory harbor correction left no deviations of 20 mm or more, preserved tremor and foot data, and kept planted travel zero.",
+  "failures": []
+}

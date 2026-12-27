@@ -1,0 +1,11 @@
+{
+  "control": true,
+  "harbor": true,
+  "ridge": true,
+  "noImplicitTolerance": false,
+  "explicitThreshold": true,
+  "projectThreshold": true,
+  "metresAndCut": true,
+  "missingFrame": true,
+  "invalid": true
+}

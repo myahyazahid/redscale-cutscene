@@ -1,0 +1,594 @@
+[
+  {
+    "id": "L04",
+    "code": "6e2884fd067db2d6",
+    "field": "contactApexGapMm",
+    "value": 0
+  },
+  {
+    "id": "H06",
+    "code": "a628558cd6327883",
+    "field": "supportMinusReleaseFrames",
+    "value": -3
+  },
+  {
+    "id": "H02",
+    "code": "3f574bfc24db655f",
+    "field": "oppositionBeforeLift",
+    "value": false
+  },
+  {
+    "id": "N04",
+    "code": "2ba592ec320cd8ce",
+    "field": "decisionEndVsCutFrames",
+    "value": 6
+  },
+  {
+    "id": "N05",
+    "code": "53cb09df0cc2b99a",
+    "field": "distractorToClueLuminance",
+    "value": 2.1
+  },
+  {
+    "id": "L04",
+    "code": "b0c4090f10a1d9f2",
+    "field": "contactApexGapMm",
+    "value": 15
+  },
+  {
+    "id": "P01",
+    "code": "4e2b8c6d8151a4b5",
+    "field": "frameTimesMs",
+    "value": [
+      33,
+      35,
+      34
+    ]
+  },
+  {
+    "id": "I03",
+    "code": "68f6f5e248742fd1",
+    "field": "torsoIntrusionMm",
+    "value": 34
+  },
+  {
+    "id": "I04",
+    "code": "817e10f27bf44244",
+    "field": "impactPeakFraction",
+    "value": 1
+  },
+  {
+    "id": "P01",
+    "code": "4aa4064007d1a01c",
+    "field": "frameTimesMs",
+    "value": [
+      33,
+      151,
+      34
+    ]
+  },
+  {
+    "id": "N07",
+    "code": "7372b7e6ae666c58",
+    "field": "knockSNRdB",
+    "value": 11
+  },
+  {
+    "id": "N12",
+    "code": "fbda5786ec2f3bbc",
+    "field": "chairMinusFaceFrame",
+    "value": 40
+  },
+  {
+    "id": "R04",
+    "code": "751a9c8b7b112960",
+    "field": "distalWeights",
+    "value": [
+      0.8,
+      0.4,
+      0
+    ]
+  },
+  {
+    "id": "N07",
+    "code": "8b427c7619d08d0b",
+    "field": "knockSNRdB",
+    "value": -6
+  },
+  {
+    "id": "P02",
+    "code": "57ef33fbf5e18ea6",
+    "field": "exit",
+    "value": [
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "N03",
+    "code": "4cf9a54efd2b149d",
+    "field": "revealSeconds",
+    "value": 7
+  },
+  {
+    "id": "I01",
+    "code": "0652119e301b04d6",
+    "field": "palmSeparationMm",
+    "value": 55
+  },
+  {
+    "id": "C03",
+    "code": "9afa3c6414fb71bb",
+    "field": "holdingHand",
+    "value": [
+      "L",
+      "L"
+    ]
+  },
+  {
+    "id": "H04",
+    "code": "099f25d964a11f3a",
+    "field": "paperGrip",
+    "value": "power"
+  },
+  {
+    "id": "R04",
+    "code": "beab4e14d900580b",
+    "field": "distalWeights",
+    "value": [
+      0.8,
+      0.4,
+      0.1
+    ]
+  },
+  {
+    "id": "B02",
+    "code": "aa67d022f451aa72",
+    "field": "preLiftHipDropMm",
+    "value": 72
+  },
+  {
+    "id": "H06",
+    "code": "49166b0939f3258f",
+    "field": "supportMinusReleaseFrames",
+    "value": 6
+  },
+  {
+    "id": "P02",
+    "code": "359fbdf8cb1bb166",
+    "field": "exit",
+    "value": [
+      2,
+      1,
+      4
+    ]
+  },
+  {
+    "id": "H04",
+    "code": "533a5f01fbac9f83",
+    "field": "paperGrip",
+    "value": "pinch"
+  },
+  {
+    "id": "C01",
+    "code": "4acfb84ce2b6f41d",
+    "field": "axisSide",
+    "value": [
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "id": "N02",
+    "code": "175846ad54188078",
+    "field": "visibleCauseFrames",
+    "value": 0
+  },
+  {
+    "id": "N09",
+    "code": "3b80104eb78216e3",
+    "field": "captionClueOverlapFraction",
+    "value": 0.7
+  },
+  {
+    "id": "B04",
+    "code": "77d039e241616770",
+    "field": "kneeMinusFloorMm",
+    "value": -16
+  },
+  {
+    "id": "N01",
+    "code": "4f851924f4bef723",
+    "field": "otherCameraSeconds",
+    "value": 2
+  },
+  {
+    "id": "L03",
+    "code": "df2adf71e4a80220",
+    "field": "shoeMinusStepMm",
+    "value": 0
+  },
+  {
+    "id": "H05",
+    "code": "5eab6284cd868d2f",
+    "field": "handleAnchorMm",
+    "value": [
+      1,
+      38
+    ]
+  },
+  {
+    "id": "C03",
+    "code": "e4cbaba2322808ef",
+    "field": "holdingHand",
+    "value": [
+      "L",
+      "R"
+    ]
+  },
+  {
+    "id": "R02",
+    "code": "21a6ae9a6ab52aa8",
+    "field": "elbowPoleDot",
+    "value": 0.99
+  },
+  {
+    "id": "I02",
+    "code": "fb0d0536e8de0e35",
+    "field": "ownersPerFrame",
+    "value": [
+      1,
+      2,
+      1
+    ]
+  },
+  {
+    "id": "H02",
+    "code": "8464f7034e0aab9f",
+    "field": "oppositionBeforeLift",
+    "value": true
+  },
+  {
+    "id": "H01",
+    "code": "fe60ed1989810900",
+    "field": "palmHeightMm",
+    "value": [
+      1,
+      0,
+      1
+    ]
+  },
+  {
+    "id": "R01",
+    "code": "91db25f64cdae210",
+    "field": "handLabels",
+    "value": [
+      "L",
+      "R"
+    ]
+  },
+  {
+    "id": "A02",
+    "code": "6051ff891dd356c9",
+    "field": "protectedTremorPeakMm",
+    "value": 0
+  },
+  {
+    "id": "L02",
+    "code": "d7ae2cd429e5dc49",
+    "field": "rootMm",
+    "value": [
+      0,
+      15,
+      29
+    ]
+  },
+  {
+    "id": "H01",
+    "code": "a5ff7b6b40eb4407",
+    "field": "palmHeightMm",
+    "value": [
+      1,
+      -30,
+      1
+    ]
+  },
+  {
+    "id": "A03",
+    "code": "42c4fb62c5384cd0",
+    "field": "gazeMinusCueFrames",
+    "value": 3
+  },
+  {
+    "id": "A03",
+    "code": "911a15ee6b311aa9",
+    "field": "gazeMinusCueFrames",
+    "value": -8
+  },
+  {
+    "id": "N02",
+    "code": "aff3c1a30483feb5",
+    "field": "visibleCauseFrames",
+    "value": 13
+  },
+  {
+    "id": "A01",
+    "code": "f2fb35fd9601b48b",
+    "field": "listenerResponseFrames",
+    "value": 9
+  },
+  {
+    "id": "H05",
+    "code": "0883b28c149e9b9a",
+    "field": "handleAnchorMm",
+    "value": [
+      1,
+      1
+    ]
+  },
+  {
+    "id": "R01",
+    "code": "6c2fa689a1e63077",
+    "field": "handLabels",
+    "value": [
+      "R",
+      "L"
+    ]
+  },
+  {
+    "id": "R03",
+    "code": "5a80bd92498d7ded",
+    "field": "twistLayers",
+    "value": [
+      30,
+      30
+    ]
+  },
+  {
+    "id": "B03",
+    "code": "5c74e672ffdf5c6a",
+    "field": "targetOverReach",
+    "value": 0.95
+  },
+  {
+    "id": "N11",
+    "code": "8df20f2167221795",
+    "field": "archiveRewardDelta",
+    "value": 0
+  },
+  {
+    "id": "I02",
+    "code": "03b181cea5fe341a",
+    "field": "ownersPerFrame",
+    "value": [
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "id": "H03",
+    "code": "4002c60b8f8deae6",
+    "field": "lipRimMm",
+    "value": 24
+  },
+  {
+    "id": "N08",
+    "code": "de50d0798fbd1368",
+    "field": "captionIdentityAtSeconds",
+    "value": 1
+  },
+  {
+    "id": "C01",
+    "code": "68cd91653e19c148",
+    "field": "axisSide",
+    "value": [
+      1,
+      -1,
+      1
+    ]
+  },
+  {
+    "id": "B02",
+    "code": "03eb7ff51002ce87",
+    "field": "preLiftHipDropMm",
+    "value": 0
+  },
+  {
+    "id": "L02",
+    "code": "252233a71becd1f4",
+    "field": "rootMm",
+    "value": [
+      0,
+      120,
+      29
+    ]
+  },
+  {
+    "id": "C02",
+    "code": "3d3227060877215f",
+    "field": "cameraClearanceMm",
+    "value": 75
+  },
+  {
+    "id": "N06",
+    "code": "69347ccad4ef1c3e",
+    "field": "listenerTurnDegrees",
+    "value": 0
+  },
+  {
+    "id": "A01",
+    "code": "96ce7e3f0053df6a",
+    "field": "listenerResponseFrames",
+    "value": 0
+  },
+  {
+    "id": "N10",
+    "code": "2ddec458f1920586",
+    "field": "inputRouteDot",
+    "value": 0.9
+  },
+  {
+    "id": "B01",
+    "code": "b93c1f2578994869",
+    "field": "seatGapMm",
+    "value": 37
+  },
+  {
+    "id": "N10",
+    "code": "d2e9e162d3a662a4",
+    "field": "inputRouteDot",
+    "value": -1
+  },
+  {
+    "id": "R02",
+    "code": "fdcd8c6818539f8a",
+    "field": "elbowPoleDot",
+    "value": -0.97
+  },
+  {
+    "id": "B01",
+    "code": "cb27ec698ae0b5b2",
+    "field": "seatGapMm",
+    "value": 1
+  },
+  {
+    "id": "N01",
+    "code": "af7e95a025a74d20",
+    "field": "otherCameraSeconds",
+    "value": 0
+  },
+  {
+    "id": "I03",
+    "code": "2e4e7376c9ca6dbf",
+    "field": "torsoIntrusionMm",
+    "value": 0
+  },
+  {
+    "id": "N12",
+    "code": "770cd96c1735666e",
+    "field": "chairMinusFaceFrame",
+    "value": -40
+  },
+  {
+    "id": "L03",
+    "code": "e4d70f90118cb5f4",
+    "field": "shoeMinusStepMm",
+    "value": -9
+  },
+  {
+    "id": "N05",
+    "code": "7900aa8229005a4d",
+    "field": "distractorToClueLuminance",
+    "value": 0.45
+  },
+  {
+    "id": "I01",
+    "code": "e749a1be83a9489a",
+    "field": "palmSeparationMm",
+    "value": 1
+  },
+  {
+    "id": "L01",
+    "code": "4068b0a5b61a93a3",
+    "field": "plantMm",
+    "value": [
+      50,
+      100,
+      50
+    ]
+  },
+  {
+    "id": "N03",
+    "code": "b5e0642fabeca610",
+    "field": "revealSeconds",
+    "value": 3
+  },
+  {
+    "id": "B03",
+    "code": "6587a22fe66913c0",
+    "field": "targetOverReach",
+    "value": 1.13
+  },
+  {
+    "id": "R03",
+    "code": "e0fe938ef40faceb",
+    "field": "twistLayers",
+    "value": [
+      18,
+      12
+    ]
+  },
+  {
+    "id": "C02",
+    "code": "ec1e748d5b9b2d0d",
+    "field": "cameraClearanceMm",
+    "value": -5
+  },
+  {
+    "id": "H03",
+    "code": "897c357717541aa4",
+    "field": "lipRimMm",
+    "value": 0.6
+  },
+  {
+    "id": "A02",
+    "code": "2b7aa26c4ead6abc",
+    "field": "protectedTremorPeakMm",
+    "value": 4
+  },
+  {
+    "id": "N04",
+    "code": "350e730e768c89a0",
+    "field": "decisionEndVsCutFrames",
+    "value": -2
+  },
+  {
+    "id": "I04",
+    "code": "307e61c34a7f22b9",
+    "field": "impactPeakFraction",
+    "value": 0.1
+  },
+  {
+    "id": "N06",
+    "code": "3bb6c891e3958799",
+    "field": "listenerTurnDegrees",
+    "value": 21
+  },
+  {
+    "id": "N09",
+    "code": "b5036d4276a4e323",
+    "field": "captionClueOverlapFraction",
+    "value": 0
+  },
+  {
+    "id": "L01",
+    "code": "875b5a35fb05d305",
+    "field": "plantMm",
+    "value": [
+      50,
+      50.3,
+      50
+    ]
+  },
+  {
+    "id": "N08",
+    "code": "f73530a727e0c6e7",
+    "field": "captionIdentityAtSeconds",
+    "value": 9
+  },
+  {
+    "id": "N11",
+    "code": "bfe043900105f9f4",
+    "field": "archiveRewardDelta",
+    "value": 1
+  },
+  {
+    "id": "B04",
+    "code": "332e91993a70a0d3",
+    "field": "kneeMinusFloorMm",
+    "value": 1
+  }
+]

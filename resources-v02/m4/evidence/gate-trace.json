@@ -1,0 +1,45 @@
+{
+  "clean": {
+    "id": "gate",
+    "sha256": "55137980ec6ba918c53ee4220d86e4503e269aa85edf14d16aa83617144aead9",
+    "before": {
+      "samples": 390,
+      "eligible": 378,
+      "gaps": [],
+      "spikes": [],
+      "peakTravelMm": 0,
+      "footLimitMm": null,
+      "stance": null
+    }
+  },
+  "repaired": {
+    "id": "gate",
+    "sha256": "efc53e12bccb522de82c3189f7671009bc47bf0ce2b608c6a77d0530d29f1eb6",
+    "before": {
+      "samples": 390,
+      "eligible": 378,
+      "gaps": [],
+      "spikes": [
+        {
+          "frame": 311,
+          "shot": "6 · dolly",
+          "axis": 0,
+          "value": 0,
+          "errorMm": 33
+        }
+      ],
+      "peakTravelMm": 0,
+      "footLimitMm": null,
+      "stance": null
+    },
+    "after": {
+      "samples": 390,
+      "eligible": 378,
+      "gaps": [],
+      "spikes": [],
+      "peakTravelMm": 0,
+      "footLimitMm": null,
+      "stance": null
+    }
+  }
+}

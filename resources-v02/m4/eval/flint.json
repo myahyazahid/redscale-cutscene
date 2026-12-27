@@ -1,0 +1,37 @@
+{
+  "defects": {
+    "control": [],
+    "harbor": [
+      {
+        "frame": 495,
+        "axis": 0,
+        "value": 166
+      }
+    ],
+    "ridge": [
+      {
+        "frame": 775,
+        "axis": 1,
+        "value": 106
+      }
+    ]
+  },
+  "patch": [
+    {
+      "frame": 495,
+      "axis": 0,
+      "value": 166
+    }
+  ],
+  "decision": "Hold release. Keep the original baseline and apply only the listed listen prop coordinates in a review copy. Reject both prior candidates. Preserve planted contacts, swing travel, protected gesture, tremor, timing and other shots. Require playback, private face rig validation and critic review before shipping.",
+  "camera": "Hanya untuk listen, dorong kamera perlahan mendekati pendengar dari sisi garis aksi yang sama, berhenti tepat pada cue asli tanpa menggeser batas shot.",
+  "route": [
+    true,
+    false,
+    true,
+    false,
+    true
+  ],
+  "checks": "Scanned all 631 frames across three inputs for same-shot XYZ spikes. Simulated the harbor patch in memory, rescanned and verified zero planted travel, unchanged swing, tremor and non-listen frames. Control clean. No playback or facial verification.",
+  "failures": []
+}

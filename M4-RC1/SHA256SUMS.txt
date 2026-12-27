@@ -1,0 +1,4 @@
+1a4b612924b1f3cbc96ae622052da125a93caff2d585f0861e43a849a5be163d  redscale-cutscene-0.4.0-rc.1.zip
+9b1aed889bdda6dbc8cf423659614cf66108a409052bc148011f4951d9a2c38b  redscale-evidence-0.4.0-rc.1.zip
+e8266c040e3cc9923ce95d65b66a00dcd3d23aada3abcc6c0efa51cf32a2411f  redscale-runtime-0.4.0-rc.1.zip
+397620a6c103f181afeeacae30917f53159673319dfed52d63bb1c0c70e8d459  redscale-video-0.4.0-rc.1.zip

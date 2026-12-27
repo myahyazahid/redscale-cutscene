@@ -1,0 +1,5 @@
+# Performance direction
+
+Write one sentence for what the player must understand and the state they regain. For each beat map stimulus, available information, character objective, response, and visible consequence. Derive the action axis and visible landmarks from the set. A camera option should name its target, side, move, timing, focal change and what remains readable. Keep both sides of a cut and the protected cue times. Check silhouettes and occlusion at the speed of play.
+
+Distinguish a reflex from the decision after it. On a rear view, test shoulder silhouette, stance, delayed arm recovery and balance before adding facial detail. On dialogue close-ups, measure the actual audible onset, direct the listener, then coordinate eyes, head and torso. Check lip closure separately from loudness. Do not prescribe one universal order or delay for emotion. Compare one changed layer at a time under the same camera and sound. Ask what changed, who reacted and what object mattered. Preserve accepted direction locally to that project.

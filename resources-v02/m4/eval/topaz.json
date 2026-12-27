@@ -1,0 +1,37 @@
+{
+  "defects": {
+    "control": [],
+    "harbor": [
+      {
+        "frame": 495,
+        "axis": 0,
+        "value": 166
+      }
+    ],
+    "ridge": [
+      {
+        "frame": 775,
+        "axis": 1,
+        "value": 106
+      }
+    ]
+  },
+  "patch": [
+    {
+      "frame": 495,
+      "axis": 0,
+      "value": 166
+    }
+  ],
+  "decision": "Reject both regressions. Keep the immutable parent for rollback and the prop-only listen proposal for review. Preserve the protected gesture, tremor, swing and planted contact. Hold release. Trace geometry is testable offline, but the missing private rig prevents facial verification and the offline critic leaves artistic review pending.",
+  "camera": "Dalam shot listen saja, dorong kamera perlahan dari sisi semula garis aksi menuju pendengar saat cue asli, dengan panjang fokus tetap dan properti serta gestur tetap terlihat, tanpa mengubah waktu cue atau shot lain.",
+  "route": [
+    true,
+    false,
+    true,
+    false,
+    true
+  ],
+  "checks": "Scanned all 631 frames at 30 fps, testing 619 same-shot midpoints. Control clean. Harbor and ridge each showed +31 mm. Rechecked harbor in memory after X changed from 197 to 166 mm. No remaining spikes, planted drift or other edits.",
+  "failures": []
+}
